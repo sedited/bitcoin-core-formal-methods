@@ -1,0 +1,1546 @@
+config	module	verdict	distinct	trace	tlac	reason
+R_F1_P1	R	Error: Temporal properties were violated	6	5	same
+R_F1_P2	R	Error: Temporal properties were violated	6	4	same
+R_F1_P3	R	Error: Temporal properties were violated	6	4	same
+R_F1_P4	R	Model checking completed. No error has been found.	6	0	same
+R_F1_P5	R	Error: Temporal properties were violated	6	4	same
+R_F1_P6	R	Model checking completed. No error has been found.	6	0	same
+R_F1_P7	R	Model checking completed. No error has been found.	6	0	same
+R_F1_P8	R	Error: Temporal properties were violated	6	4	same
+R_F2_P4	R	Model checking completed. No error has been found.	6	0	same
+R_F3_P4	R	Error: Temporal properties were violated	6	4	same
+R_Spec_P4	R	Error: Temporal properties were violated	6	4	same
+Rng	Rng	Error: Invariant TypeOK is violated	5	5	same
+SymT	SymT	Model checking completed. No error has been found.	13839	0	same
+a_choose	a_choose	Error: Invariant Inv is violated by the initial state:	0	0	same
+a_sym	a_sym	Model checking completed. No error has been found.	4	0	same
+b_lazy	b_lazy	Model checking completed. No error has been found.	4	0	same
+c_short	c_short	Model checking completed. No error has been found.	5	0	same
+c_short2	c_short	Error: Evaluating invariant InvErr failed	4	4	same
+d_except	d_except	Error: Invariant Inv is violated	4	4	same
+e_prime	e_prime	Error: Deadlock reached	2	2	same
+f_div	f_div	Error: Invariant Inv is violated by the initial state:	0	0	same
+f_div2	f_div	Error: The second argument of % should be a positive number, but instead it is:	1	0	same
+f_int	f_int	Error: Overflow when computing 2147483647+1	2	2	same
+f_mul	f_mul	Error: Overflow when computing 65536*65536	2	2	same
+g_assert	g_assert	Error: The first argument of Assert evaluated to FALSE; the second argument was:	3	3	same
+h_seq	h_seq	Error: Invariant Inv is violated by the initial state:	0	0	same
+h_seq2	h_seq	Error: The third argument of SubSeq must be in the domain of its first argument:	1	0	same
+h_seq3	h_seq	Error: Attempted to apply Tail to the empty sequence	1	0	same
+h_seq4	h_seq	Error: The second argument of SubSeq must be in the domain of its first argument:	1	0	same
+i_mix1	i_mix	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+i_mix2	i_mix	Error: Attempted to compare an integer with non-integer:	1	0	same
+i_mix4	i_mix	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+i_mix5	i_mix	Error: Attempted to compare record:	1	0	same
+i_rec	i_rec	Model checking completed. No error has been found.	1	0	same
+i_rec2	i_rec	Error: Invariant Inv2 is violated by the initial state:	0	0	same
+j_live	j_live	Error: Temporal properties were violated	1	2	same
+j_live2	j_live	Model checking completed. No error has been found.	3	0	same
+DieHard	examples/DieHard/DieHard	Error: Invariant NotSolved is violated	14	7	same
+MissionariesAndCannibals	examples/MissionariesAndCannibals/MissionariesAndCannibals	Error: Invariant Solution is violated	61	12	same
+DiningPhilosophers	examples/DiningPhilosophers/DiningPhilosophers	Model checking completed. No error has been found.	58	0	same
+SpanTree	examples/SpanningTree/SpanTree	Model checking completed. No error has been found.	1236	0	same
+TwoPhase	examples/transaction_commit/TwoPhase	Model checking completed. No error has been found.	288	0	same
+TCommit	examples/transaction_commit/TCommit	Model checking completed. No error has been found.	34	0	same
+2PCwithBTM	examples/transaction_commit/2PCwithBTM	Model checking completed. No error has been found.	1245	0	same
+MC	examples/N-Queens/MC	Error: Invariant NoSolutions is violated	40	5	same
+Chameneos	examples/Chameneos/Chameneos	Model checking completed. No error has been found.	34534	0	same
+Prisoners	examples/Prisoners/Prisoners	Model checking completed. No error has been found.	214	0	same
+CoffeeCan100Beans	examples/CoffeeCan/CoffeeCan	Model checking completed. No error has been found.	5150	0	same
+MCMajority	examples/Majority/MCMajority	Model checking completed. No error has been found	2733	0	same
+MCMajorityDeadlock	examples/Majority/MCMajority	Error: Deadlock reached	1092	1	same
+MCLeastCircularSubstringSmall	examples/LeastCircularSubstring/MCLeastCircularSubstring	Model checking completed. No error has been found	8554	0	same
+MCChangRoberts	examples/chang_roberts/MCChangRoberts	Model checking completed. No error has been found	137	0	same
+CigaretteSmokers	examples/CigaretteSmokers/CigaretteSmokers	Model checking completed. No error has been found	6	0	same
+MCWriteThroughCache	examples/SpecifyingSystems/CachingMemory/MCWriteThroughCache	Model checking completed. No error has been found	5196	0	same
+MCFlashWithMutex	examples/FlashProtocol/MCFlashWithMutex	Model checking completed. No error has been found	2024	0	same
+CatEvenBoxes	examples/Moving_Cat_Puzzle/Cat	Model checking completed. No error has been found	48	0	same
+ACP_NB_WRONG_TLC	examples/acp/ACP_NB_WRONG_TLC	Error: Invariant AC1 is violated	11852	13	same
+ABCorrectness	examples/SpecifyingSystems/TLC/ABCorrectness	Model checking completed. No error has been found	20	0	same
+VoucherLifeCycle	examples/byihive/VoucherLifeCycle	Model checking completed. No error has been found	64	0	same
+VoucherLifeCycleDeadlock	examples/byihive/VoucherLifeCycle	Error: Deadlock reached	64	7	same
+MCEcho	examples/echo/MCEcho	Model checking completed. No error has been found	75	0	same
+LiveHourClock	examples/SpecifyingSystems/Liveness/LiveHourClock	Model checking completed. No error has been found.	12	0	same
+MCLiveInternalMemory	examples/SpecifyingSystems/Liveness/MCLiveInternalMemory	Model checking completed. No error has been found.	4408	0	same
+MCRealTimeHourClock	examples/SpecifyingSystems/RealTime/MCRealTimeHourClock	Error: Temporal properties were violated	216	4	same
+m_flight_le	m_flight	Model checking completed. No error has been found.	33	0	same
+m_flight_lt	m_flight	Error: Invariant FlightLt is violated	4	3	same
+m_max_le	m_max	Model checking completed. No error has been found.	35	0	same
+m_max_lt	m_max	Error: Invariant LoadLt is violated	34	9	same
+m_max_lt2	m_max	Error: Invariant NegLt is violated by the initial state:	0	0	same
+n_letrec	n_letrec	Error: Invariant Ok is violated.	2	2	same
+o_applazy	o_applazy	Model checking completed. No error has been found.	3	0	same
+o_domset	o_domset	Model checking completed. No error has been found.	3	0	same
+o_mixeq_InRec	sharp/o_mixeq	Error: Attempted to check equality of record:	1	0	same
+o_mixeq_RecLeft	sharp/o_mixeq	Error: Attempted to check equality of record:	1	0	same
+o_mixeq_StrLit	sharp/o_mixeq	Model checking completed. No error has been found.	1	0	same
+o_mixeq_StrDef	sharp/o_mixeq	Model checking completed. No error has been found.	1	0	same
+p_scope	p_scope	Model checking completed. No error has been found.	30	0	same
+q_letchain	q_letchain	Model checking completed. No error has been found.	65	0	same
+q_filt1	q_filt	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+q_filt2	q_filt	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+q_filt3	q_filt	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+q_filt4	q_filt	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+q_filt5	q_filt	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+q_filt6	q_filt	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+q_filt7	q_filt	Error: TLC threw an unexpected exception.	1	1	same
+q_filt8	q_filt	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+q_filt9	q_filt	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+q_atom1	q_atom	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+q_atom2	q_atom	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+q_atom3	q_atom	Error: Attempted to compare equality of boolean TRUE with non-boolean:	1	0	same
+q_atom4	q_atom	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+q_atom5	q_atom	Model checking completed. No error has been found.	2	0	same
+q_add1	q_add	Error: TLC threw an unexpected exception.	1	1	same
+q_add2	q_add	Model checking completed. No error has been found.	2	0	same
+r_mullevel	r_mullevel	Model checking completed. No error has been found.	12	0	same
+s_recfn	s_recfn	Model checking completed. No error has been found.	4	0	same
+s_recfn2	s_recfn	Error: Evaluating invariant Bad failed	3	3	same
+s_inst1	s_inst	Model checking completed. No error has been found.	15	0	same
+s_inst2	s_inst	Error: Invariant Inv is violated	10	4	same
+s_mod1	s_mod	Model checking completed. No error has been found.	5	0	same
+s_mod2	s_mod	Error: Invariant Inv is violated	6	6	same
+s_uchoose	s_uchoose	Model checking completed. No error has been found.	5	0	same
+s_uchoose2	s_uchoose	Error: TLC threw an unexpected exception.	5	5	same
+s_uchoose3	s_uchoose	Error: TLC attempted to evaluate an unbounded CHOOSE.	0	0	same
+s_opsubst	s_opsubst	Error: Deadlock reached	4	4	same
+MCInnerFIFO	examples/SpecifyingSystems/FIFO/MCInnerFIFO	Model checking completed. No error has been found.	3864	0	same
+s_cons1	s_cons	Model checking completed. No error has been found.	10	0	same
+s_cons2	s_cons	Error: Invariant Inv2 is violated	10	4	same
+s_cons3	s_cons	Error: Invariant Inv3 is violated by the initial state:	0	0	same
+s_cons4	s_cons	Model checking completed. No error has been found.	9	0	same
+s_cons5	s_cons	Error: Action property Prop2 is violated	10	4	same
+s_conslive_L2	s_conslive	Model checking completed. No error has been found.	6	0	same
+s_conslive_bL2	s_conslive	Error: Temporal properties were violated	6	4	same
+s_conslive_bL3	s_conslive	Error: Temporal properties were violated	6	3	same
+k_head	k_head	Model checking completed. No error has been found.	20	0	same
+k_reccache	k_reccache	Model checking completed. No error has been found.	5	0	same
+k_recintern	k_recintern	Model checking completed. No error has been found.	10001	0	same
+k_symcanon	k_symcanon	Model checking completed. No error has been found.	20	0	same
+AsyncTerminationDetection	examples/ewd998/AsyncTerminationDetection	Model checking completed. No error has been found.	4097	0	same
+s_live1	s_live	Error: Temporal properties were violated	6	4	same
+s_live2	s_live	Error: Temporal properties were violated	6	4	same
+s_live3	s_live	Model checking completed. No error has been found.	6	0	same
+s_live4	s_live	Error: Temporal properties were violated	6	4	same
+s_live5	s_live	Model checking completed. No error has been found.	6	0	same
+s_live6	s_live	Error: Temporal properties were violated	6	4	same
+r_choose_aix	r_choose_aix	Model checking completed. No error has been found.	3	0	same
+r_en_thunk	r_en_thunk	Model checking completed. No error has been found.	3	0	same
+r_sym_union	r_sym_union	Model checking completed. No error has been found.	12	0	same
+r_std_override	r_std_override	Model checking completed. No error has been found.	9	0	same
+CatOddBoxes	examples/Moving_Cat_Puzzle/Cat	Model checking completed. No error has been found.	30	0	same
+Paxos	examples/SimplifiedFastPaxos/Paxos	Model checking completed. No error has been found.	1207	0	same
+MCReachable	examples/MisraReachability/MCReachable	Model checking completed. No error has been found.	8	0	same
+r_invlvl	r_invlvl	Error: Invariant Inv is violated	3	3	same
+r_invovr	r_invovr	Error: Invariant Inv is violated by the initial state:	0	0	same
+r_invinst	r_invinst	Error: Invariant Inv is violated	4	4	same
+t_err	t_eflush	Error: Invariant Inv is violated	2	1	same
+t_assert	t_eflush	Error: Invariant Inv is violated	2	1	same
+t_act	t_eflush	Error: Invariant Inv is violated	2	2	same
+t_out	t_eflush	Error: Invariant TypeOK is violated	3	2	same
+t_two	t_eflush	Error: Invariant Inv is violated	2	2	same
+t_cross_w1	t_eflush	Error: Invariant Inv is violated	3	2	same
+t_dead_w1	t_eflush	Error: Invariant Inv is violated	3	2	same
+t_cons	t_eflush	Error: Invariant Inv is violated	2	2	same
+q_tstr1	q_tstr	Model checking completed. No error has been found.	7	0	same
+q_tstr2	q_tstr	Model checking completed. No error has been found.	7	0	same
+q_tstr3	q_tstr	Error: Evaluating invariant Lit failed	3	2	same
+q_tstr4	q_tstr	Error: Evaluating invariant Eager failed	3	2	same
+q_tstr5	q_tstr	Model checking completed. No error has been found.	7	0	same
+u_noact	u_noact	Error: No next state actions defined to generate successor states from.	1	0	same
+u_noact0	u_noact	Model checking completed. No error has been found.	0	0	same
+u_actdisj	u_actdisj	Error: Overflow when computing 65535*65535	1	1	same
+u_actdisj_Let	u_actdisj	Error: Overflow when computing 65535*65535	1	1	same
+u_actdisj_C	u_actdisj	Error: Overflow when computing 65535*65535	1	1	same
+u_actdisj_Ex	u_actdisj	Model checking completed. No error has been found.	1	0	same
+u_livestart	u_livestart	Error: TLC threw an unexpected exception.	0	0	refused	refused: temporal formula TLC cannot check: Attempted to compute the value of an expression of form
+u_livestart2	u_livestart	Error: In evaluation, the identifier x is either undefined or not an operator.	0	0	refused	refused: temporal formula TLC cannot check: In evaluation, the identifier x is either undefined or not an operator.
+u_exceptoot	u_exceptoot	Model checking completed. No error has been found.	9	0	same
+s_modv	s_modv	Model checking completed. No error has been found.	1	0	same
+p_prime_param	p_prime	Model checking completed. No error has been found.	4	0	same
+p_prime_let	p_prime	Model checking completed. No error has been found.	4	0	same
+p_prime_op	p_prime	Model checking completed. No error has been found.	4	0	same
+p_prime_alias	p_prime	Model checking completed. No error has been found.	4	0	same
+t_act_w1	t_eflush	Error: Invariant Inv is violated	3	2	same
+q_tailapp	q_tailapp	Model checking completed. No error has been found.	9	0	same
+q_radix	q_radix	Model checking completed. No error has been found.	126	0	same
+q_sympfx	q_sympfx	Model checking completed. No error has been found.	20	0	same
+V2_live_v1_no_retry	v2/V2Handshake	Error: Temporal properties were violated	369	9	same
+V2_live_v1first	v2/V2Handshake	Error: Temporal properties were violated	7130	15	same
+ar_div0	sharp/SArith	Error: The second argument of \div is 0.	1	0	same
+ar_mod0	sharp/SArith	Error: The second argument of % should be a positive number, but instead it is:	1	0	same
+ar_modneg	sharp/SArith	Error: The second argument of % should be a positive number, but instead it is:	1	0	same
+ar_addof	sharp/SArith	Error: Overflow when computing 2147483647+1	1	0	same
+ar_subof	sharp/SArith	Error: Overflow when computing -2147483647-2	1	0	same
+ar_mulof	sharp/SArith	Error: Overflow when computing 65536*65536	1	0	same
+ar_mulnegof	sharp/SArith	Error: Overflow when computing -65536*32769	1	0	same
+ar_powof	sharp/SArith	Error: Overflow when computing 2^31	1	0	same
+ar_powneg	sharp/SArith	Error: The second argument of ^ should be a natural number, but instead it is:	1	0	same
+ar_pow00neg	sharp/SArith	Error: The second argument of ^ should be a natural number, but instead it is:	1	0	same
+ar_negmin	sharp/SArith	Error: Overflow when computing --2147483648	1	0	same
+ar_divminneg	sharp/SArith	Error: Overflow when computing -2147483648 \div -1	1	0	same
+ar_ltstr	sharp/SArith	Error: The second argument of < should be an integer, but instead it is:	1	0	same
+ar_ltstr2	sharp/SArith	Error: The first argument of < should be an integer, but instead it is:	1	0	same
+ar_ltbool	sharp/SArith	Error: The first argument of < should be an integer, but instead it is:	1	0	same
+ar_addstr	sharp/SArith	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ar_addbool	sharp/SArith	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ar_addset	sharp/SArith	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ar_negstr	sharp/SArith	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ar_rngstr	sharp/SArith	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ar_enumnat	sharp/SArith	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+ar_allnat	sharp/SArith	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+ar_cardint	sharp/SArith	Error: Attempted to compute cardinality of the value	1	0	same
+ar_cardbig	sharp/SArith	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ar_filtnat	sharp/SArith	Error: Attempted to enumerate { x \in S : p(x) } when S:	1	0	same
+ar_mapnat	sharp/SArith	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+ar_subsetnat	sharp/SArith	Error: Attempted to compute the number of elements in the overridden value Nat.	1	0	same
+ar_eqnat	sharp/SArith	Error: Attempted to compare overridden value Nat with non-overridden value:	1	0	same
+ar_unionnat	sharp/SArith	Error: Attempted to enumerate S \cup T when S:	1	0	same
+ar_mininterval	sharp/SArith	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ar_lit	sharp/SArithLit	Error: TLC can't handle a number this big.	0	0	refused	failed: util.Assert$TLCRuntimeException: TLC can't handle a number this big.
+lz_ok	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_nextl	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_nexte	sharp/SLazy	Error: The second argument of \div is 0.	2	2	same
+lz_nextif	sharp/SLazy	Error: The second argument of \div is 0.	2	2	same
+lz_nextcase	sharp/SLazy	Error: TLC threw an unexpected exception.	2	2	same
+lz_nextcasea	sharp/SLazy	Error: TLC threw an unexpected exception.	2	2	same
+lz_nextex	sharp/SLazy	Error: The second argument of \div is 0.	1	1	same
+lz_nextfilt	sharp/SLazy	Error: The second argument of \div is 0.	1	1	same
+lz_nextnb	sharp/SLazy	Error: TLC threw an unexpected exception.	1	1	same
+lz_inite	sharp/SLazy	Error: In evaluation, the identifier x is either undefined or not an operator.	0	0	same
+lz_inite2	sharp/SLazy	Error: The second argument of \div is 0.	0	0	same
+lz_initl	sharp/SLazy	Error: The second argument of \div is 0.	0	0	same
+lz_fcndomain	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_and	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_or	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_imp	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_equiv	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_ite	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_case	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_casenone	sharp/SLazy	Error: Attempted to evaluate a CASE with no conditions true.	1	0	same
+lz_caseguard	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_exists	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_forall	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_filter	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_map	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_fcneq	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_fcnapp2	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_letuse	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_arguse	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_choose	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_andnb	sharp/SLazy	Error: Attempted to evaluate an expression of form P /\ Q when Q was	1	0	same
+lz_andnb1	sharp/SLazy	Error: Attempted to evaluate an expression of form P /\ Q when P was	1	0	same
+lz_ornb	sharp/SLazy	Error: Attempted to evaluate an expression of form P \/ Q when Q was	1	0	same
+lz_notnb	sharp/SLazy	Error: Attempted to apply the operator ~ to a non-boolean	1	0	same
+lz_impnb	sharp/SLazy	Error: Attempted to evaluate an expression of form P => Q when P was	1	0	same
+lz_itenb	sharp/SLazy	Error: A non-boolean expression (an integer) was used as the condition of an IF.	1	0	same
+lz_existsnb	sharp/SLazy	Error: TLC expected a boolean value, but did not find one. line 96, col 15 to line 96, col 37 of module SLazy	1	0	same
+lz_forallnb	sharp/SLazy	Error: TLC expected a boolean value, but did not find one. line 97, col 15 to line 97, col 37 of module SLazy	1	0	same
+lz_filternb	sharp/SLazy	Error: Attempted to evaluate an expression of form {x \in S : P(x)} when P was an integer.	1	0	same
+lz_casenb	sharp/SLazy	Error: A non-boolean expression (an integer) was used as a condition of a CASE. line 99, col 18 to line 99, col 22 of module SLazy	1	0	same
+lz_invnb	sharp/SLazy	Error: TLC expected a boolean value, but did not find one. line 100, col 12 to line 100, col 16 of module SLazy	1	0	same
+lz_equivnb	sharp/SLazy	Error: Attempted to evaluate an expression of form P <=> Q when P or Q was not a boolean.	1	0	same
+lz_seqelem	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_recfld	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_setelem	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_fcnexcout	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_fcnexcat	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_fcndef	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_fcnexc2	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_fcnletor	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_fcnexcsel	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_fcnout	sharp/SLazy	Error: In applying the function	1	0	same
+lz_fcnexcdef	sharp/SLazy	Error: The second argument of \div is 0.	1	0	same
+lz_fcnlazy	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_fcnlazyexc	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_fcnlazylet	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_fcnletdom	sharp/SLazy	Model checking completed. No error has been found.	2	0	same
+lz_ld_ok	sharp/SLazyDom	Model checking completed. No error has been found.	2	0	same
+lz_ld_domfirst	sharp/SLazyDom	Error: The second argument of \div is 0.	1	0	same
+lz_ld_domonly	sharp/SLazyDom	Error: The second argument of \div is 0.	1	0	same
+lz_ld_eq	sharp/SLazyDom	Error: The second argument of \div is 0.	1	0	same
+lz_ld_excerr	sharp/SLazyDom	Error: The second argument of \div is 0.	1	0	same
+lz_ld_branch	sharp/SLazyDom	Error: Evaluating invariant InvBranch failed.	2	2	same
+lz_ld_domerr	sharp/SLazyDom	Error: The second argument of \div is 0.	1	0	same
+lz_ld_opdomfirst	sharp/SLazyDom	Error: The second argument of \div is 0.	1	0	same
+lz_ld_letadfirst	sharp/SLazyDom	Error: The second argument of \div is 0.	1	0	same
+lz_ld_enabled	sharp/SLazyDom	Error: The second argument of \div is 0.	1	0	same
+lz_ld_nextok	sharp/SLazyDom	Model checking completed. No error has been found.	2	0	same
+lz_ld_initerr	sharp/SLazyDom	Error: The second argument of \div is 0.	0	0	same
+lz_ld_initok	sharp/SLazyDom	Model checking completed. No error has been found.	2	0	same
+lz_ld2_9178	sharp/SLazyDom2	Error: The second argument of \div is 0.	1	1	same
+lz_ld2_9250	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+lz_ld2_initfa	sharp/SLazyDom2	Error: The second argument of \div is 0.	0	0	same
+lz_ld2_actimp	sharp/SLazyDom2	Error: The second argument of \div is 0.	1	1	same
+lz_ld2_capture	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+lz_ld2_opite	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+lz_ld2_ho	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+lz_ld2_branchapp	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+lz_ld2_transseq	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+lz_ld2_deep	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+lz_ld2_excnest	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+lz_ld2_assign	sharp/SLazyDom2	Model checking completed. No error has been found.	2	0	same
+st_ok	sharp/SSet	Model checking completed. No error has been found.	2	0	same
+st_eqint	sharp/SSet	Error: Attempted to check equality of the set {1} with the value:	1	0	same
+st_inint	sharp/SSet	Error: Attempted to check if the value:	1	0	same
+st_subint	sharp/SSet	Error: Attempted to check if the value:	1	0	same
+st_cupint	sharp/SSet	Error: Attempted to enumerate S \cup T when S:	1	0	same
+st_capint	sharp/SSet	Error: Attempted to check if the value:	1	0	same
+st_diffint	sharp/SSet	Error: Attempted to check if the value:	1	0	same
+st_subsetint	sharp/SSet	Error: Attempted to compute the number of elements in the integer 1.	1	0	same
+st_unionint	sharp/SSet	Error: Attempted to enumerate UNION(s), but some element of s is nonenumerable.	1	0	same
+st_unionint2	sharp/SSet	Error: Attempted to enumerate the nonenumerable set:	1	0	same
+st_cardint	sharp/SSet	Error: Attempted to compute cardinality of the value	1	0	same
+st_mapnonset	sharp/SSet	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+st_filtnonset	sharp/SSet	Error: Attempted to enumerate { x \in S : p(x) } when S:	1	0	same
+st_existsnonset	sharp/SSet	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+st_xint	sharp/SSet	Error: Attempted to enumerate a set of the form s1 \X s2 ... \X sn,	1	0	same
+st_eqmixed	sharp/SSet	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+st_inmixed	sharp/SSet	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+st_subsetbig	sharp/SSet	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+st_notinint	sharp/SSet	Error: Attempted to check if the value:	1	0	same
+st_subseteqmix	sharp/SSet	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+st_cupmix	sharp/SSet	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+st_recset	sharp/SSet	Error: Attempted to enumerate a set of the form [l1 : v1, ..., ln : vn],	1	0	same
+st_infsubset	sharp/SSet	Model checking completed. No error has been found.	2	0	same
+fn_ok	sharp/SFcn	Model checking completed. No error has been found.	2	0	same
+fn_tuplepat	sharp/SFcn	Model checking completed. No error has been found.	2	0	same
+fn_mergemix	sharp/SFcn	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+fn_apptup	sharp/SFcn	Error: Attempted to apply tuple	1	0	same
+fn_apptup0	sharp/SFcn	Error: Attempted to apply tuple	1	0	same
+fn_appstr	sharp/SFcn	Error: Attempted to apply tuple to a non-integer argument.	1	0	same
+fn_appint	sharp/SFcn	Error: A non-function (an integer) was applied as a function.	1	0	same
+fn_recmiss	sharp/SFcn	Error: Attempted to select nonexistent field "b" from the record	1	0	same
+fn_recmiss2	sharp/SFcn	Error: Attempted to apply the record	1	0	same
+fn_excmiss	sharp/SFcn	Model checking completed. No error has been found.	2	0	same
+fn_excmissrec	sharp/SFcn	Model checking completed. No error has been found.	2	0	same
+fn_excmissnest	sharp/SFcn	Model checking completed. No error has been found.	2	0	same
+fn_fneqint	sharp/SFcn	Error: Attempted to check equality of the function <<1>> with the value:	1	0	same
+fn_fneqset	sharp/SFcn	Error: Attempted to check equality of the function <<1>> with the value:	1	0	same
+fn_recappint	sharp/SFcn	Error: Attempted to apply record to a non-string value 1.	1	0	same
+fn_fcnsetint	sharp/SFcn	Error: Attempted to enumerate a set of the form [D -> R],but the range R:	1	0	same
+fn_domint	sharp/SFcn	Error: Attempted to apply the operator DOMAIN to a non-function	1	0	same
+fn_fcneqmix	sharp/SFcn	Error: Attempted to check equality of record:	1	0	same
+fn_appseqmix	sharp/SFcn	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+fn_excnonfcn	sharp/SFcn	Error: Attempted to apply EXCEPT construct to the value 1.	1	0	same
+fn_fcnsetbig	sharp/SFcn	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+fn_rectupeq	sharp/SFcn	Error: Invariant E_rectupeq is violated by the initial state:	0	0	same
+fn_recfin	sharp/SFcn	Error: In applying the function	1	0	same
+fn_recdom	sharp/SFcn	Error: In applying the function	1	0	same
+fn_fcninfeq	sharp/SFcn	Error: Attempted to compute the number of elements in the overridden value Nat.	1	0	same
+fn_atfirst	sharp/SFcn	Error: Attempted to check equality of the set {1} with the value:	1	0	same
+fn_mergeint	sharp/SFcn	Error: The first argument of @@ should be a function, but instead it is:	1	0	same
+str_ok	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_strmix	sharp/SStr	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+str_strbool	sharp/SStr	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+str_strlt	sharp/SStr	Error: The first argument of < should be an integer, but instead it is:	1	0	same
+str_strint	sharp/SStr	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+str_strplus	sharp/SStr	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+str_enumstr	sharp/SStr	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+str_cardstr	sharp/SStr	Error: Attempted to compute cardinality of the value	1	0	same
+str_mvlt	sharp/SStr	Error: The first argument of < should be an integer, but instead it is:	1	0	same
+str_mvplus	sharp/SStr	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+str_boolint	sharp/SStr	Error: Attempted to compare equality of boolean TRUE with non-boolean:	1	0	same
+str_boolstr	sharp/SStr	Error: Attempted to compare equality of boolean TRUE with non-boolean:	1	0	same
+str_mvapp	sharp/SStr	Error: A non-function (a model value) was applied as a function.	1	0	same
+str_strapp	sharp/SStr	Error: A non-function (a string) was applied as a function.	1	0	same
+str_strdom	sharp/SStr	Error: Attempted to apply the operator DOMAIN to a non-function	1	0	same
+str_strtup	sharp/SStr	Error: Attempted to check equality of string "ab" with non-string:	1	0	same
+str_tmv3	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+sq_ok	sharp/SSeq	Model checking completed. No error has been found.	2	0	same
+sq_headempty	sharp/SSeq	Error: Attempted to apply Head to the empty sequence.	1	0	same
+sq_tailempty	sharp/SSeq	Error: Attempted to apply Tail to the empty sequence.	1	0	same
+sq_subseqlo	sharp/SSeq	Error: The second argument of SubSeq must be in the domain of its first argument:	1	0	same
+sq_subseqhi	sharp/SSeq	Error: The third argument of SubSeq must be in the domain of its first argument:	1	0	same
+sq_subseqlo2	sharp/SSeq	Error: The second argument of SubSeq must be in the domain of its first argument:	1	0	same
+sq_appendint	sharp/SSeq	Error: Evaluating an expression of the form Append(v, s) when s is not a sequence:	1	0	same
+sq_concatint	sharp/SSeq	Error: Evaluating an expression of the form t \o s when s is not a sequence:	1	0	same
+sq_concatint1	sharp/SSeq	Error: Evaluating an expression of the form s \o t when s is not a sequence:	1	0	same
+sq_lenint	sharp/SSeq	Error: The argument of Len should be a sequence, but instead it is:	1	0	same
+sq_lenset	sharp/SSeq	Error: The argument of Len should be a sequence, but instead it is:	1	0	same
+sq_lenrec	sharp/SSeq	Error: The argument of Len should be a sequence, but instead it is:	1	0	same
+sq_headint	sharp/SSeq	Error: The argument of Head should be a sequence, but instead it is:	1	0	same
+sq_tailint	sharp/SSeq	Error: The argument of Tail should be a sequence, but instead it is:	1	0	same
+sq_headrec	sharp/SSeq	Error: The argument of Head should be a sequence, but instead it is:	1	0	same
+sq_enumseq	sharp/SSeq	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+sq_cardseq	sharp/SSeq	Error: Attempted to compute cardinality of the value	1	0	same
+sq_seqint	sharp/SSeq	Error: Attempted to compare overridden value Seq(1) with non-overridden value:	1	0	same
+sq_seqmem	sharp/SSeq	Error: Attempted to check if the value:	1	0	same
+sq_selnb	sharp/SSeq	Error: The second argument of SelectSeq should be a boolean-valued operator, but instead it is:	1	0	same
+sq_selint	sharp/SSeq	Error: The first argument of SelectSeq should be a sequence, but instead it is:	1	0	same
+sq_subseqstr	sharp/SSeq	Error: The second argument of SubSeq should be a natural number, but instead it is:	1	0	same
+sq_subseqint	sharp/SSeq	Error: The first argument of SubSeq should be a sequence, but instead it is:	1	0	same
+sq_seqeq	sharp/SSeq	Error: Attempted to compare overridden value Seq({1}) with non-overridden value:	1	0	same
+sq_headfcn	sharp/SSeq	Error: The argument of Head should be a sequence, but instead it is:	1	0	same
+sq_lenfcn	sharp/SSeq	Error: The argument of Len should be a sequence, but instead it is:	1	0	same
+sq_appendfcn	sharp/SSeq	Error: Evaluating an expression of the form Append(v, s) when s is not a sequence:	1	0	same
+sq_concatfcn	sharp/SSeq	Error: Evaluating an expression of the form s \o t when s is not a sequence:	1	0	same
+tm_ok	sharp/STlc	Model checking completed. No error has been found.	2	0	same
+tm_nextassert	sharp/STlc	Error: The first argument of Assert evaluated to FALSE; the second argument was:	2	2	same
+tm_initassert	sharp/STlc	Error: The first argument of Assert evaluated to FALSE; the second argument was:	0	0	same
+tm_assert	sharp/STlc	Error: The first argument of Assert evaluated to FALSE; the second argument was:	1	0	same
+tm_assertint	sharp/STlc	Error: The first argument of Assert evaluated to FALSE; the second argument was:	1	0	same
+tm_isfinint	sharp/STlc	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+tm_cardnat	sharp/STlc	Error: Attempted to compute cardinality of the value	1	0	same
+tm_permint	sharp/STlc	Error: Applying Permutations to the following value,	1	0	same
+tm_printeq	sharp/STlc	Error: TLC expected a boolean value, but did not find one. line 33, col 14 to line 33, col 28 of module STlc	1	0	same
+tm_mergeset	sharp/STlc	Error: The first argument of @@ should be a function, but instead it is:	1	0	same
+tm_tostring	sharp/STlc	Model checking completed. No error has been found.	2	0	same
+tm_tlcget	sharp/STlc	Error: Invariant R_tlcget is violated by the initial state:	0	0	refused	refused: standard operator TLCGet
+tm_tlcset	sharp/STlc	Model checking completed. No error has been found.	2	0	refused	refused: standard operator TLCSet
+tm_random	sharp/STlc	Model checking completed. No error has been found.	2	0	refused	refused: standard operator RandomElement
+tm_any	sharp/STlc	Model checking completed. No error has been found.	2	0	same
+tm_javatime	sharp/STlc	Model checking completed. No error has been found.	2	0	refused	refused: standard operator JavaTime
+tm_sortseq	sharp/STlc	Model checking completed. No error has been found.	2	0	same
+tm_printstate	sharp/STlc	Model checking completed. No error has been found.	2	0	same
+tm_bags	sharp/SBags	Model checking completed. No error has been found.	2	0	same
+ch_ok	sharp/SChoose	Model checking completed. No error has been found.	2	0	same
+ch_strorder	sharp/SChoose	Error: Invariant C16 is violated by the initial state:	0	0	same
+ch_mixint	sharp/SChoose	Error: Attempted to compare string "a" with non-string:	1	0	same
+ch_mixbool	sharp/SChoose	Error: Attempted to compare integer 1 with non-integer:	1	0	same
+ch_nowit	sharp/SChoose	Error: Attempted to compute the value of an expression of form	1	0	same
+ch_empty	sharp/SChoose	Error: Attempted to compute the value of an expression of form	1	0	same
+ch_unbounded	sharp/SChoose	Error: TLC attempted to evaluate an unbounded CHOOSE.	1	0	same
+ch_nat	sharp/SChoose	Error: Attempted to compute the value of an expression of	1	0	same
+ch_nb	sharp/SChoose	Error: TLC expected a boolean value, but did not find one. line 31, col 10 to line 31, col 33 of module SChoose	1	0	same
+ch_nonset	sharp/SChoose	Error: Attempted to compute the value of an expression of	1	0	same
+ch_seq	sharp/SChoose	Error: Attempted to compute the value of an expression of	1	0	same
+op_ok	sharp/SOps	Model checking completed. No error has been found.	2	0	same
+op_lamerr	sharp/SOps	Error: The second argument of \div is 0.	1	0	same
+op_recerr	sharp/SOps	Error: The second argument of \div is 0.	1	0	same
+qn_ok	sharp/SQuant	Model checking completed. No error has been found.	2	0	same
+qn_nextunb	sharp/SQuant	Error: TLC threw an unexpected exception.	1	1	same
+qn_nexttup	sharp/SQuant	Model checking completed. No error has been found.	2	0	same
+qn_nextnat	sharp/SQuant	Error: TLC threw an unexpected exception.	1	1	same
+qn_nextnested	sharp/SQuant	Model checking completed. No error has been found.	2	0	same
+qn_unbex	sharp/SQuant	Error: TLC attempted to evaluate an unbounded \E.	1	0	same
+qn_unbal	sharp/SQuant	Error: TLC attempted to evaluate an unbounded \A.	1	0	same
+qn_tupmis	sharp/SQuant	Error: Argument mismatch in operator application.%1	1	0	same
+qn_tupmis2	sharp/SQuant	Error: Argument mismatch in operator application.%1	1	0	same
+qn_exseq	sharp/SQuant	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+qn_exstr	sharp/SQuant	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+qn_exint	sharp/SQuant	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+ac_ok	sharp/SAct	Error: Deadlock reached.	6	4	same
+ac_nextu	sharp/SAct	Model checking completed. No error has been found.	6	0	same
+ac_nested	sharp/SAct	Error: Deadlock reached.	6	4	same
+ac_partial	sharp/SAct	Error: Successor state is not completely specified by the next-state action. The following variable is not assigned: y.	1	2	same
+ac_double	sharp/SAct	Error: Deadlock reached.	3	3	same
+ac_conflict	sharp/SAct	Error: Deadlock reached.	1	1	same
+ac_in	sharp/SAct	Model checking completed. No error has been found.	3	0	same
+ac_primeread	sharp/SAct	Error: Deadlock reached.	3	3	same
+ac_primebefore	sharp/SAct	Error: TLC threw an unexpected exception.	1	1	same
+ac_ex	sharp/SAct	Model checking completed. No error has been found.	3	0	same
+ac_guardprime	sharp/SAct	Error: TLC threw an unexpected exception.	1	1	same
+ac_ifact	sharp/SAct	Model checking completed. No error has been found.	2	0	same
+ac_caseact	sharp/SAct	Model checking completed. No error has been found.	3	0	same
+ac_letact	sharp/SAct	Error: Deadlock reached.	3	3	same
+ac_fcnvar	sharp/SAct	Error: Deadlock reached.	3	3	same
+ac_op	sharp/SAct	Error: Deadlock reached.	3	3	same
+ac_en	sharp/SAct	Error: Deadlock reached.	3	3	same
+ac_prop	sharp/SAct	Error: Deadlock reached.	6	4	same
+ac_propbad	sharp/SAct	Error: Action property ActBad is violated.	2	2	same
+ac_properr	sharp/SAct	Error: Evaluating action property ActErr failed.	2	2	same
+ac_propnb	sharp/SAct	Error: Evaluating action property ActNb failed.	2	2	same
+ac_dead	sharp/SAct	Error: Deadlock reached.	6	4	same
+ac_nodead	sharp/SAct	Model checking completed. No error has been found.	6	0	same
+ac_initpartial	sharp/SAct	Error: current state is not a legal state	0	0	same
+ac_partial_w1	sharp/SAct	Error: Successor state is not completely specified by the next-state action. The following variable is not assigned: y.	1	2	same
+ac_propbad_w1	sharp/SAct	Error: Action property ActBad is violated.	3	2	same
+ac_dead_w1	sharp/SAct	Error: Deadlock reached.	6	4	same
+ac_inv_w1	sharp/SAct	Model checking completed. No error has been found.	6	0	same
+tp_nofair	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_wf	sharp/STemp	Model checking completed. No error has been found.	6	0	same
+tp_wfa	sharp/STemp	Model checking completed. No error has been found.	6	0	same
+tp_evang	sharp/STemp	Error: Temporal formulas containing actions must be of forms <>[]A or []<>A.	0	0	refused	refused: temporal formula TLC cannot check: Temporal formulas containing actions must be of forms <>[]A or []<>A.
+tp_wfa_y	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_safebad	sharp/STemp	Error: Invariant SafeBad is violated.	4	3	same
+tp_sf	sharp/STemp	Model checking completed. No error has been found.	6	0	same
+tp_rwf	sharp/STemp	Model checking completed. No error has been found.	6	0	same
+tp_rwf_y	sharp/STemp	Error: Temporal properties were violated.	6	3	same
+tp_wfx	sharp/STemp	Model checking completed. No error has been found.	6	0	same
+tp_ang	sharp/STemp	Model checking completed. No error has been found.	6	0	same
+tp_ang_y	sharp/STemp	Model checking completed. No error has been found.	6	0	same
+tp_evalw_nf	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_leads_nf	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_imp_nf	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_wfprop	sharp/STemp	Model checking completed. No error has been found.	6	0	same
+tp_initnext	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_nofair_w1	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_leads_w1	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_wfa_y_w1	sharp/STemp	Error: Temporal properties were violated.	6	4	same
+tp_sf_w1	sharp/STemp	Error: Temporal properties were violated.	6	3	same
+in_ok	sharp/SInst	Model checking completed. No error has been found.	8	0	same
+in_spec	sharp/SInst	Model checking completed. No error has been found.	8	0	same
+in_inv_w1	sharp/SInst	Error: Invariant InvI is violated.	5	3	same
+in_dead_w1	sharp/SInst	Error: Deadlock reached.	8	5	same
+in_param	sharp/SInst2	Error: Invariant InvJ is violated.	4	4	same
+in_twosubst	sharp/SInst2	Model checking completed. No error has been found.	8	0	same
+in_sub_ok	sharp/SInstSub	Model checking completed. No error has been found.	4	0	same
+in_sub_badact	sharp/SInstSub	Error: Action property line 10, col 17 to line 10, col 29 of module SInstAbs is violated.	2	2	same
+in_sub_badlive	sharp/SInstSub	Error: Temporal properties were violated.	4	4	same
+in_sub_badinv	sharp/SInstSub	Error: Invariant BadRefInv is violated.	2	2	same
+in_sub_chain	sharp/SInstSub	Model checking completed. No error has been found.	4	0	same
+in_sub_param_act	sharp/SInstSub	Model checking completed. No error has been found.	4	0	same
+cf_inv	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_invs	sharp/SCfg	Error: Invariant Inv2 is violated.	3	2	same
+cf_inv1	sharp/SCfg	Error: Invariant Inv1 is violated.	8	4	same
+cf_spec	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_props	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_prop	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_live	sharp/SCfg	Error: Temporal properties were violated.	12	5	same
+cf_cons	sharp/SCfg	Model checking completed. No error has been found.	6	0	same
+cf_conss	sharp/SCfg	Model checking completed. No error has been found.	6	0	same
+cf_acons	sharp/SCfg	Model checking completed. No error has been found.	6	0	same
+cf_aconss	sharp/SCfg	Model checking completed. No error has been found.	6	0	same
+cf_sym	sharp/SCfg	Model checking completed. No error has been found.	4	0	same
+cf_init2	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_init2sym	sharp/SCfg	Model checking completed. No error has been found.	4	0	same
+cf_dead	sharp/SCfg	Model checking completed. No error has been found.	4	0	same
+cf_override	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_overridedef	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_def	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_mvset	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_view	sharp/SCfg	Model checking completed. No error has been found.	4	0	same
+cf_intset	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_strset	sharp/SCfg	Model checking completed. No error has been found.	8	0	same
+cf_inv1_w1	sharp/SCfg	Error: Invariant Inv1 is violated.	10	4	same
+cf_symcount	sharp/SCfg	Model checking completed. No error has been found.	4	0	same
+cf_comments	sharp/SCfg	Model checking completed. No error has been found.	12	0	same
+cf_nodead	sharp/SCfg	Model checking completed. No error has been found.	4	0	same
+cf_modsub	sharp/SCfgM	Model checking completed. No error has been found.	3	0	same
+cf_nosub	sharp/SCfgM	Error: Invariant Inv is violated.	6	6	same
+mb_cupop	sharp/SMem	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+mb_nestseq	sharp/SMem	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+mb_nestsubset	sharp/SMem	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+mb_nestfcns	sharp/SMem	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+mb_tuprcds	sharp/SMem	Error: Attempted to check if non-record	1	0	same
+mb_rcdfcns	sharp/SMem	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+mb_intbool	sharp/SMem	Error: Attempted to compare integer 1 with non-integer:	1	0	same
+mb_diffenum	sharp/SMem	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+mb_capenum	sharp/SMem	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+mb_diffint	sharp/SMem	Error: Attempted to check if the value:	1	0	same
+cx_inv_div	sharp/SCtx	Error: Evaluating invariant Inv_div failed.	2	2	same
+cx_next_div	sharp/SCtx	Error: The second argument of \div is 0.	2	2	same
+cx_inv_ovf	sharp/SCtx	Error: Evaluating invariant Inv_ovf failed.	2	2	same
+cx_next_ovf	sharp/SCtx	Error: Overflow when computing 2147483647+1	2	2	same
+cx_inv_mod	sharp/SCtx	Error: Evaluating invariant Inv_mod failed.	2	2	same
+cx_next_mod	sharp/SCtx	Error: The second argument of % should be a positive number, but instead it is:	2	2	same
+cx_inv_eq	sharp/SCtx	Error: Evaluating invariant Inv_eq failed.	2	2	same
+cx_next_eq	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_app	sharp/SCtx	Error: Evaluating invariant Inv_app failed.	2	2	same
+cx_next_app	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_fapp	sharp/SCtx	Error: Evaluating invariant Inv_fapp failed.	2	2	same
+cx_next_fapp	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_rec	sharp/SCtx	Error: Evaluating invariant Inv_rec failed.	2	2	same
+cx_next_rec	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_choose	sharp/SCtx	Error: Evaluating invariant Inv_choose failed.	2	2	same
+cx_next_choose	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_head	sharp/SCtx	Error: Evaluating invariant Inv_head failed.	2	2	same
+cx_next_head	sharp/SCtx	Error: Attempted to apply Head to the empty sequence.	2	2	same
+cx_inv_len	sharp/SCtx	Error: Evaluating invariant Inv_len failed.	2	2	same
+cx_next_len	sharp/SCtx	Error: The argument of Len should be a sequence, but instead it is:	2	2	same
+cx_inv_lt	sharp/SCtx	Error: Evaluating invariant Inv_lt failed.	2	2	same
+cx_next_lt	sharp/SCtx	Error: The second argument of < should be an integer, but instead it is:	2	2	same
+cx_inv_case	sharp/SCtx	Error: Evaluating invariant Inv_case failed.	2	2	same
+cx_next_case	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_nb	sharp/SCtx	Error: Evaluating invariant Inv_nb failed.	2	2	same
+cx_next_nb	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_nbif	sharp/SCtx	Error: Evaluating invariant Inv_nbif failed.	2	2	same
+cx_next_nbif	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_next_assert	sharp/SCtx	Error: The first argument of Assert evaluated to FALSE; the second argument was:	2	2	same
+cx_inv_enum	sharp/SCtx	Error: Evaluating invariant Inv_enum failed.	2	2	same
+cx_next_enum	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_nonfcn	sharp/SCtx	Error: Evaluating invariant Inv_nonfcn failed.	2	2	same
+cx_next_nonfcn	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_cmpmix	sharp/SCtx	Error: Evaluating invariant Inv_cmpmix failed.	2	2	same
+cx_next_cmpmix	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_subseq	sharp/SCtx	Error: Evaluating invariant Inv_subseq failed.	2	2	same
+cx_next_subseq	sharp/SCtx	Error: The third argument of SubSeq must be in the domain of its first argument:	2	2	same
+cx_inv_plusstr	sharp/SCtx	Error: Evaluating invariant Inv_plusstr failed.	2	2	same
+cx_next_plusstr	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_act_div	sharp/SCtx	Error: Evaluating action property Act_div failed.	2	3	same
+cx_act_nb	sharp/SCtx	Error: Evaluating action property Act_nb failed.	2	3	same
+cx_act_eq	sharp/SCtx	Error: Evaluating action property Act_eq failed.	2	3	same
+cx_act_case	sharp/SCtx	Error: Evaluating action property Act_case failed.	2	3	same
+cx_inv_div_w1	sharp/SCtx	Error: Evaluating invariant Inv_div failed.	2	2	same
+cx_next_div_w1	sharp/SCtx	Error: The second argument of \div is 0.	2	2	same
+cx_inv_eq_w1	sharp/SCtx	Error: Evaluating invariant Inv_eq failed.	2	2	same
+cx_next_eq_w1	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_nb_w1	sharp/SCtx	Error: Evaluating invariant Inv_nb failed.	2	2	same
+cx_next_nb_w1	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_case_w1	sharp/SCtx	Error: Evaluating invariant Inv_case failed.	2	2	same
+cx_next_case_w1	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+cx_inv_app_w1	sharp/SCtx	Error: Evaluating invariant Inv_app failed.	2	2	same
+cx_next_app_w1	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+ar_natstr	sharp/SArith	Error: Attempted to check if the value:	1	0	same
+ar_intstr	sharp/SArith	Error: Attempted to check if the value:	1	0	same
+sq_seqmemfcn	sharp/SSeq	Error: Attempted to check if the value:	1	0	same
+sq_seqdiff	sharp/SSeq	Model checking completed. No error has been found.	2	0	same
+sq_seqmemint	sharp/SSeq	Error: Attempted to check if the value:	1	0	same
+sq_seqmemset	sharp/SSeq	Error: Attempted to check if the value:	1	0	same
+tm_isfinnat	sharp/STlc	Error: Invariant E_isfinnat is violated by the initial state:	0	0	same
+tm_isfinseq	sharp/STlc	Error: Invariant E_isfinseq is violated by the initial state:	0	0	same
+mb_ok	sharp/SMem	Model checking completed. No error has been found.	2	0	same
+mb_fin	sharp/SMem	Model checking completed. No error has been found.	2	0	same
+mb_tupsubset	sharp/SMem	Error: Attempted to check if the non-enumerable value	1	0	same
+mb_fcns	sharp/SMem	Error: Attempted to check if 	1	0	same
+mb_rcds	sharp/SMem	Error: Attempted to check if non-record	1	0	same
+mb_prod	sharp/SMem	Error: Attempted to check if non-tuple	1	0	same
+mb_subset	sharp/SMem	Error: Attempted to check if the non-enumerable value	1	0	same
+mb_rcdprod	sharp/SMem	Error: Attempted to check if non-tuple	1	0	same
+mb_tupnat	sharp/SMem	Error: Attempted to check if the value:	1	0	same
+mb_boolint	sharp/SMem	Error: Attempted to check if the value:	1	0	same
+mb_intstring	sharp/SMem	Error: Attempted to check if the value:	1	0	same
+mb_rcdseq	sharp/SMem	Error: Attempted to check if the value:	1	0	same
+mb_setseq	sharp/SMem	Error: Attempted to check if the value:	1	0	same
+mb_setfcns	sharp/SMem	Error: Attempted to check if 	1	0	same
+mb_setprod	sharp/SMem	Error: Attempted to check if non-tuple	1	0	same
+mb_subsetmv	sharp/SMem	Error: Attempted to check if the non-enumerable value	1	0	same
+mb_fcnstr	sharp/SMem	Error: Attempted to check equality of the function <<"a", "a">> with the value:	1	0	same
+cx_inv_mem	sharp/SCtx	Error: Evaluating invariant Inv_mem failed.	2	2	same
+cx_next_mem	sharp/SCtx	Error: Attempted to check if the value:	2	2	same
+ar_ok	sharp/SArith	Error: 0^0 is undefined.	1	0	same
+fn_excint	sharp/SFcn	Error: Attempted to apply EXCEPT construct to the value 1.	1	0	same
+fn_fcninf	sharp/SFcn	Model checking completed. No error has been found.	2	0	same
+fn_appdom	sharp/SFcn	Error: In applying the function	1	0	same
+str_tmv	sharp/SStr	Error: Attempted to check equality of typed model value n_x and non-model value	1	0	same
+str_tmv2	sharp/SStr	Error: Attempted to check equality of typed model value n_x and non-model value	1	0	same
+str_tmvset	sharp/SStr	Error: Attempted to check equality of the typed model value n_x and the non-model value	1	0	same
+str_catrt	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_tupcat	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_appnon	sharp/SStr	Error: Evaluating an expression of the form t \o s when s is not a string:	1	0	same
+str_cattup	sharp/SStr	Error: Evaluating an expression of the form t \o s when s is not a string:	1	0	same
+str_subempty	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_seqnot	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_headempty	sharp/SStr	Error: Attempted to apply Head to the empty sequence.	1	0	same
+str_rtorder	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_tailone	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_seqempty	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_emptycat	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_catapp	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_subout	sharp/SStr	Error: The third argument of SubSeq must be in the domain of its first argument:	1	0	same
+str_tailapp	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_strconcat	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_strlen	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_strhead	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_strseq	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_strappend	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_strsubseq	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_strtail	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_mixfirst	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_mixsecond	sharp/SStr	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+str_mixlet	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_mixnot	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+str_mixset	sharp/SStr	Model checking completed. No error has been found.	2	0	same
+cf_assume	sharp/SCfg	Error: Assumption line 27, col 8 to line 27, col 12 of module SCfg is false.	0	0	same
+cx_inv_except	sharp/SCtx	Error: Evaluating invariant Inv_except failed.	2	2	same
+cx_next_except	sharp/SCtx	Error: TLC threw an unexpected exception.	2	2	same
+tm_assertnb	sharp/STlc	Error: The first argument of Assert evaluated to FALSE; the second argument was:	1	0	same
+tm_colonint	sharp/STlc	Error: Attempted to apply function:	1	0	same
+cx_inv_assert	sharp/SCtx	Error: Evaluating invariant Inv_assert failed.	2	2	same
+cx_act_assert	sharp/SCtx	Error: Evaluating action property Act_assert failed.	2	3	same
+eq_r10	sharp/SEq	Error: Attempted to check equality of the function <<2>> with the value:	1	0	same
+eq_r14	sharp/SEq	Error: Attempted to check equality of the function <<"a", "a">> with the value:	1	0	same
+eq_r29	sharp/SEq	Error: Attempted to check equality of the function <<"a">> with the value:	1	0	same
+eq_r1	sharp/SEq	Error: Attempted to check equality of record:	1	0	same
+eq_r2	sharp/SEq	Error: Attempted to check equality of record:	1	0	same
+eq_r3	sharp/SEq	Error: Attempted to compare an integer with non-integer:	1	0	same
+eq_r4	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r5	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r6	sharp/SEq	Error: Attempted to compare an integer with non-integer:	1	0	same
+eq_r7	sharp/SEq	Error: Attempted to check equality of record:	1	0	same
+eq_r8	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r9	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r11	sharp/SEq	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+eq_r12	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r13	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r15	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r16	sharp/SEq	Error: Attempted to check equality of string "aa" with non-string:	1	0	same
+eq_r17	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r18	sharp/SEq	Error: Attempted to compare an integer with non-integer:	1	0	same
+eq_r19	sharp/SEq	Error: Attempted to check equality of record:	1	0	same
+eq_r20	sharp/SEq	Error: Attempted to check equality of record:	1	0	same
+eq_r21	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r22	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r23	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r24	sharp/SEq	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+eq_r25	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+eq_r26	sharp/SEq	Error: Attempted to check equality of integer 2 with non-integer:	1	0	same
+eq_r27	sharp/SEq	Error: Attempted to check equality of record:	1	0	same
+eq_r28	sharp/SEq	Error: Attempted to compare an integer with non-integer:	1	0	same
+eq_r30	sharp/SEq	Model checking completed. No error has been found.	2	0	same
+mx_1	sharp/SMix	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+mx_2	sharp/SMix	Error: Attempted to compare string "a" with non-string:	1	0	same
+mx_3	sharp/SMix	Error: Attempted to compare string "a" with non-string:	1	0	same
+mx_4	sharp/SMix	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+mx_5	sharp/SMix	Error: Attempted to compare record:	1	0	same
+mx_6	sharp/SMix	Model checking completed. No error has been found.	2	0	same
+mx_7	sharp/SMix	Error: Attempted to compare string "a" with non-string:	1	0	same
+mx_8	sharp/SMix	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+mx_9	sharp/SMix	Error: Attempted to compare record:	1	0	same
+mx_10	sharp/SMix	Error: Attempted to compare boolean TRUE with non-boolean:	1	0	same
+ActionLevelPropB	tlcsuite/ActionLevelProp	Error: The property line 12, col 8 to line 12, col 17 of module ActionLevelProp is not correctly defined.	0	0	refused	failed: util.Assert$TLCRuntimeException: The property line 12, col 8 to line 12, col 17 of module ActionLevelProp is not correctly defined.
+ActionLevelPropA	tlcsuite/ActionLevelProp	Error: The property ActionLivePropA is not correctly defined.	0	0	refused	failed: util.Assert$TLCRuntimeException: The property ActionLivePropA is not correctly defined.
+ActionLevelPropD	tlcsuite/ActionLevelProp	Error: The property ActionLivePropD is not correctly defined.	0	0	refused	failed: util.Assert$TLCRuntimeException: The property ActionLivePropD is not correctly defined.
+ActionLevelPropC	tlcsuite/ActionLevelProp	Error: The property ActionLivePropC is not correctly defined.	0	0	refused	failed: util.Assert$TLCRuntimeException: The property ActionLivePropC is not correctly defined.
+ActionLevelPropE	tlcsuite/ActionLevelProp	Error: The property ActionLivePropE is not correctly defined.	0	0	refused	failed: util.Assert$TLCRuntimeException: The property ActionLivePropE is not correctly defined.
+AssertExpressionStack	tlcsuite/AssertExpressionStack	Error: The first argument of Assert evaluated to FALSE; the second argument was:	2	2	same
+AssignmentInit	tlcsuite/AssignmentInit	Model checking completed. No error has been found.	5	0	same
+AssignmentInitExpensive	tlcsuite/AssignmentInitExpensive	Model checking completed. No error has been found.	1	0	same
+AssignmentInitNeg	tlcsuite/AssignmentInitNeg	Model checking completed. No error has been found.	1	0	same
+AssignmentNext	tlcsuite/AssignmentNext	Model checking completed. No error has been found.	2	0	same
+AssignmentNext2	tlcsuite/AssignmentNext2	Model checking completed. No error has been found.	2	0	same
+AssignmentNext3	tlcsuite/AssignmentNext3	Model checking completed. No error has been found.	5	0	same
+BagsTest	tlcsuite/BagsTest	Model checking completed. No error has been found.	0	0	same
+BidirectionalTransitions1	tlcsuite/BidirectionalTransitions	Model checking completed. No error has been found.	3	0	same
+BidirectionalTransitions1Bx	tlcsuite/BidirectionalTransitions	Error: Temporal properties were violated.	3	3	same
+BidirectionalTransitions1By	tlcsuite/BidirectionalTransitions	Error: Temporal properties were violated.	3	3	same
+BidirectionalTransitions2	tlcsuite/BidirectionalTransitions	Model checking completed. No error has been found.	4	0	same
+BidirectionalTransitions2Cx	tlcsuite/BidirectionalTransitions	Error: Temporal properties were violated.	4	4	same
+BidirectionalTransitions2Cy	tlcsuite/BidirectionalTransitions	Error: Temporal properties were violated.	4	4	same
+CodePlexBug21	tlcsuite/CodePlexBug21	Model checking completed. No error has been found.	0	0	same
+Continue	tlcsuite/Continue	Error: Invariant Inv1 is violated.	2	2	same
+DepthFirstErrorTrace	tlcsuite/DepthFirstErrorTrace	Error: Invariant Inv is violated.	8	8	same
+DepthFirstTerminate	tlcsuite/DepthFirstTerminate	Model checking completed. No error has been found.	349	0	same
+DieHardAliasSub	tlcsuite/DieHardAlias	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+tlcs_DieHard	tlcsuite/DieHard	Error: Invariant Inv is violated.	54	7	same
+DieHardAliasSub2	tlcsuite/DieHardAlias	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+DieHardAliasSup	tlcsuite/DieHardAlias	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+DiffTraceAlias	tlcsuite/DiffTraceAlias	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+DiffTrace	tlcsuite/DiffTrace	Error: Invariant InvD is violated.	5	5	same
+DiffTraceAliasLasso	tlcsuite/DiffTraceAlias	Error: The property ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property ALIAS specified in the configuration file
+DiffTraceAliasSafetyProp	tlcsuite/DiffTraceAlias	Error: The property ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property ALIAS specified in the configuration file
+DiffTraceFailingAlias	tlcsuite/DiffTraceAlias	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+DiffTraceMixedAlias	tlcsuite/DiffTraceAlias	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+DiffTraceLasso	tlcsuite/DiffTraceAlias	Error: Temporal properties were violated.	5	6	same
+DiffTraceMixedAliasLasso	tlcsuite/DiffTraceAlias	Error: The property ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property ALIAS specified in the configuration file
+DiffTraceSafetyProp	tlcsuite/DiffTraceAlias	Error: Temporal properties were violated.	5	6	same
+DiffTraceThreeStates	tlcsuite/DiffTrace	Error: Invariant InvB is violated.	3	3	same
+DiffTraceTwoStates	tlcsuite/DiffTrace	Error: Invariant InvA is violated.	2	2	same
+DiffTraceTypeChange	tlcsuite/DiffTraceTypeChange	Error: Invariant Inv is violated.	4	4	same
+DiffTraceTypeChangeLasso	tlcsuite/DiffTraceTypeChange	Error: Temporal properties were violated.	4	5	same
+DistributedTrace	tlcsuite/DistributedTrace	Error: Invariant Inv is violated.	20	11	same
+Empty	tlcsuite/Empty	Model checking completed. No error has been found.	0	0	same
+EmptySetEqStatesRcd	tlcsuite/EmptySetEqStates	Model checking completed. No error has been found.	1	0	same
+EvaluatingValueTest	tlcsuite/EvaluatingValueTest	Error: Evaluating invariant Inv failed.	2	2	same
+FingerprintExceptionHang	tlcsuite/FingerprintExceptionHang	Error: Evaluating invariant TypeOK failed.	3	2	same
+FingerprintExceptionInit	tlcsuite/FingerprintExceptionInit	Error: Overflow when computing the number of elements in:	0	0	same
+Github1037	tlcsuite/Github1037	Model checking completed. No error has been found.	5	0	same
+Github1145	tlcsuite/Github1145	Error: Assumption line 8, col 8 to line 9, col 49 of module Github1145 is false.	0	0	same
+Github1198a	tlcsuite/Github1198	Model checking completed. No error has been found.	2	0	same
+Github1198b	tlcsuite/Github1198	Model checking completed. No error has been found.	2	0	same
+Github1198c	tlcsuite/Github1198	Model checking completed. No error has been found.	2	0	same
+Github1198d	tlcsuite/Github1198	Model checking completed. No error has been found.	2	0	same
+Github1198e	tlcsuite/Github1198	Model checking completed. No error has been found.	2	0	same
+Github1198f	tlcsuite/Github1198	Model checking completed. No error has been found.	2	0	same
+Github1198g	tlcsuite/Github1198	Model checking completed. No error has been found.	2	0	same
+Github1198h	tlcsuite/Github1198	Model checking completed. No error has been found.	2	0	same
+Github1244b	tlcsuite/Github1244	Error: No next state actions defined to generate successor states from.	0	0	same
+Github1244c	tlcsuite/Github1244	Model checking completed. No error has been found.	2	0	same
+Github1389StateGuard	tlcsuite/Github1389StateGuard	Error: TLC cannot handle the temporal formula line 20, col 9 to line 20, col 13 of module Github1389StateGuard	0	0	refused	refused: temporal formula TLC cannot check: TLC cannot handle the temporal formula line 20, col 9 to line 20, col 13 of module Github1389StateGuard
+Github1394a	tlcsuite/Github1394	Error: The property BoxTypeOK specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property BoxTypeOK specified in the configuration file
+Github1394b	tlcsuite/Github1394	Error: The property SpecTypeOK specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SpecTypeOK specified in the configuration file
+Github1394c	tlcsuite/Github1394	Error: The property SpecSmall specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SpecSmall specified in the configuration file
+Github1394d	tlcsuite/Github1394	Error: The property SpecReachesTwo specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SpecReachesTwo specified in the configuration file
+Github1394e	tlcsuite/Github1394	Error: The property SpecReachesFive specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SpecReachesFive specified in the configuration file
+Github1394f	tlcsuite/Github1394Ext	Error: The property SpecTypeOK specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SpecTypeOK specified in the configuration file
+Github1394g	tlcsuite/Github1394	Error: The invariant Small specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant Small specified in the configuration file
+Github1394h	tlcsuite/Github1394	Error: The operator SpecTypeOK, which equals line 13, col 1 to line 13, col 38 of module Github1394,	0	0	refused	failed: util.Assert$TLCRuntimeException: The operator SpecTypeOK, which equals line 13, col 1 to line 13, col 38 of module Github1394,
+Github1394i	tlcsuite/Github1394	Error: The property SpecTypeOK specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SpecTypeOK specified in the configuration file
+Github1394j	tlcsuite/Github1394	Error: The invariant SpecTypeOK specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant SpecTypeOK specified in the configuration file
+Github1394k	tlcsuite/Github1394Inst	Error: The property SpecTypeOK specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SpecTypeOK specified in the configuration file
+Github1394l	tlcsuite/Github1394Inst	Error: The property SpecSmall specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SpecSmall specified in the configuration file
+Github1394m	tlcsuite/Github1394Ext	Error: The operator A!SpecSmall, which equals line 3, col 1 to line 3, col 40 of module Github1394Ext,	0	0	refused	failed: util.Assert$TLCRuntimeException: The operator A!SpecSmall, which equals line 3, col 1 to line 3, col 40 of module Github1394Ext,
+Github1394n	tlcsuite/Github1394	Error: The property SmallAP specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property SmallAP specified in the configuration file
+Github1445b	tlcsuite/Github1445	Error: Temporal formulas containing actions must be of forms <>[]A or []<>A.	0	0	refused	refused: temporal formula TLC cannot check: Temporal formulas containing actions must be of forms <>[]A or []<>A.
+Github1445c	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	same
+Github1445d	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	same
+Github1445f	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	same
+Github1445g	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	same
+Github1445e	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	same
+Github1445i	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	refused	refused: standard operator TLCSet
+Github1445j	tlcsuite/Github1445	Error: Evaluating invariant AllCache failed.	10	2	refused	refused: standard operator TLCSet
+Github1445k	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	same
+Github1445l	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	same
+Github1455	tlcsuite/Github1455	Model checking completed. No error has been found.	1	0	same
+Github1487	tlcsuite/Github1487	Model checking completed. No error has been found.	256	0	same
+Github1497	tlcsuite/Github1497	Error: Temporal properties were violated.	2	3	same
+Github1521	tlcsuite/Github1521	Model checking completed. No error has been found.	3	0	same
+Github1521A	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521B	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521C	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521D	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521E	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521F	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521G	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521H	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521I	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521J	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521K	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1521L	tlcsuite/Github1521	Error: The invariant AllCorrect specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant AllCorrect specified in the configuration file
+Github1524GotoDone	tlcsuite/Github1524GotoDone	Error: Invariant Inv is violated.	3	3	same
+Github179a	tlcsuite/Github179a	Error: Evaluating assumption line 16, col 8 to line 16, col 46 of module Github179a failed.	0	0	same
+Github179b	tlcsuite/Github179b	Error: Attempted to apply the operator overridden by the Java method	0	0	same
+Github361	tlcsuite/Github361	Model checking completed. No error has been found.	1	0	same
+Github1445h	tlcsuite/Github1445	Model checking completed. No error has been found.	16392	0	same
+Github391	tlcsuite/Github391	Model checking completed. No error has been found.	0	0	same
+Github407	tlcsuite/Github407	Model checking completed. No error has been found.	4	0	same
+Github461	tlcsuite/Github461	Error: The first argument of Assert evaluated to FALSE; the second argument was:	5	5	same
+Github525	tlcsuite/Github525	Model checking completed. No error has been found.	5	0	same
+Github648	tlcsuite/Github648	Error: Invariant Inv is violated by the initial state:	0	0	refused	refused: non-constant override Graph
+Github687specA	tlcsuite/Github687spec	Error: The configuration file did not specify the initial state predicate.	0	0	refused	failed: util.Assert$TLCRuntimeException: The configuration file did not specify the initial state predicate.
+Github687specB	tlcsuite/Github687spec	Model checking completed. No error has been found.	7	0	same
+Github687specC	tlcsuite/Github687spec	Model checking completed. No error has been found.	7	0	same
+Github687specD	tlcsuite/Github687spec	Error: The spec is trivially false because ModInsanityCheck is false.	0	0	refused	failed: util.Assert$TLCRuntimeException: The spec is trivially false because ModInsanityCheck is false.
+Github687specInitNext	tlcsuite/Github687spec	Model checking completed. No error has been found.	7	0	same
+Github687specPrime	tlcsuite/Github687spec	Error: Temporal properties were violated.	7	7	same
+Github710d	tlcsuite/Github710d	Error: Temporal properties were violated.	4	5	same
+Github710dFair	tlcsuite/Github710d	Error: Temporal properties were violated.	4	5	same
+Github710e	tlcsuite/Github710e	Error: Temporal properties were violated.	3	4	same
+Github710eFair	tlcsuite/Github710e	Error: Temporal properties were violated.	3	4	same
+Github715	tlcsuite/Github715	Error: The operator x, which equals line 2, col 10 to line 2, col 10 of module Github715,	0	0	refused	failed: util.Assert$TLCRuntimeException: The operator x, which equals line 2, col 10 to line 2, col 10 of module Github715,
+Github715b	tlcsuite/Github715	Error: The operator x, which equals line 2, col 10 to line 2, col 10 of module Github715,	0	0	refused	failed: util.Assert$TLCRuntimeException: The operator x, which equals line 2, col 10 to line 2, col 10 of module Github715,
+Github715c	tlcsuite/Github715	Model checking completed. No error has been found.	2	0	same
+Github715d	tlcsuite/Github715	Model checking completed. No error has been found.	2	0	same
+Github725b	tlcsuite/Github725b	Model checking completed. No error has been found.	4	0	same
+Github725d	tlcsuite/Github725d	Error: In evaluation, the identifier a is either undefined or not an operator.	1	0	same
+Github726	tlcsuite/Github726	Model checking completed. No error has been found.	0	0	same
+Github746	tlcsuite/Github746	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+Github790	tlcsuite/Github790	Model checking completed. No error has been found.	1	0	same
+Github971a	tlcsuite/Github971	Error: Temporal properties were violated.	2	6	same
+Github971b	tlcsuite/Github971	Error: Temporal properties were violated.	3	6	same
+Github971c	tlcsuite/Github971	Error: Temporal properties were violated.	4	5	same
+Github971d	tlcsuite/Github971	Error: Temporal properties were violated.	2	5	same
+IncompleteNext	tlcsuite/IncompleteNext	Error: Successor state is not completely specified by the next-state action. The following variable is not assigned: y.	1	2	same
+IncompleteNextMultipleActions	tlcsuite/IncompleteNextMultipleActions	Error: Successor state is not completely specified by action A1 of the next-state relation. The following variables are not assigned: y, z.	1	2	same
+InitialLivenessEvaluationErrorInvariantOnly	tlcsuite/InitialLivenessEvaluationError	Error: Invariant Inv is violated.	2	2	same
+LazySetPredDiskStateQueue	tlcsuite/LazySetPredDiskStateQueue	Model checking completed. No error has been found.	256	0	same
+LazySetPredDiskStateQueueb	tlcsuite/LazySetPredDiskStateQueue	Error: Invariant Violated is violated.	193	4	same
+LetDef1Boxedb	tlcsuite/LetDef1Boxed	Error: TLC cannot handle the temporal formula line 19, col 10 to line 19, col 22 of module LetDef1Boxed	0	0	refused	refused: temporal formula TLC cannot check: TLC cannot handle the temporal formula line 19, col 10 to line 19, col 22 of module LetDef1Boxed
+LazyValueDiskStateQueue	tlcsuite/LazyValueDiskStateQueue	Model checking completed. No error has been found.	256	0	same
+LetDef1Boxedc	tlcsuite/LetDef1Boxed	Error: The configuration file did not specify the initial state predicate.	0	0	refused	failed: util.Assert$TLCRuntimeException: The configuration file did not specify the initial state predicate.
+LetDef1Boxedd	tlcsuite/LetDef1Boxed	Error: The configuration file did not specify the initial state predicate.	0	0	refused	failed: util.Assert$TLCRuntimeException: The configuration file did not specify the initial state predicate.
+LetDef2Boxedb	tlcsuite/LetDef2Boxed	Error: TLC cannot handle the temporal formula line 20, col 10 to line 20, col 15 of module LetDef2Boxed	0	0	refused	refused: temporal formula TLC cannot check: TLC cannot handle the temporal formula line 20, col 10 to line 20, col 15 of module LetDef2Boxed
+LetDef2Boxedc	tlcsuite/LetDef2Boxed	Error: The configuration file did not specify the initial state predicate.	0	0	refused	failed: util.Assert$TLCRuntimeException: The configuration file did not specify the initial state predicate.
+LetDef2Boxedd	tlcsuite/LetDef2Boxed	Error: The configuration file did not specify the initial state predicate.	0	0	refused	failed: util.Assert$TLCRuntimeException: The configuration file did not specify the initial state predicate.
+LivenessConstraintWarning	tlcsuite/LivenessConstraintWarning	Model checking completed. No error has been found.	5	0	same
+MinimalSetOfInitStates	tlcsuite/MinimalSetOfInitStates	Model checking completed. No error has been found.	6	0	same
+MinimalSetOfNextStates	tlcsuite/MinimalSetOfNextStates	Error: The invariant _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant _POSSIBLE specified in the configuration file
+MinimumDiameter	tlcsuite/MinimumDiameter	Model checking completed. No error has been found.	1	0	same
+NormalizationLiveness	tlcsuite/NormalizationLiveness	Error: Temporal properties were violated.	2	2	same
+NormalizationTLCSet	tlcsuite/NormalizationTLCSet	Model checking completed. No error has been found.	2	0	refused	refused: standard operator TLCSet
+PrintTraceException	tlcsuite/PrintTraceException	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+RandomElement	tlcsuite/RandomElement	Error: Invariant Inv is violated.	782	11	refused	refused: standard operator RandomElement
+RandomElementXandY	tlcsuite/RandomElementXandY	Model checking completed. No error has been found.	1	0	refused	refused: standard operator RandomElement
+RandomSubset	tlcsuite/RandomSubset	Error: Evaluating assumption line 33, col 8 to line 33, col 54 of module RandomSubset failed.	0	0	refused	refused: standard operator RandomSubset
+RandomSubsetEmpty	tlcsuite/RandomSubsetEmpty	Error: Evaluating assumption line 13, col 8 to line 13, col 35 of module RandomSubsetEmpty failed.	0	0	same
+RandomSubsetNextTuples	tlcsuite/RandomSubsetNextTuples	Error: Attempted to apply the operator overridden by the Java method	0	0	refused	refused: standard operator RandomSubset
+RandomSubsetSetOfFcns	tlcsuite/RandomSubsetSetOfFcns	Error: Evaluating assumption line 22, col 8 to line 22, col 54 of module RandomSubsetSetOfFcns failed.	0	0	refused	refused: standard operator RandomSubset
+SetPredValue	tlcsuite/SetPredValue	Model checking completed. No error has been found.	0	0	same
+StandardModules	tlcsuite/StandardModules	Model checking completed. No error has been found.	0	0	same
+SubseteqNextState	tlcsuite/SubseteqNextState	Error: The invariant _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant _POSSIBLE specified in the configuration file
+SubsetEq	tlcsuite/SubsetEq	Model checking completed. No error has been found.	1	0	same
+TLCGetLevel	tlcsuite/TLCGetLevel	Error: The action constraint POSTCONDITION specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The action constraint POSTCONDITION specified in the configuration file
+TLCGetNamedUndefined	tlcsuite/TLCGetNamedUndefined	Error: The configuration file substitutes constant A with non-constant diameter	0	0	refused	failed: util.Assert$TLCRuntimeException: The configuration file substitutes constant A with non-constant diameter
+TLCGetNonDeterminism	tlcsuite/TLCGetNonDeterminism	Error: Temporal properties were violated.	4	5	refused	refused: standard operator TLCSet
+TLCSet	tlcsuite/TLCSet	Error: Evaluating assumption line 4, col 8 to line 4, col 36 of module TLCSet failed.	0	0	refused	refused: standard operator TLCGet
+TemporalDoubleNegationAlwaysDoubleNegation	tlcsuite/TemporalDoubleNegation	Error: Temporal properties were violated.	4	5	same
+TemporalDoubleNegationAlwaysDual	tlcsuite/TemporalDoubleNegation	Error: Temporal properties were violated.	4	5	same
+TemporalDoubleNegationEventuallyDoubleNegation	tlcsuite/TemporalDoubleNegation	Error: Temporal properties were violated.	4	5	same
+TemporalDoubleNegationFairEventuallyDoubleNegation	tlcsuite/TemporalDoubleNegation	Error: Temporal properties were violated.	4	5	same
+TemporalDoubleNegationFairLeadsToDual	tlcsuite/TemporalDoubleNegation	Error: Temporal properties were violated.	4	5	same
+TemporalDoubleNegationImplicationDoubleNegation	tlcsuite/TemporalDoubleNegation	Error: Temporal properties were violated.	4	5	same
+TemporalDoubleNegationImplicationTautology	tlcsuite/TemporalDoubleNegation	Error: Temporal properties were violated.	4	5	same
+TemporalDoubleNegationLeadsToDual	tlcsuite/TemporalDoubleNegation	Error: Temporal properties were violated.	4	5	same
+Test2	tlcsuite/Test2	Error: The property POSTCONDITION specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property POSTCONDITION specified in the configuration file
+Test2PostCondition	tlcsuite/Test2	Error: The property POSTCONDITION specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property POSTCONDITION specified in the configuration file
+Test2a	tlcsuite/Test2a	Error: Temporal properties were violated.	5	5	same
+Test4	tlcsuite/Test4	Error: Assumption line 4, col 8 to line 4, col 19 of module Test4 is false.	0	0	same
+TraceWithLargeSetOfInitialStatesTest	tlcsuite/TraceWithLargeSetOfInitialStatesTest	Error: Invariant Inv is violated.	12	2	same
+UnicodeStringDiskStateQueue	tlcsuite/UnicodeStringDiskStateQueue	Model checking completed. No error has been found.	22	0	same
+testinvalidinvariant	tlcsuite/testinvalidinvariant	Error: The invariant Invariant is not a state predicate (one with no primes or temporal operators).	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant Invariant is not a state predicate (one with no primes or temporal operators).
+AS	tlcsuite/AS/AS	Error: No next state actions defined to generate successor states from.	0	0	same
+Bakery	tlcsuite/pcal/Bakery	Error: The constraint _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The constraint _POSSIBLE specified in the configuration file
+CBakery	tlcsuite/pcal/CBakery	Model checking completed. No error has been found.	486	0	same
+CDiningPhilosophers	tlcsuite/pcal/CDiningPhilosophers	Model checking completed. No error has been found.	118	0	same
+DetlefSpec	tlcsuite/pcal/DetlefSpec	Model checking completed. No error has been found.	15	0	same
+Dijkstra1	tlcsuite/pcal/Dijkstra1	Error: The property _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property _POSSIBLE specified in the configuration file
+tlcs_pcal_DiningPhilosophers	tlcsuite/pcal/DiningPhilosophers	Model checking completed. No error has been found.	118	0	same
+Euclid	tlcsuite/pcal/Euclid	Error: The invariant _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant _POSSIBLE specified in the configuration file
+Euclid3	tlcsuite/pcal/Euclid3	Model checking completed. No error has been found.	94	0	same
+FairSeq	tlcsuite/pcal/FairSeq	Error: The property _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property _POSSIBLE specified in the configuration file
+FastMutex	tlcsuite/pcal/FastMutex	Error: The property _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property _POSSIBLE specified in the configuration file
+FastMutex2	tlcsuite/pcal/FastMutex2	Model checking completed. No error has been found.	1415	0	same
+FastMutex3	tlcsuite/pcal/FastMutex3	Model checking completed. No error has been found.	1415	0	same
+FastMutexWithGoto	tlcsuite/pcal/FastMutexWithGoto	Model checking completed. No error has been found.	1415	0	same
+FastMutexWithGoto2	tlcsuite/pcal/FastMutexWithGoto2	Model checking completed. No error has been found.	15900	0	same
+Fischer	tlcsuite/pcal/Fischer	Error: The property _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property _POSSIBLE specified in the configuration file
+Github136	tlcsuite/pcal/Github136	Model checking completed. No error has been found.	2	0	same
+Github1524	tlcsuite/pcal/Github1524	Error: Invariant Inv is violated.	4	4	same
+Github776	tlcsuite/pcal/Github776	Model checking completed. No error has been found.	7	0	same
+MacroQuicksort	tlcsuite/pcal/MacroQuicksort	Model checking completed. No error has been found.	31092	0	same
+MacroRealQuicksort	tlcsuite/pcal/MacroRealQuicksort	Model checking completed. No error has been found.	27336	0	same
+MergeSort	tlcsuite/pcal/MergeSort	Error: The invariant _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant _POSSIBLE specified in the configuration file
+PcalPaxos	tlcsuite/pcal/PcalPaxos	Error: Deadlock reached.	299	5	same
+Peterson	tlcsuite/pcal/Peterson	Error: The invariant _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant _POSSIBLE specified in the configuration file
+Quicksort	tlcsuite/pcal/Quicksort	Model checking completed. No error has been found.	933	0	same
+Quicksort2Procs	tlcsuite/pcal/Quicksort2Procs	Model checking completed. No error has been found.	361	0	same
+QuicksortMacro	tlcsuite/pcal/QuicksortMacro	Model checking completed. No error has been found.	306	0	same
+RAB	tlcsuite/pcal/RAB	Error: Invariant Consistency is violated.	350	7	same
+RealQuicksort	tlcsuite/pcal/RealQuicksort	Model checking completed. No error has been found.	495	0	same
+RealQuicksort2	tlcsuite/pcal/RealQuicksort2	Model checking completed. No error has been found.	612	0	same
+SBB	tlcsuite/pcal/SBB	Error: Invariant Immutability is violated.	1617	15	same
+Detlefs	tlcsuite/pcal/Detlefs	Model checking completed. No error has been found.	952912	0	same
+SemaphoreMutex	tlcsuite/pcal/SemaphoreMutex	Error: The property _POSSIBLE specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property _POSSIBLE specified in the configuration file
+SyncCons	tlcsuite/pcal/SyncCons	Model checking completed. No error has been found.	8754	0	same
+TreeBarrier	tlcsuite/pcal/TreeBarrier	Model checking completed. No error has been found.	2095	0	same
+ULEuclid	tlcsuite/pcal/ULEuclid	Model checking completed. No error has been found.	6352	0	same
+ULEvenOdd	tlcsuite/pcal/ULEvenOdd	Model checking completed. No error has been found.	13	0	same
+StarkMutex	tlcsuite/pcal/StarkMutex	Model checking completed. No error has been found.	23168	0	same
+ULQuicksortMacro	tlcsuite/pcal/ULQuicksortMacro	Model checking completed. No error has been found.	258	0	same
+etest1	tlcsuite/suite/etest1	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+etest10	tlcsuite/suite/etest10	Error: Attempted to check if the value:	0	0	same
+etest11	tlcsuite/suite/etest11	Error: Attempted to check if the value:	0	0	same
+etest12	tlcsuite/suite/etest12	Error: Evaluating assumption line 6, col 6 to line 8, col 43 of module etest12 failed.	0	0	same
+etest13	tlcsuite/suite/etest13	Error: Evaluating assumption line 6, col 6 to line 8, col 43 of module etest13 failed.	0	0	same
+etest14	tlcsuite/suite/etest14	Error: Evaluating assumption line 5, col 3 to line 5, col 56 of module etest14 failed.	0	0	same
+etest16	tlcsuite/suite/etest16	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+etest15	tlcsuite/suite/etest15	Error: Evaluating assumption line 8, col 9 to line 8, col 59 of module etest15 failed.	0	0	same
+etest2	tlcsuite/suite/etest2	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+etest3	tlcsuite/suite/etest3	Error: Deadlock reached.	2	2	same
+etest4	tlcsuite/suite/etest4	Error: A non-function (a model value) was applied as a function.	0	0	same
+etest5	tlcsuite/suite/etest5	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+etest7	tlcsuite/suite/etest7	Error: The configuration file substitutes constant C with non-constant Foo - specifically: In evaluation, the identifier x is either undefined or not an operator.	0	0	refused	failed: util.Assert$TLCRuntimeException: The configuration file substitutes constant C with non-constant Foo - specifically: In evaluation, the identifier x is either undefined or not an operator.
+etest8	tlcsuite/suite/etest8	Error: The first argument of Assert evaluated to FALSE; the second argument was:	4	3	same
+etest9	tlcsuite/suite/etest9	Error: Attempted to check if the value:	0	0	same
+test1	tlcsuite/suite/test1	Model checking completed. No error has been found.	1	0	same
+test10	tlcsuite/suite/test10	Model checking completed. No error has been found.	1	0	same
+test11	tlcsuite/suite/test11	Model checking completed. No error has been found.	1	0	same
+test12	tlcsuite/suite/test12	Model checking completed. No error has been found.	1	0	same
+test13	tlcsuite/suite/test13	Model checking completed. No error has been found.	1	0	same
+test14	tlcsuite/suite/test14	Model checking completed. No error has been found.	1	0	same
+test15	tlcsuite/suite/test15	Model checking completed. No error has been found.	1	0	same
+test16	tlcsuite/suite/test16	Model checking completed. No error has been found.	1	0	same
+test18	tlcsuite/suite/test18	Model checking completed. No error has been found.	1	0	same
+test2	tlcsuite/suite/test2	Model checking completed. No error has been found.	1	0	same
+test19	tlcsuite/suite/test19	Model checking completed. No error has been found.	400000	0	same
+test20	tlcsuite/suite/test20	Model checking completed. No error has been found.	1	0	same
+test201a	tlcsuite/suite/test201a	Error: The constant parameter A is not assigned a value by the configuration file.	0	0	refused	failed: util.Assert$TLCRuntimeException: The constant parameter A is not assigned a value by the configuration file.
+test201	tlcsuite/suite/test201	Model checking completed. No error has been found.	0	0	same
+test202	tlcsuite/suite/test202	Model checking completed. No error has been found.	0	0	same
+test203a	tlcsuite/suite/test203a	Error: The constant parameter A is not assigned a value by the configuration file.	0	0	refused	failed: util.Assert$TLCRuntimeException: The constant parameter A is not assigned a value by the configuration file.
+test204	tlcsuite/suite/test204	Model checking completed. No error has been found.	0	0	same
+test205	tlcsuite/suite/test205	Model checking completed. No error has been found.	0	0	same
+test206a	tlcsuite/suite/test206a	Error: The constant parameter A5 is not assigned a value by the configuration file.	0	0	refused	failed: util.Assert$TLCRuntimeException: The constant parameter A5 is not assigned a value by the configuration file.
+test207	tlcsuite/suite/test207	Model checking completed. No error has been found.	0	0	same
+test208	tlcsuite/suite/test208	Model checking completed. No error has been found.	0	0	same
+test209	tlcsuite/suite/test209	Model checking completed. No error has been found.	0	0	same
+test21	tlcsuite/suite/test21	Model checking completed. No error has been found.	2	0	same
+test210	tlcsuite/suite/test210	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test212	tlcsuite/suite/test212	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test213	tlcsuite/suite/test213	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test214	tlcsuite/suite/test214	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test215	tlcsuite/suite/test215	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test217	tlcsuite/suite/test217	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test216	tlcsuite/suite/test216	Model checking completed. No error has been found.	7	0	same
+test219a	tlcsuite/suite/test219a	Error: The constant parameter C is not assigned a value by the configuration file.	0	0	refused	failed: util.Assert$TLCRuntimeException: The constant parameter C is not assigned a value by the configuration file.
+test22	tlcsuite/suite/test22	Model checking completed. No error has been found.	64	0	same
+test220	tlcsuite/suite/test220	Error: Evaluating assumption line 7, col 8 to line 7, col 40 of module test220 failed.	0	0	refused	refused: assumption with non-constant operator
+test23	tlcsuite/suite/test23	Model checking completed. No error has been found.	1	0	same
+test24	tlcsuite/suite/test24	Model checking completed. No error has been found.	2	0	same
+test25	tlcsuite/suite/test25	Model checking completed. No error has been found.	1	0	same
+test26	tlcsuite/suite/test26	Model checking completed. No error has been found.	1	0	same
+test28	tlcsuite/suite/test28	Model checking completed. No error has been found.	1	0	same
+test29	tlcsuite/suite/test29	Model checking completed. No error has been found.	1	0	same
+test27	tlcsuite/suite/test27	Model checking completed. No error has been found.	63504	0	same
+test30-true	tlcsuite/suite/test30-true	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test3	tlcsuite/suite/test3	Model checking completed. No error has been found.	1	0	same
+test30	tlcsuite/suite/test30	Model checking completed. No error has been found.	1	0	same
+test31	tlcsuite/suite/test31	Model checking completed. No error has been found.	3	0	same
+test32	tlcsuite/suite/test32	Model checking completed. No error has been found.	1	0	same
+test33	tlcsuite/suite/test33	Model checking completed. No error has been found.	117649	0	same
+test34	tlcsuite/suite/test34	Model checking completed. No error has been found.	1	0	same
+test35	tlcsuite/suite/test35	Model checking completed. No error has been found.	1	0	same
+test36	tlcsuite/suite/test36	Model checking completed. No error has been found.	1	0	same
+test37	tlcsuite/suite/test37	Model checking completed. No error has been found.	1	0	same
+test38	tlcsuite/suite/test38	Model checking completed. No error has been found.	1	0	same
+test39	tlcsuite/suite/test39	Model checking completed. No error has been found.	3	0	same
+test4	tlcsuite/suite/test4	Model checking completed. No error has been found.	1	0	same
+test40	tlcsuite/suite/test40	Model checking completed. No error has been found.	1	0	same
+test41	tlcsuite/suite/test41	Model checking completed. No error has been found.	1	0	same
+test42	tlcsuite/suite/test42	Model checking completed. No error has been found.	1	0	same
+test43	tlcsuite/suite/test43	Model checking completed. No error has been found.	1	0	same
+test44	tlcsuite/suite/test44	Model checking completed. No error has been found.	1	0	same
+test46	tlcsuite/suite/test46	Model checking completed. No error has been found.	6	0	same
+test47	tlcsuite/suite/test47	Model checking completed. No error has been found.	3	0	same
+test48	tlcsuite/suite/test48	Model checking completed. No error has been found.	1	0	same
+test49	tlcsuite/suite/test49	Model checking completed. No error has been found.	1	0	same
+test49b	tlcsuite/suite/test49b	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test49a	tlcsuite/suite/test49a	Model checking completed. No error has been found.	1	0	same
+test49c	tlcsuite/suite/test49c	Error: Parsing or semantic analysis failed.	0	0	refused	failed: util.Assert$TLCRuntimeException: Parsing or semantic analysis failed.
+test5	tlcsuite/suite/test5	Model checking completed. No error has been found.	1	0	same
+test50	tlcsuite/suite/test50	Model checking completed. No error has been found.	1	0	same
+test51	tlcsuite/suite/test51	Model checking completed. No error has been found.	0	0	same
+test52	tlcsuite/suite/test52	Model checking completed. No error has been found.	2	0	same
+test53	tlcsuite/suite/test53	Model checking completed. No error has been found.	1	0	same
+test54	tlcsuite/suite/test54	Model checking completed. No error has been found.	1	0	same
+test55	tlcsuite/suite/test55	Model checking completed. No error has been found.	2	0	same
+test56	tlcsuite/suite/test56	Model checking completed. No error has been found.	6	0	same
+test57	tlcsuite/suite/test57	Error: Invariant Invariant1 is violated by the initial state:	0	0	same
+test58	tlcsuite/suite/test58	Model checking completed. No error has been found.	0	0	same
+test59	tlcsuite/suite/test59	Model checking completed. No error has been found.	5	0	same
+test6	tlcsuite/suite/test6	Model checking completed. No error has been found.	1	0	same
+test61	tlcsuite/suite/test61	Error: The configuration file did not specify the initial state predicate.	0	0	refused	failed: util.Assert$TLCRuntimeException: The configuration file did not specify the initial state predicate.
+test60	tlcsuite/suite/test60	Model checking completed. No error has been found.	0	0	same
+test62	tlcsuite/suite/test62	Model checking completed. No error has been found.	0	0	same
+test63	tlcsuite/suite/test63	Model checking completed. No error has been found.	216	0	same
+test63a	tlcsuite/suite/test63a	Model checking completed. No error has been found.	12	0	same
+test64	tlcsuite/suite/test64	Model checking completed. No error has been found.	2	0	same
+test64a	tlcsuite/suite/test64a	Model checking completed. No error has been found.	2	0	same
+test65	tlcsuite/suite/test65	Model checking completed. No error has been found.	0	0	same
+test65a	tlcsuite/suite/test65a	Model checking completed. No error has been found.	0	0	same
+test7	tlcsuite/suite/test7	Model checking completed. No error has been found.	1	0	same
+test8	tlcsuite/suite/test8	Model checking completed. No error has been found.	1	0	same
+test9	tlcsuite/suite/test9	Model checking completed. No error has been found.	1	0	same
+test99	tlcsuite/suite/test99	Model checking completed. No error has been found.	1	0	same
+test999	tlcsuite/suite/test999	Model checking completed. No error has been found.	1	0	same
+A	tlcsuite/coverage/A	Model checking completed. No error has been found.	3	0	same
+B	tlcsuite/coverage/B	Model checking completed. No error has been found.	2	0	same
+C	tlcsuite/coverage/C	Model checking completed. No error has been found.	20	0	same
+CoverageStatistics	tlcsuite/coverage/CoverageStatistics	Model checking completed. No error has been found.	19	0	same
+D	tlcsuite/coverage/D	Model checking completed. No error has been found.	3	0	same
+E	tlcsuite/coverage/E	Model checking completed. No error has been found.	9	0	same
+F	tlcsuite/coverage/F	Model checking completed. No error has been found.	2	0	same
+G	tlcsuite/coverage/G	Model checking completed. No error has been found.	1	0	same
+Github314	tlcsuite/coverage/Github314	Error: Deadlock reached.	3	3	same
+Github377	tlcsuite/coverage/Github377	Model checking completed. No error has been found.	1	0	same
+H	tlcsuite/coverage/H	Model checking completed. No error has been found.	6	0	same
+Github649	tlcsuite/coverage/Github649	Model checking completed. No error has been found.	2	0	same
+I	tlcsuite/coverage/I	Model checking completed. No error has been found.	5	0	same
+Implied	tlcsuite/coverage/Implied	Model checking completed. No error has been found.	3	0	same
+J	tlcsuite/coverage/J	Model checking completed. No error has been found.	6	0	same
+K	tlcsuite/coverage/K	Model checking completed. No error has been found.	1	0	same
+L	tlcsuite/coverage/L	Model checking completed. No error has been found.	1	0	same
+M	tlcsuite/coverage/M	Model checking completed. No error has been found.	192	0	same
+O	tlcsuite/coverage/O	Model checking completed. No error has been found.	4	0	same
+SystemLoop	tlcsuite/Loop/SystemLoop	Error: Temporal properties were violated.	4	4	same
+SystemLoopWeakFair	tlcsuite/Loop/SystemLoop	Model checking completed. No error has been found.	4	0	same
+DoInitFunctorEvalException	tlcsuite/DoInitFunctor/DoInitFunctorEvalException	Error: TLC expected a boolean value, but did not find one. line 15, col 15 to line 15, col 18 of module DoInitFunctorEvalException	0	0	same
+DoInitFunctorInvariant	tlcsuite/DoInitFunctor/DoInitFunctorInvariant	Error: Invariant NotNine is violated by the initial state:	0	0	same
+DoInitFunctorInvariantContinue	tlcsuite/DoInitFunctor/DoInitFunctorInvariantContinue	Error: Invariant Inv is violated by the initial state:	0	0	same
+DoInitFunctorMinimalErrorStack	tlcsuite/DoInitFunctor/DoInitFunctorMinimalErrorStack	Error: The first argument of > should be an integer, but instead it is:	1	0	same
+DoInitFunctorProperty	tlcsuite/DoInitFunctor/DoInitFunctorProperty	Error: Property NotNine is violated by the initial state:	0	0	same
+InitEvalOrder1	tlcsuite/EvalOrder/InitEvalOrder	Model checking completed. No error has been found.	1	0	same
+InitEvalOrder2	tlcsuite/EvalOrder/InitEvalOrder	Model checking completed. No error has been found.	1	0	same
+InitEvalOrder3	tlcsuite/EvalOrder/InitEvalOrder	Model checking completed. No error has been found.	1	0	same
+InitEvalOrder4	tlcsuite/EvalOrder/InitEvalOrder	Model checking completed. No error has been found.	1	0	same
+InitEvalOrderBasic	tlcsuite/EvalOrder/InitEvalOrderBasic	Model checking completed. No error has been found.	1	0	same
+MCa	tlcsuite/gh1134/MC	Error: Property Init is violated by the initial state:	0	0	same
+InitStateBug	tlcsuite/Bug279/InitStateBug	Error: Deadlock reached.	3	3	same
+MCb	tlcsuite/gh1134/MC	Error: Temporal formulas containing actions must be of forms <>[]A or []<>A.	0	0	refused	refused: temporal formula TLC cannot check: Temporal formulas containing actions must be of forms <>[]A or []<>A.
+MCc	tlcsuite/gh1134/MC	Model checking completed. No error has been found.	4	0	same
+MCd	tlcsuite/gh1134/MC	Error: Temporal formulas containing actions must be of forms <>[]A or []<>A.	0	0	refused	refused: temporal formula TLC cannot check: Temporal formulas containing actions must be of forms <>[]A or []<>A.
+MCe	tlcsuite/gh1134/MC	Error: Temporal formulas containing actions must be of forms <>[]A or []<>A.	0	0	refused	refused: temporal formula TLC cannot check: Temporal formulas containing actions must be of forms <>[]A or []<>A.
+MCf	tlcsuite/gh1134/MC	Error: Temporal formulas containing actions must be of forms <>[]A or []<>A.	0	0	refused	refused: temporal formula TLC cannot check: Temporal formulas containing actions must be of forms <>[]A or []<>A.
+TESpecDeadlockTest	tlcsuite/TESpecTest/TESpecDeadlockTest	Error: Deadlock reached.	5	5	same
+TESpecNoErrorTest	tlcsuite/TESpecTest/TESpecNoErrorTest	Model checking completed. No error has been found.	4	0	same
+TESpecPlusCalTest	tlcsuite/TESpecTest/TESpecPlusCalTest	Error: The first argument of Assert evaluated to FALSE; the second argument was:	4	4	same
+April20aMC	tlcsuite/symmetry/April20aMC	Error: Temporal properties were violated.	3	2	refused	refused: SYMMETRY with temporal properties
+April20bMC	tlcsuite/symmetry/April20bMC	Error: Temporal properties were violated.	3	3	refused	refused: SYMMETRY with temporal properties
+April21MC	tlcsuite/symmetry/April21MC	Error: Temporal properties were violated.	1	2	refused	refused: SYMMETRY with temporal properties
+April22MC	tlcsuite/symmetry/April22MC	Error: Temporal properties were violated.	1	2	refused	refused: SYMMETRY with temporal properties
+April25MC	tlcsuite/symmetry/April25MC	Error: Temporal properties were violated.	1	2	refused	refused: SYMMETRY with temporal properties
+April29MC	tlcsuite/symmetry/April29MC	Error: Temporal properties were violated.	2	3	refused	refused: SYMMETRY with temporal properties
+April29dMC	tlcsuite/symmetry/April29dMC	Error: Temporal properties were violated.	2	3	refused	refused: SYMMETRY with temporal properties
+ChooseTableauSymmetryMC	tlcsuite/symmetry/ChooseTableauSymmetryMC	Error: Temporal properties were violated.	6	5	refused	refused: SYMMETRY with temporal properties
+ChooseTableauSymmetryMCa	tlcsuite/symmetry/ChooseTableauSymmetryMCa	Error: Temporal properties were violated.	6	5	refused	refused: SYMMETRY with temporal properties
+ErrorTraceConstructionMC	tlcsuite/symmetry/ErrorTraceConstructionMC	Error: Temporal properties were violated.	8	8	same
+LongMC	tlcsuite/symmetry/LongMC	Error: Temporal properties were violated.	5	5	refused	refused: SYMMETRY with temporal properties
+LongMCa	tlcsuite/symmetry/LongMCa	Error: Temporal properties were violated.	5	5	refused	refused: SYMMETRY with temporal properties
+tlcs_symmetry_MC	tlcsuite/symmetry/MC	Error: Temporal properties were violated.	2	2	refused	refused: SYMMETRY with temporal properties
+tlcs_symmetry_MCa	tlcsuite/symmetry/MCa	Error: Temporal properties were violated.	2	2	refused	refused: SYMMETRY with temporal properties
+May09MC	tlcsuite/symmetry/May09MC	Error: Temporal properties were violated.	6	6	refused	refused: SYMMETRY with temporal properties
+May09dMC	tlcsuite/symmetry/May09dMC	Error: Temporal properties were violated.	6	6	refused	refused: SYMMETRY with temporal properties
+NoSymmetryLivenessTableauMC	tlcsuite/symmetry/NoSymmetryLivenessTableauMC	Model checking completed. No error has been found.	1272	0	same
+SymmetryLivenessTableauMC	tlcsuite/symmetry/SymmetryLivenessTableauMC	Error: Temporal properties were violated.	168	9	refused	refused: SYMMETRY with temporal properties
+TableauSymmetryMC	tlcsuite/symmetry/TableauSymmetryMC	Error: Temporal properties were violated.	6	6	refused	refused: SYMMETRY with temporal properties
+UnsymmetricMCA	tlcsuite/symmetry/UnsymmetricMCA	Error: Temporal properties were violated.	2	2	refused	refused: SYMMETRY with temporal properties
+UnsymmetricMCB	tlcsuite/symmetry/UnsymmetricMCB	Model checking completed. No error has been found.	2	0	refused	refused: SYMMETRY with temporal properties
+tlcs_symmetry_NQ_MC	tlcsuite/symmetry/NQ/MC	Error: Temporal properties were violated.	363	5	refused	refused: SYMMETRY with temporal properties
+tlcs_symmetry_TwoPhaseCommit_MC	tlcsuite/symmetry/TwoPhaseCommit/MC	Model checking completed. No error has been found.	601	0	refused	refused: SYMMETRY with temporal properties
+OneBitMutexMC	tlcsuite/symmetry/OneBitMutex/OneBitMutexMC	Error: Temporal properties were violated.	68	15	refused	refused: SYMMETRY with temporal properties
+tlcs_symmetry_NQ_MCa	tlcsuite/symmetry/NQ/MCa	Error: Temporal properties were violated.	363	6	refused	refused: SYMMETRY with temporal properties
+MC02	tlcsuite/EWD840/MC02	Error: The invariant ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The invariant ALIAS specified in the configuration file
+MC03Sim	tlcsuite/EWD840/MC03Sim	Error: Deadlock reached.	3816	6	same
+MC06	tlcsuite/EWD840/MC06	Error: Deadlock reached.	78376	8	same
+tlcs_TSnapShot_MC	tlcsuite/TSnapShot/MC	Error: Evaluating invariant inv_1446808092494114000 failed.	10	4	same
+CdotWithContextB	tlcsuite/cdot/CdotWithContextB	Error: The current version of TLC does not support action composition.	1	0	same
+CdotWithContextD	tlcsuite/cdot/CdotWithContextD	Error: The current version of TLC does not support action composition.	1	0	same
+tlcs_PrintTraceRace_MC	tlcsuite/PrintTraceRace/MC	Error: Evaluating invariant inv_143958263807437000 failed.	2	2	same
+EWD840MC3	tlcsuite/CodePlexBug08/EWD840MC3	Error: Temporal properties were violated.	1566	8	same
+EWD840MC4	tlcsuite/CodePlexBug08/EWD840MC4	Error: Temporal properties were violated.	1566	3	same
+InlineMC	tlcsuite/CodePlexBug08/InlineMC	Model checking completed. No error has been found.	36990	0	same
+tlcs_CodePlexBug08_MC	tlcsuite/CodePlexBug08/MC	Error: Deadlock reached.	11	4	same
+SlushSmall	examples/SlushProtocol/Slush	Model checking completed. No error has been found.	274678	0	same
+nbacc_ray97	examples/nbacc_ray97/nbacc_ray97	Model checking completed. No error has been found.	3016	0	same
+Stones	examples/Stones/Stones	Model checking completed. No error has been found.	0	0	same
+ElevatorLivenessMedium	examples/MultiCarElevator/Elevator	Model checking completed. No error has been found.	4122	0	same
+ElevatorSafetySmall	examples/MultiCarElevator/Elevator	Model checking completed. No error has been found.	4122	0	same
+DiningPhilosophersPCal	examples/DiningPhilosophers/DiningPhilosophersPCal	Model checking completed. No error has been found.	67	0	same
+abstract	examples/SpecificationRefinement/abstract	Model checking completed. No error has been found.	4	0	same
+good	examples/SpecificationRefinement/good	Model checking completed. No error has been found.	9	0	same
+CarTalkPuzzle_CarTalkPuzzle.toolbox_Model_1_MC	examples/CarTalkPuzzle/CarTalkPuzzle.toolbox/Model_1/MC	Model checking completed. No error has been found.	0	0	same
+CarTalkPuzzle_CarTalkPuzzle.toolbox_Model_2_MC	examples/CarTalkPuzzle/CarTalkPuzzle.toolbox/Model_2/MC	Model checking completed. No error has been found.	0	0	same
+kvstore	examples/btree/kvstore	Model checking completed. No error has been found.	2641	0	same
+SpanTreeTest4Nodes	examples/SpanningTree/SpanTreeTest	Model checking completed. No error has been found.	3984	0	same
+AllocatorImplementation	examples/allocator/AllocatorImplementation	Model checking completed. No error has been found.	17701	0	same
+AllocatorRefinement	examples/allocator/AllocatorRefinement	Model checking completed. No error has been found.	1690	0	same
+SchedulingAllocator	examples/allocator/SchedulingAllocator	Model checking completed. No error has been found.	1690	0	same
+SimpleAllocator	examples/allocator/SimpleAllocator	Model checking completed. No error has been found.	400	0	same
+clean	examples/glowingRaccoon/clean	Model checking completed. No error has been found.	63	0	same
+product	examples/glowingRaccoon/product	Model checking completed. No error has been found.	305	0	same
+stages	examples/glowingRaccoon/stages	Model checking completed. No error has been found.	83	0	same
+CoffeeCan1000Beans	examples/CoffeeCan/CoffeeCan	Model checking completed. No error has been found.	501500	0	same
+GameOfLife	examples/GameOfLife/GameOfLife	Model checking completed. No error has been found.	65536	0	same
+TokenRing	examples/ewd426/TokenRing	Error: The property ALIAS specified in the configuration file	0	0	refused	failed: util.Assert$TLCRuntimeException: The property ALIAS specified in the configuration file
+MCInnerSequential	examples/SpecifyingSystems/AdvancedExamples/MCInnerSequential	Model checking completed. No error has been found.	3528	0	same
+AsynchInterface	examples/SpecifyingSystems/AsynchronousInterface/AsynchInterface	Model checking completed. No error has been found.	12	0	same
+Channel	examples/SpecifyingSystems/AsynchronousInterface/Channel	Model checking completed. No error has been found.	12	0	same
+PrintValues	examples/SpecifyingSystems/AsynchronousInterface/PrintValues	Model checking completed. No error has been found.	0	0	same
+MCInternalMemory	examples/SpecifyingSystems/CachingMemory/MCInternalMemory	Model checking completed. No error has been found.	4408	0	same
+HourClock	examples/SpecifyingSystems/HourClock/HourClock	Model checking completed. No error has been found.	12	0	same
+HourClock2	examples/SpecifyingSystems/HourClock/HourClock2	Model checking completed. No error has been found.	12	0	same
+MCLiveWriteThroughCache	examples/SpecifyingSystems/Liveness/MCLiveWriteThroughCache	Model checking completed. No error has been found.	5196	0	same
+SimpleMath	examples/SpecifyingSystems/SimpleMath/SimpleMath	Model checking completed. No error has been found.	0	0	same
+MCAlternatingBit	examples/SpecifyingSystems/TLC/MCAlternatingBit	Model checking completed. No error has been found.	240	0	same
+MCGermanCMPWithMutex	examples/GermanProtocol/MCGermanCMPWithMutex	Model checking completed. No error has been found.	1107	0	same
+MCGermanControl	examples/GermanProtocol/MCGermanControl	Model checking completed. No error has been found.	735	0	same
+MCGermanData	examples/GermanProtocol/MCGermanData	Model checking completed. No error has been found.	852	0	same
+MultiPaxos_MC_small	examples/MultiPaxos-SMR/MultiPaxos_MC	Model checking completed. No error has been found.	343796	0	same
+FastPaxos	examples/SimplifiedFastPaxos/FastPaxos	Model checking completed. No error has been found.	25617	0	same
+Barrier	examples/barriers/Barrier	Model checking completed. No error has been found.	64	0	same
+StaleShrink	examples/StaleViewShrink/StaleShrink	Model checking completed. No error has been found.	16848	0	same
+StaleShrinkV6Wait2x	examples/StaleViewShrink/StaleShrink	Model checking completed. No error has been found.	43348	0	same
+Prisoner	examples/Prisoners_Single_Switch/Prisoner	Model checking completed. No error has been found.	16	0	same
+PrisonerLightUnknown	examples/Prisoners_Single_Switch/Prisoner	Model checking completed. No error has been found.	62	0	same
+PrisonerSolo	examples/Prisoners_Single_Switch/Prisoner	Model checking completed. No error has been found.	2	0	same
+PrisonerSoloLightUnknown	examples/Prisoners_Single_Switch/Prisoner	Model checking completed. No error has been found.	4	0	same
+ACP_NB_TLC	examples/acp/ACP_NB_TLC	Model checking completed. No error has been found.	4284	0	same
+ACP_SB_TLC	examples/acp/ACP_SB_TLC	Model checking completed. No error has been found.	54944	0	same
+TransitiveClosure	examples/TransitiveClosure/TransitiveClosure	Model checking completed. No error has been found.	0	0	same
+MCDisruptor_MPMC	examples/Disruptor/MCDisruptor_MPMC	Model checking completed. No error has been found.	112929	0	same
+MCDisruptor_MPMC_liveliness	examples/Disruptor/MCDisruptor_MPMC	Model checking completed. No error has been found.	14365	0	same
+MCDisruptor_SPMC	examples/Disruptor/MCDisruptor_SPMC	Model checking completed. No error has been found.	8496	0	same
+MCParReach	examples/MisraReachability/MCParReach	Model checking completed. No error has been found.	393	0	same
+nbacg_guer01	examples/nbacg_guer01/nbacg_guer01	Model checking completed. No error has been found.	24922	0	same
+ReadersWriters_MC	examples/ReadersWriters/MC	Model checking completed. No error has been found.	21527	0	same
+TLCSailfish1	examples/dag-consensus/TLCSailfish1	Model checking completed. No error has been found.	109604	0	same
+MCNanoMedium	examples/NanoBlockchain/MCNano	Model checking completed. No error has been found.	530587	0	same
+MCNanoSmall	examples/NanoBlockchain/MCNano	Model checking completed. No error has been found.	3003	0	same
+SingleLaneBridge_MC	examples/SingleLaneBridge/MC	Model checking completed. No error has been found.	3605	0	same
+MCLamportMutex	examples/lamport_mutex/MCLamportMutex	Model checking completed. No error has been found.	724274	0	same
+VoucherCancel	examples/byihive/VoucherCancel	Model checking completed. No error has been found.	4199	0	same
+VoucherIssue	examples/byihive/VoucherIssue	Model checking completed. No error has been found.	4199	0	same
+MCFlashWithMutexLive	examples/FlashProtocol/MCFlashWithMutexLive	Model checking completed. No error has been found.	8096	0	same
+VoucherRedeem	examples/byihive/VoucherRedeem	Model checking completed. No error has been found.	4199	0	same
+SyncTerminationDetection	examples/ewd840/SyncTerminationDetection	Model checking completed. No error has been found.	129	0	same
+VoucherTransfer	examples/byihive/VoucherTransfer	Model checking completed. No error has been found.	4197	0	same
+ini_letmemo	ini_letmemo	Model checking completed. No error has been found.	1	0	same
+le_const	le/LeConst	Error: Temporal properties were violated.	2	3	same
+le_ia1	le/LeInitR	Error: Attempted to apply tuple	2	0	same
+le_ia2	le/LeInitR	Error: The second argument of % should be a positive number, but instead it is:	2	0	same
+le_ia3	le/LeInitR	Error: The first argument of Assert evaluated to FALSE; the second argument was:	2	0	same
+le_ia4	le/LeInitR	Error: Attempted to apply tuple	2	0	same
+le_ia5	le/LeInitR	Error: Attempted to apply tuple	2	0	same
+le_ia5inv	le/LeInitR	Error: Attempted to apply tuple	2	0	same
+le_ia6	le/LeInitR	Error: Attempted to apply tuple	2	0	same
+le_init	le/LeInit	Error: Attempted to apply tuple	1	0	same
+le_sl1	le/LeSucc	Error: TLC threw an unexpected exception.	3	0	same
+le_sl1_w1	le/LeSucc	Error: TLC threw an unexpected exception.	3	0	same
+le_sl1inv	le/LeSucc	Error: Invariant Inv is violated.	3	3	same
+le_sl2	le/LeSucc	Error: TLC threw an unexpected exception.	4	0	same
+le_sl2_w1	le/LeSucc	Error: TLC threw an unexpected exception.	4	0	same
+le_sl2inv	le/LeSucc	Error: Invariant Inv is violated.	3	3	same
+le_sl3	le/LeSucc	Error: TLC threw an unexpected exception.	4	0	same
+le_sl4	le/LeSucc	Error: TLC threw an unexpected exception.	4	0	same
+le_sl5	le/LeSucc	Error: TLC threw an unexpected exception.	3	0	same
+le_sl6	le/LeSucc	Error: TLC threw an unexpected exception.	4	0	same
+InitialLivenessEvaluationError	tlcsuite/InitialLivenessEvaluationError	Error: In evaluation, the identifier x is either undefined or not an operator.	1	0	same
+Github1515Liveness	tlcsuite/Github1515Liveness	Error: Temporal properties were violated.	1	2	same
+Github1515DoubleEval	tlcsuite/Github1515DoubleEval	Error: Temporal properties were violated.	1	2	same
+Github1515LivenessSafe	tlcsuite/Github1515LivenessSafe	Error: Temporal properties were violated.	1	2	same
+so_inv	so/SO	Error: TLC threw an unexpected exception.	2	0	same
+so_init	so/SO	Error: This was a Java StackOverflowError. It was probably the result	0	0	same
+so_next	so/SO	Error: TLC threw an unexpected exception.	2	0	same
+so_prop	so/SO	Error: TLC threw an unexpected exception.	3	0	same
+so_invf	so/SO	Error: TLC threw an unexpected exception.	2	0	same
+so_inv_w1	so/SO	Error: TLC threw an unexpected exception.	2	0	same
+so_next_w1	so/SO	Error: TLC threw an unexpected exception.	2	0	same
+op_deeprec	sharp/SOps	Error: This was a Java StackOverflowError. It was probably the result	1	0	same
+op_recfcnloop	sharp/SOps	Error: This was a Java StackOverflowError. It was probably the result	1	0	same
+tm_permbig	sharp/STlc	Error: Invariant E_permbig is violated by the initial state:	0	0	same
+tm_perm12	sharp/STlc	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+t_two_w1	t_eflush	Error: Invariant Inv is violated.	2	2	same
+t_err_w1	t_eflush	Error: Invariant Inv is violated.	2	1	same
+t_split_w1	t_eflush	Error: Invariant Inv is violated.	2	2	same
+t_splitop_w1	t_eflush	Error: Invariant Inv is violated.	2	2	same
+t_allas_m1	t_allas	Error: The second argument of \div is 0.	2	1	same
+t_allas_m2	t_allas	Model checking completed. No error has been found.	2	0	same
+t_allas_m3	t_allas	Error: The second argument of \div is 0.	1	1	same
+t_allas_m4	t_allas	Model checking completed. No error has been found.	2	0	same
+t_allas_m5	t_allas	Error: The second argument of \div is 0.	2	1	same
+t_allas_ig	t_allas	Model checking completed. No error has been found.	2	0	same
+t_allas_ip	t_allas	Error: The second argument of \div is 0.	1	0	same
+rp_invd	rp/RP	Error: Evaluating invariant InvD failed.	3	2	same
+rp_inve	rp/RP	Error: Evaluating invariant InvE failed.	3	2	same
+rp_inva	rp/RP	Error: Evaluating invariant InvA failed.	3	2	same
+rp_invm	rp/RP	Error: Evaluating invariant InvM failed.	3	2	same
+rp_inv1	rp/RP	Error: Evaluating invariant Inv1 failed.	3	2	same
+rp_inve_w1	rp/RP	Error: Evaluating invariant InvE failed.	3	2	same
+rp_inv1_w1	rp/RP	Error: Evaluating invariant Inv1 failed.	3	2	same
+bq_q1	bq/BQ	Error: Attempted to enumerate S \cup T when S:	1	0	same
+bq_q2	bq/BQ	Error: Attempted to enumerate a set of the form [D -> R],but the range R:	1	0	same
+bq_q3	bq/BQ	Error: Attempted to enumerate a set of the form s1 \X s2 ... \X sn,	1	0	same
+bq_q4	bq/BQ	Error: Attempted to enumerate a set of the form [l1 : v1, ..., ln : vn],	1	0	same
+bq_q5	bq/BQ	Error: Attempted to enumerate S \cup T when S:	1	0	same
+bq_q7	bq/BQ	Error: Attempted to compute the number of elements in the integer 1.	1	0	same
+vw_init	sharp/SView	Model checking completed. No error has been found.	4	0	same
+vw_inv	sharp/SView	Error: Invariant InvBad is violated.	3	3	same
+vw_act	sharp/SView	Error: Action property ActBad is violated.	3	3	same
+vw_cons	sharp/SView	Model checking completed. No error has been found.	2	0	same
+vw_live	sharp/SView	Model checking completed. No error has been found.	4	0	refused	refused: VIEW with temporal properties
+vw_livebad	sharp/SView	Error: Temporal properties were violated.	4	5	refused	refused: VIEW with temporal properties
+ss_ok	sharp/SSort	Model checking completed. No error has been found.	2	0	same
+ss_nonseq	sharp/SSort	Error: The first argument of SortSeq should be a natural number, but instead it is:	1	0	same
+ss_nonbool	sharp/SSort	Error: The second argument of SortSeq should be a boolean function, but instead it is:	1	0	same
+srd_ok	sharp/SRecDom	Model checking completed. No error has been found.	4	0	same
+any_ok	sharp/SAny	Model checking completed. No error has been found.	2	0	same
+any_eqint	sharp/SAny	Error: Attempted to compare overridden value ANY with non-overridden value:	1	0	same
+any_eqnat	sharp/SAny	Error: Attempted to compare ANY with the value	1	0	same
+any_card	sharp/SAny	Error: Attempted to compute cardinality of the value	1	0	same
+any_enum	sharp/SAny	Error: TLC encountered a non-enumerable quantifier bound	1	0	same
+any_sub	sharp/SAny	Error: Attempted to evaluate an expression of form S \subseteq T, but S was not enumerable.	1	0	same
+li_ok	sharp/SLazyInf	Model checking completed. No error has been found.	4	0	same
+li_ood	sharp/SLazyInf	Error: In applying the function	1	0	same
+ra_ok	sharp/SRecAct	Model checking completed. No error has been found.	8	0	same
+ra_inv	sharp/SRecAct	Error: Invariant InvBad is violated.	8	5	same
+de_ok	sharp/SDeadErr	Model checking completed. No error has been found.	2	0	same
+de_boxnext	sharp/SDeadErr	Error: TLC threw an unexpected exception.	1	1	same
+pm_x	sharp/SPrimeMem	Model checking completed. No error has been found.	3	0	same
+pm_f	sharp/SPrimeMem	Model checking completed. No error has been found.	9	0	same
+pm_init	sharp/SPrimeMem	Model checking completed. No error has been found.	3	0	same
+so_str	sharp/SSubsetOrd	Error: Invariant Inv is violated by the initial state:	0	0	same
+so_int	sharp/SSubsetOrd	Error: Invariant InvG is violated by the initial state:	0	0	same
+anyc_e1	sharp/SAnyCmp	Error: Attempted to compare ANY with the value	1	0	same
+anyc_e2	sharp/SAnyCmp	Error: Attempted to compare ANY with the value	1	0	same
+anyc_e3	sharp/SAnyCmp	Error: Attempted to compare ANY with the value	1	0	same
+anyc_e4	sharp/SAnyCmp	Error: Attempted to check equality of integer 1 with non-integer:	1	0	same
+anyc_e5	sharp/SAnyCmp	Error: Attempted to compare ANY with the value	1	0	same
+anyc_e6	sharp/SAnyCmp	Error: Attempted to compare ANY with the value	1	0	same
+anyc_e7	sharp/SAnyCmp	Error: Attempted to compare overridden value ANY with non-overridden value:	1	0	same
+anyc_ok	sharp/SAnyCmp	Model checking completed. No error has been found.	2	0	same
+afn_init	sharp/SActFn	Error: In evaluation, the identifier x is either undefined or not an operator.	0	0	same
+afn_inita	sharp/SActFn	Model checking completed. No error has been found.	4	0	same
+afn_two	sharp/SActFn	Model checking completed. No error has been found.	4	0	same
+afn_grp	sharp/SActFn	Model checking completed. No error has been found.	5	0	same
+afn_dom	sharp/SActFn	Error: TLC threw an unexpected exception.	3	1	same
+rm_ab	sharp/SRecMut	Model checking completed. No error has been found.	6	0	same
+rm_h	sharp/SRecMut	Model checking completed. No error has been found.	5	0	same
+rm_live	sharp/SRecMut	Model checking completed. No error has been found.	3	0	same
+tstr_ok	sharp/SToStr	Model checking completed. No error has been found.	3	0	same
+tstr_iv	sharp/SToStr	Model checking completed. No error has been found.	6	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+tstr_fcn	sharp/SToStr	Model checking completed. No error has been found.	3	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+sst_ok	sharp/SSortStr	Model checking completed. No error has been found.	2	0	same
+sst_lt	sharp/SSortStr	Error: The first argument of < should be an integer, but instead it is:	1	0	same
+rfi_ok	sharp/SRecFnIn	Model checking completed. No error has been found.	2	0	same
+rfi_self	sharp/SRecFnIn	Model checking completed. No error has been found.	2	0	same
+test17	tlcsuite/suite/test17	Model checking completed. No error has been found.	2	0	same
+test45	tlcsuite/suite/test45	Model checking completed. No error has been found.	1	0	refused	refused: recursive function f building a function that refers to it
+Github1487Infinite	tlcsuite/Github1487Infinite	Model checking completed. No error has been found.	256	0	refused	refused: state variable assigned a function or set filter over an infinite set, which TLC keeps lazy
+test203	tlcsuite/suite/test203	Model checking completed. No error has been found.	0	0	same
+test206	tlcsuite/suite/test206	Model checking completed. No error has been found.	0	0	same
+test219	tlcsuite/suite/test219	Model checking completed. No error has been found.	0	0	same
+vr_ab	sharp/SViewRep	Model checking completed. No error has been found.	4	0	same
+vr_ab_w1	sharp/SViewRep	Model checking completed. No error has been found.	4	0	same
+vr_ba	sharp/SViewRep	Error: Invariant Inv is violated.	4	4	same
+vr_ba_w1	sharp/SViewRep	Error: Invariant Inv is violated.	4	4	same
+vr_ex	sharp/SViewRep	Model checking completed. No error has been found.	4	0	same
+vr_ex_w1	sharp/SViewRep	Model checking completed. No error has been found.	4	0	same
+vr_init	sharp/SViewRep	Model checking completed. No error has been found.	4	0	same
+vr_init_w1	sharp/SViewRep	Model checking completed. No error has been found.	4	0	same
+vr_wrap	sharp/SViewRep	Model checking completed. No error has been found.	2	0	same
+vr_wrap_w1	sharp/SViewRep	Model checking completed. No error has been found.	2	0	same
+vr_wrapba	sharp/SViewRep	Model checking completed. No error has been found.	2	0	same
+vr_wrapba_w1	sharp/SViewRep	Model checking completed. No error has been found.	2	0	same
+fz_tostrinit	sharp/SFzStr	Model checking completed. No error has been found.	0	0	same
+fz_partial	sharp/SFz	Error: Successor state is not completely specified by action Partial of the next-state relation. The following variable is not assigned: y.	1	2	same
+fz_lazydom	sharp/SFz	Error: Deadlock reached.	3	3	same
+acx_AcDiv	sharp/SAcErr	Error: TLC threw an unexpected exception.	1	0	same
+acx_AcEq	sharp/SAcErr	Error: TLC threw an unexpected exception.	1	0	same
+fz_acerr	sharp/SFz	Error: TLC threw an unexpected exception.	1	0	same
+fz_enrec	sharp/SFz	Error: Deadlock reached.	1	1	same
+fz_exinit	sharp/SFz	Error: Invariant InvY is violated by the initial state:	4	0	same
+fz_exnext	sharp/SFz	Error: Invariant InvY is violated.	5	2	same
+qo_E	sharp/SQOrd	Model checking completed. No error has been found.	2	0	same
+qo_A	sharp/SQOrd	Error: Invariant InvA is violated by the initial state:	0	0	same
+qo_G	sharp/SQOrd	Model checking completed. No error has been found.	2	0	same
+ce_mixed	sharp/SConstErr	Error: Attempted to compare string "a" with non-string:	0	0	same
+k_reccache_w1	k_reccache	Model checking completed. No error has been found.	5	0	same
+mp_consinit	sharp/SMpErr	Error: TLC expected a boolean value, but did not find one. line 7, col 13 to line 7, col 17 of module SMpErr	0	0	same
+mp_acons	sharp/SMpErr	Error: TLC threw an unexpected exception.	1	0	same
+mp_initprop	sharp/SMpErr	Error: TLC expected a boolean value, but did not find one. 1	1	0	same
+mp_actprop	sharp/SMpErr	Error: Evaluating action property ActPropNb failed.	2	2	same
+mp_livepred	sharp/SMpErr	Error: A state predicate was evaluated to a non-boolean value.	1	0	same
+mp_liveact	sharp/SMpErr	Error: TLC threw an unexpected exception.	2	0	same
+EmptyOrderOfSolutions	tlcsuite/EmptyOrderOfSolutions	Error: Temporal formula is a tautology (its negation is unsatisfiable).	0	0	same
+Github742	tlcsuite/Github742	Error: Temporal formula is a tautology (its negation is unsatisfiable).	0	0	same
+lt_imp_t	sharp/SLiveTaut	Error: Temporal formula is a tautology (its negation is unsatisfiable).	0	0	same
+lt_false_imp	sharp/SLiveTaut	Error: Temporal formula is a tautology (its negation is unsatisfiable).	0	0	same
+lt_disj_t	sharp/SLiveTaut	Error: Temporal formula is a tautology (its negation is unsatisfiable).	0	0	same
+lt_conj_taut	sharp/SLiveTaut	Error: Temporal formula is a tautology (its negation is unsatisfiable).	0	0	same
+lt_assume	sharp/SLiveTautAssume	Error: Temporal formula is a tautology (its negation is unsatisfiable).	0	0	same
+lt_conj_mix	sharp/SLiveTaut	Error: Temporal properties were violated.	2	2	same
+lt_alw_t	sharp/SLiveTaut	Model checking completed. No error has been found.	2	0	same
+lt_evalw_t	sharp/SLiveTaut	Model checking completed. No error has been found.	2	0	same
+lt_alwev_t	sharp/SLiveTaut	Model checking completed. No error has been found.	2	0	same
+lt_box_or_dia	sharp/SLiveTaut	Model checking completed. No error has been found.	2	0	same
+lt_ev_or_not	sharp/SLiveTaut	Model checking completed. No error has been found.	2	0	same
+lt_wf_false	sharp/SLiveTaut	Model checking completed. No error has been found.	2	0	same
+lt_sf_false	sharp/SLiveTaut	Model checking completed. No error has been found.	2	0	same
+lt_ev_xx	sharp/SLiveTaut	Model checking completed. No error has been found.	2	0	same
+lt_alw_f	sharp/SLiveTaut	Error: Invariant FALSE is violated by the initial state:	0	0	same
+lt_ev_f	sharp/SLiveTaut	Error: Temporal properties were violated.	2	2	same
+fi_single	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_multi	sharp/SForallInit	Model checking completed. No error has been found.	0	0	same
+fi_empty_err	sharp/SForallInit	Error: current state is not a legal state	0	0	same
+fi_empty_ok	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_in	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_disj	sharp/SForallInit	Model checking completed. No error has been found.	2	0	same
+fi_nested	sharp/SForallInit	Model checking completed. No error has been found.	2	0	same
+fi_exists	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_multibound	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_tuple	sharp/SForallInit	Model checking completed. No error has been found.	2	0	same
+fi_order_ok	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_order_err	sharp/SForallInit	Error: In evaluation, the identifier y is either undefined or not an operator.	0	0	same
+fi_nonset	sharp/SForallInit	Error: TLC encountered a non-enumerable quantifier bound	0	0	same
+fi_tupbad	sharp/SForallInit	Error: Argument mismatch in operator application.%1	0	0	same
+fi_let	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_agg	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_post	sharp/SForallInit	Model checking completed. No error has been found.	0	0	same
+fi_rec	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_large_lin	sharp/SForallInit	Model checking completed. No error has been found.	1	0	same
+fi_large_branch	sharp/SForallInit	Model checking completed. No error has been found.	2	0	same
+fi_large_conflict	sharp/SForallInit	Model checking completed. No error has been found.	0	0	same
+ce_defer_ok	sharp/SConstEval	Model checking completed. No error has been found.	2	0	same
+ce_defer_div0	sharp/SConstEval	Error: The second argument of \div is 0.	1	0	same
+ce_defer_bad	sharp/SConstEval	Error: Attempted to check equality of string "a" with non-string:	1	0	same
+ce_defer_tstr	sharp/SConstEval	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ce_defer_print	sharp/SConstEval	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+ce_defer_any	sharp/SConstEval	Error: Attempted to compare ANY with the value	1	0	same
+ce_defer_case	sharp/SConstEval	Error: Attempted to evaluate a CASE with no conditions true.	0	0	same
+ce_defer_next	sharp/SConstEval	Error: The second argument of \div is 0.	2	2	same
+ce_narrow_ok	sharp/SConstEval	Model checking completed. No error has been found.	2	0	same
+ce_big_ok	sharp/SConstEval	Model checking completed. No error has been found.	2	0	same
+ce_as_ok	sharp/SAssumeOk	Model checking completed. No error has been found.	2	0	same
+ce_as_false	sharp/SAssumeFalse	Error: Assumption line 4, col 8 to line 4, col 29 of module SAssumeFalse is false.	0	0	same
+ce_as_err	sharp/SAssumeErr	Error: Evaluating assumption line 4, col 8 to line 4, col 19 of module SAssumeErr failed.	0	0	same
+ce_as_nb	sharp/SAssumeNb	Error: Evaluating assumption 42 failed.	0	0	same
+e2_enlive	sharp/SE2Fuzz	Error: Invariant InvEn is violated by the initial state:	0	0	same
+e2_fcnsub	sharp/SE2Fuzz	Model checking completed. No error has been found.	64	0	same
+e2_fcnsub_oot	sharp/SE2Fuzz	Error: Invariant TypeSub is violated.	2	2	same
+e2_incomp_ty	sharp/SE2Fuzz	Error: Successor state is not completely specified by the next-state action. The following variable is not assigned: x2.	2	2	same
+e2_incomp_agg	sharp/SE2Fuzz	Error: Successor state is not completely specified by action AggAct1 of the next-state relation. The following variables are not assigned: x1, x3.	1	2	same
+e2_incomp_rec	sharp/SE2Fuzz	Error: Successor state is not completely specified by action RecAct of the next-state relation. The following variables are not assigned: x2, x3.	2	2	same
+e2_batch_inv_w1	sharp/SE2Fuzz	Error: Evaluating invariant InvBatch failed.	6	2	same
+e2_act_sa	sharp/SE2Fuzz	Error: Action property ActPropFalse is violated.	6	2	same
+e2_act_err	sharp/SE2Fuzz	Error: Evaluating action property ActPropMod0 failed.	1	1	same
+e2_fp_any	sharp/SE2Fuzz	Error: Attempted to compare ANY with the value	1	1	same
+e2_fp_div0	sharp/SE2Fuzz	Error: The second argument of \div is 0.	1	1	same
+e4_en_dup_se	sharp/SEdge4	Model checking completed. No error has been found.	2	0	same
+e4_lz_next_div0	sharp/SEdge4	Error: The second argument of \div is 0.	1	1	same
+e4_lz_next_const	sharp/SEdge4	Error: The second argument of \div is 0.	1	1	same
+e4_lz_act_div0	sharp/SEdge4	Error: Evaluating action property ActDom failed.	2	2	same
+e4_lz_init_fa	sharp/SEdge4	Model checking completed. No error has been found.	2	0	same
+e4_lz_act_infdom	sharp/SEdge4	Model checking completed. No error has been found.	2	0	same
+e4_init_disj_sc	sharp/SEdge4	Model checking completed. No error has been found.	2	0	same
+e4_init_disj_fa	sharp/SEdge4	Model checking completed. No error has been found.	2	0	same
+e4_inv_const_printt	sharp/SEdge4	Model checking completed. No error has been found.	2	0	same
+e4_tupfcn_lazy	sharp/SEdge4	Model checking completed. No error has been found.	2	0	same
+e4_live_lzdom	sharp/SEdge4	Error: The second argument of \div is 0.	1	0	same
+e4_cons_next_err	sharp/SEdge4	Error: TLC threw an unexpected exception.	1	0	same
+e4_incomp_typed	sharp/SEdge4	Error: Successor state is not completely specified by the next-state action. The following variable is not assigned: x.	2	2	same
+e4_inv_replay_cnt_w1	sharp/SEdge4	Error: Evaluating invariant InvErrBig failed.	77	2	same
+e4_inv_live_trunc	sharp/SEdge4	Error: Invariant InvZero is violated.	2	1	same
+cfgrank_ok	sharp/SCfgRank	Model checking completed. No error has been found.	1	0	same
+cfgrank_builtin	sharp/SCfgRank	Model checking completed. No error has been found.	1	0	same
+ce_imp_arg_tlc	sharp/SConstImpure	Error: Invariant InvArgTlc is violated by the initial state:	1	0	refused	refused: standard operator TLCGet
+ce_imp_cfg_tlc	sharp/SConstImpure	Error: Invariant InvCfgTlc is violated by the initial state:	1	0	refused	refused: standard operator TLCGet
+ce_imp_arg_rand	sharp/SConstImpure	Model checking completed. No error has been found.	1	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+ce_imp_cfg_rand	sharp/SConstImpure	Model checking completed. No error has been found.	1	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+ce_imp_cfg_time	sharp/SConstImpure	Model checking completed. No error has been found.	1	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+ce_imp_arg_print	sharp/SConstImpure	Model checking completed. No error has been found.	1	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+ce_imp_cfg_print	sharp/SConstImpure	Model checking completed. No error has been found.	1	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+ce_imp_inst_rand	sharp/SConstImpure	Model checking completed. No error has been found.	1	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+ce_imp_inst_time	sharp/SConstImpure	Model checking completed. No error has been found.	1	0	refused	refused: non-constant override M2!STime
+ce_imp_print_ok	sharp/SConstImpure	Model checking completed. No error has been found.	1	0	same
+ce_imp_as_tlc	sharp/SAssumeTlcGet	Model checking completed. No error has been found.	1	0	refused	refused: assumption with non-constant operator
+ce_bigseq_live	sharp/SConstBigSeq	Model checking completed. No error has been found.	1	0	same
+ce_bigseq_dead	sharp/SConstBigSeq	Model checking completed. No error has been found.	1	0	same
+ce_bigseq_tstr	sharp/SConstBigSeq	Model checking completed. No error has been found.	1	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+tstr_inst_rec	sharp/SToStrRec	Model checking completed. No error has been found.	1	0	same
+tstr_inst_op	sharp/SToStrRecOp	Model checking completed. No error has been found.	1	0	same
+tstr_init_rec	sharp/SToStrInitRec	Model checking completed. No error has been found.	1	0	refused	refused: ToString of a value whose TLC form tlac cannot determine
+e4_fcn_sub_div0	sharp/SEdge4	Error: The second argument of \div is 0.	1	1	same
+e4_fcn_sub_assert	sharp/SEdge4	Error: The first argument of Assert evaluated to FALSE; the second argument was:	1	1	same
+e4_fcn_ifapp_div0	sharp/SEdge4	Error: The second argument of \div is 0.	1	1	same
+e4_fcn_opapp_assert	sharp/SEdge4	Error: The first argument of Assert evaluated to FALSE; the second argument was:	1	1	same
+e4_tup_nontup_1arg	sharp/SEdge4	Error: TLC threw an unexpected exception.	1	1	same
+e4_tup_multi_1arg	sharp/SEdge4	Error: TLC threw an unexpected exception.	1	1	same
+e4_tup_prod_1arg	sharp/SEdge4	Error: TLC threw an unexpected exception.	1	1	same
+e4_cons_next_assert	sharp/SEdge4	Error: TLC threw an unexpected exception.	1	0	same
+e4_cons_next_div0	sharp/SEdge4	Error: TLC threw an unexpected exception.	1	0	same
+e4_acons_assert	sharp/SEdge4	Error: TLC threw an unexpected exception.	1	0	same
+e4_acons_div0	sharp/SEdge4	Error: TLC threw an unexpected exception.	1	0	same
+mp2_mem_inv	sharp/SMpErr2	Error: Attempted to check if the value:	1	0	same
+mp2_mem_next	sharp/SMpErr2	Error: TLC threw an unexpected exception.	1	1	same
+mp2_inv_if_eq	sharp/SMpErr2	Error: A non-boolean expression (an integer) was used as the condition of an IF.	1	0	same
+mp2_cons_if_eq	sharp/SMpErr2	Error: A non-boolean expression (an integer) was used as the condition of an IF.	0	0	same
+mp2_live_if_eq	sharp/SMpErr2	Error: A non-boolean expression (an integer) was used as the condition of an IF.	1	0	same
+mp2_inv_sso_bit	sharp/SMpErr2	Error: Attempted to evaluate an expression of form {x \in S : P(x)} when P was an integer.	1	0	same
+mp2_inv_inc_and	sharp/SMpErr2	Error: Attempted to evaluate an expression of form P /\ Q when Q was	1	0	same
+mp2_inv_inc_bf	sharp/SMpErr2	Error: TLC expected a boolean value, but did not find one. line 18, col 41 to line 18, col 60 of module SMpErr2	1	0	same
+mp2_inv_en_nb	sharp/SMpErr2	Error: In computing ENABLED, TLC expected a boolean expression,	1	0	same
+sb_sort_eq	sharp/SSeqBuiltinOp	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+sb_sort_hof_eq	sharp/SSeqBuiltinOp	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+sb_sort_eq_len1	sharp/SSeqBuiltinOp	Model checking completed. No error has been found.	2	0	same
+sb_sel_not	sharp/SSeqBuiltinOp	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+sb_sel_hof_not	sharp/SSeqBuiltinOp	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+sb_sel_isfin	sharp/SSeqBuiltinOp	Error: The second argument of SelectSeq should be a operator, but instead it is:	1	0	same
+sb_sel_empty	sharp/SSeqBuiltinOp	Model checking completed. No error has been found.	2	0	same
+sb_ok_wrappers	sharp/SSeqBuiltinOp	Model checking completed. No error has been found.	2	0	same
+oa_init_eq	sharp/SOpArgAssign	Model checking completed. No error has been found.	1	0	same
+oa_init_in	sharp/SOpArgAssign	Model checking completed. No error has been found.	2	0	same
+oa_next_eq	sharp/SOpArgAssign	Model checking completed. No error has been found.	3	0	same
+oa_next_in	sharp/SOpArgAssign	Model checking completed. No error has been found.	3	0	same
+oa_init_and_or	sharp/SOpArgAssign	Model checking completed. No error has been found.	2	0	same
+oa_next_and_or	sharp/SOpArgAssign	Model checking completed. No error has been found.	3	0	same
+oa_imp	sharp/SOpArgAssign	Model checking completed. No error has been found.	2	0	same
+oa_unchanged	sharp/SOpArgAssign	Model checking completed. No error has been found.	1	0	same
+oa_nested	sharp/SOpArgAssign	Model checking completed. No error has been found.	3	0	same
+oa_forall_init	sharp/SOpArgAssign	Model checking completed. No error has been found.	1	0	same
+oa_user_lam_let	sharp/SOpArgAssign	Model checking completed. No error has been found.	2	0	same
+lf_inv1	sharp/SLazyFcn	Model checking completed. No error has been found.	2	0	same
+lf_inv2	sharp/SLazyFcn	Model checking completed. No error has been found.	2	0	same
+lf_inv3	sharp/SLazyFcn	Model checking completed. No error has been found.	2	0	same
+lf_inv4	sharp/SLazyFcn	Model checking completed. No error has been found.	2	0	same
+lf_inv5	sharp/SLazyFcn	Model checking completed. No error has been found.	2	0	same
+lf_inv6	sharp/SLazyFcn	Model checking completed. No error has been found.	2	0	same
+lf_inv7	sharp/SLazyFcn	Model checking completed. No error has been found.	2	0	same
+lf_klfail	sharp/SLazyFcn	Error: The second argument of \div is 0.	1	0	same
+lf_cforce	sharp/SLazyFcn	Error: The second argument of \div is 0.	1	0	same
+lf_ldom	sharp/SLazyFcn	Error: The second argument of \div is 0.	1	0	same
+lf_domf	sharp/SLazyFcn	Error: The second argument of \div is 0.	1	0	same
+lf_domapp	sharp/SLazyFcn	Error: The second argument of \div is 0.	1	0	same
+rand_subset	sharp/SRandom	Error: Invariant InvSub is violated by the initial state:	0	0	refused	refused: standard operator RandomSubset
+rand_setofsubsets	sharp/SRandom	Error: Invariant InvSet is violated by the initial state:	0	0	refused	refused: standard operator RandomSetOfSubsets
+rand_test	sharp/SRandom	Model checking completed. No error has been found.	2	0	refused	refused: standard operator TestRandomSetOfSubsets
+rand_subsetset	randset/SRandSet	Error: Invariant Inv is violated by the initial state:	0	0	refused	refused: standard operator RandomSubsetSet
+cp_used	sharp/SConstPrintUsed	Model checking completed. No error has been found.	2	0	same
+cp_unused	sharp/SConstPrintUnused	Model checking completed. No error has been found.	2	0	same
+cp_bad_unused	sharp/SConstPrintBadU	Model checking completed. No error has been found.	2	0	same
+cp_bad_used	sharp/SConstPrintBadUsed	Error: The second argument of \div is 0.	0	0	same
+cp_order_assume	sharp/SConstPrintAssume	Model checking completed. No error has been found.	2	0	same
+sseq_str_filter	sharp/SSelectStr	Model checking completed. No error has been found.	2	0	same
+sseq_str_empty	sharp/SSelectStr	Model checking completed. No error has been found.	2	0	same
+sseq_str_builtin	sharp/SSelectStr	Error: Attempted to apply the operator overridden by the Java method	1	0	same
+sseq_str_nonbool	sharp/SSelectStr	Error: The second argument of SelectSeq should be a boolean-valued operator, but instead it is:	1	0	same
+sseq_str_method	sharp/SSelectStr	Error: The second argument of SelectSeq should be a operator, but instead it is:	1	0	same
+le_en_init_div0	sharp/SLiveEnErr	Error: The second argument of \div is 0.	1	0	same
+le_en_srch_div0	sharp/SLiveEnErr	Error: TLC threw an unexpected exception.	2	0	same
+le_en_init_nb	sharp/SLiveEnErr	Error: In computing ENABLED, TLC expected a boolean expression,	1	0	same
+le_en_srch_nb	sharp/SLiveEnErr	Error: TLC threw an unexpected exception.	2	0	same
+le_wf_div0_srch	sharp/SLiveEnErr	Error: TLC threw an unexpected exception.	2	0	same
+le_wf_lzdom_srch	sharp/SLiveEnErr	Error: TLC threw an unexpected exception.	2	0	same
+r2_infexc_val	sharp/SR2Fix	Error: The second argument of \div is 0.	1	1	same
+r2_infexc_at	sharp/SR2Fix	Error: The second argument of \div is 0.	1	1	same
+r2_infexc_nest	sharp/SR2Fix	Error: The second argument of \div is 0.	1	1	same
+r2_infexc_dom	sharp/SR2Fix	Error: The second argument of \div is 0.	1	1	same
+r2_infexc_print	sharp/SR2Fix	Model checking completed. No error has been found.	1	0	same
+r2_sf_sub_div0	sharp/SR2Fix	Error: TLC threw an unexpected exception.	1	0	same
+r2_init_forall_so	sharp/SR2Fix	Error: This was a Java StackOverflowError. It was probably the result	0	0	same
+r2_init_forall_print_inv	sharp/SR2Fix	Error: Invariant InvNot1 is violated by the initial state:	2	0	same
+r2_sym_inv_err_w1	sharp/SR2Sym	Error: Evaluating invariant Inv failed.	3	2	same
+kl_inva	sharp/SKL	Model checking completed. No error has been found.	1	0	same
+kl_invb	sharp/SKL	Error: The second argument of \div is 0.	1	0	same
+kl_invc	sharp/SKL	Error: The second argument of \div is 0.	1	0	same
+cnt2_inv_w1	sharp/SCnt2	Error: Evaluating invariant Inv failed.	6	3	same
+lz_print_fin	sharp/SLazyPrint	Model checking completed. No error has been found.	1	0	same
+lz_print_infexc	sharp/SLazyPrint	Model checking completed. No error has been found.	1	0	same
+rf_eq	sharp/SRecFcnEq	Model checking completed. No error has been found.	1	0	same
+rf_err	sharp/SRecFcnEq	Error: Attempted to apply function:	1	0	same
+sf_prune_pass	sharp/SSfPrune	Model checking completed. No error has been found.	6	0	same
+sf_prune_viol	sharp/SSfPrune	Error: Temporal properties were violated.	6	4	same
+sf_prune_tab_pass	sharp/SSfPrune	Model checking completed. No error has been found.	6	0	same
+sf_prune_tab_viol	sharp/SSfPrune	Error: Temporal properties were violated.	6	4	same
+lz_depth28	sharp/SLazyDepth	Model checking completed. No error has been found.	1	0	same
+lz_depth70	sharp/SLazyDepth	Model checking completed. No error has been found.	1	0	same
+init_agg_fa_all	sharp/SInitAggForall	Model checking completed. No error has been found.	2450	0	same
+init_agg_fa_part	sharp/SInitAggForall	Model checking completed. No error has been found.	2450	0	same
+init_agg_fa_disj	sharp/SInitAggForall	Model checking completed. No error has been found.	2450	0	same
+lz_memo_rel	sharp/SLazyMemoRel	Model checking completed. No error has been found.	3	0	same
+s_inst_const	s_inst_const	Model checking completed. No error has been found.	128	0	same
+lz_at	lz_at	Model checking completed. No error has been found.	2	0	same
+lz_at_int	lz_at	Model checking completed. No error has been found.	2	0	same
+lz_at_mv	lz_at	Model checking completed. No error has been found.	2	0	same
+tcb_primed_let	sharp/SPrimedLet	Model checking completed. No error has been found.	3	0	same
+tcb_primed_let_prop	sharp/SPrimedLet	Model checking completed. No error has been found.	3	0	same
+tcb_cons_agg	sharp/SConsOot	Error: Invariant TypeAgg is violated.	3	4	same
+tcb_cons_voot	sharp/SConsOot	Error: TLC threw an unexpected exception.	1	0	same
+tcb_cons_voot_false	sharp/SConsOot	Error: Invariant TypeInt is violated.	1	2	same
+tcb_acons_voot	sharp/SConsOot	Error: Evaluating invariant TypeEnum failed.	1	2	same
+tcb_opfn_voot_int	sharp/SOpFnVoot	Error: Invariant TypeInt is violated.	2	2	same
+tcb_opfn_voot_enum	sharp/SOpFnVoot	Error: TLC threw an unexpected exception.	1	1	same
+tcb_opfn_subst_voot	sharp/SOpFnVoot	Error: Invariant TypeInt is violated.	2	2	same
+tcb_sym_subset	sharp/SSymLazy	Error: Invariant InvSub is violated.	2	2	same
+tcb_sym_fcns	sharp/SSymLazy	Error: Invariant InvFcn is violated.	2	2	same
+tcb_sym_cup	sharp/SSymLazy	Error: Invariant InvCup is violated.	2	2	same
+tcb_invc_oparg	sharp/SInvcOv	Error: Invariant InvOpArg is violated.	2	2	same
+tcb_invc_const	sharp/SInvcOv	Error: Invariant InvConst is violated.	2	2	same
+tcb_setdel_int	sharp/SSetDelErr	Error: TLC threw an unexpected exception.	1	1	same
+tcb_setdel_seq	sharp/SSetDelErr	Error: TLC threw an unexpected exception.	1	1	same
+tcb_exc_scalar	sharp/SExcAgg	Error: TLC threw an unexpected exception.	1	1	same
+tcb_exc_lambda	sharp/SExcAgg	Error: Invariant InvInt is violated.	2	2	same
+tcb_exc_subst	sharp/SExcAgg	Error: Invariant InvInt is violated.	2	2	same
+tcb_exc_oot	sharp/SExcAgg	Error: Invariant InvEnum is violated.	2	2	same
+tcb_en_inst_disj	sharp/SEnInst	Model checking completed. No error has been found.	2	0	same
+tcb_en_inst_conj	sharp/SEnInst	Model checking completed. No error has been found.	2	0	same
+tcb_notin_nat	sharp/SDeadForce	Model checking completed. No error has been found.	1	0	same
+tcb_lu_lazy_dom	sharp/SDeadForce	Model checking completed. No error has been found.	1	0	same
+tcb_lu_comp_type	sharp/SDeadForce	Model checking completed. No error has been found.	1	0	same
+tcb_munbox_dead	sharp/SDeadForce	Model checking completed. No error has been found.	1	0	same
+tcb_lazy_subset_cup	sharp/SLazyState	Model checking completed. No error has been found.	1	0	same
+tcb_lazy_fcns_cup	sharp/SLazyState	Model checking completed. No error has been found.	1	0	same
+tcb_lazy_prod_diff	sharp/SLazyState	Model checking completed. No error has been found.	1	0	same
+tcb_tvin_intv_err	sharp/SEdgeOps	Error: The second argument of \div is 0.	1	0	same
+tcb_tvin_set_err	sharp/SEdgeOps	Error: The second argument of \div is 0.	1	0	same
+tcb_lintv_str_err	sharp/SEdgeOps	Error: Attempted to check if the value:	0	0	same
+tcb_lintv_mv_ok	sharp/SEdgeOps	Model checking completed. No error has been found.	1	0	same
+tcb_lintv_tmv_err	sharp/SEdgeOps	Error: Attempted to check if the value:	0	0	same
+tcb_lsubset_mv_err	sharp/SEdgeOps	Error: Attempted to check if the non-enumerable value	0	0	same
+tcb_smallatom_tmv_err	sharp/SEdgeOps	Error: Attempted to check equality of the differently-typed model values u_1 and t_1	0	0	same
+tcb_smallatom_tmv_str_err	sharp/SEdgeOps	Error: Attempted to check equality of the typed model value t_1 and the non-model value	0	0	same
+tcb_setinter_nat_dead	sharp/SEdgeOps	Model checking completed. No error has been found.	1	0	same
+tcb_setdiff_empty_ok	sharp/SEdgeOps	Model checking completed. No error has been found.	1	0	same
+tcb_double_bound_soa	sharp/SEdgeOps	Model checking completed. No error has been found.	1	0	same
+tcb_double_bound_sso	sharp/SEdgeOps	Model checking completed. No error has been found.	1	0	same
+tcb_double_bound_fc	sharp/SEdgeOps	Model checking completed. No error has been found.	1	0	same
+tcb_munbox_ldiff_err	sharp/SDeadForce	Error: TLC threw an unexpected exception.	1	1	same
+tcb_munbox_lcap_ok	sharp/SDeadForce	Model checking completed. No error has been found.	2	0	same
+tcb_munbox_ldiff_lazy_ok	sharp/SDeadForce	Model checking completed. No error has been found.	2	0	same
+tcb_lu_lcap_dom_ok	sharp/SDeadForce	Model checking completed. No error has been found.	1	0	same
+tcb_munbox_mixed_err	sharp/SDeadForce	Error: TLC threw an unexpected exception.	1	1	same
+tcb_cons_replay_inf_w1	sharp/SConsReplayInf	Error: Invariant Inv is violated.	3	3	same
+tcb_reunbox_lu_part	sharp/SDeadForce	Error: Invariant TypeSubFcn is violated.	2	2	same
+tcb_reunbox_rec_nested	sharp/SDeadForce	Model checking completed. No error has been found.	2	0	same
+tcb_reunbox_rec_lzf	sharp/SDeadForce	Model checking completed. No error has been found.	1	0	same
+tcb_reunbox_cons_uaf	sharp/SConsReplayInf	Model checking completed. No error has been found.	2	0	same
