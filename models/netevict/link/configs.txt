@@ -1,0 +1,15 @@
+outbound_all_core link match
+noban_slot_core link match
+onion_slot_core link match
+inbound_eviction_core link match
+inbound_outbound_core link match
+phantom_skipped_core cal mismatch
+discouraged_first_core cal mismatch
+discouraged_skipped_core cal mismatch
+no_reconnect_core cal mismatch
+noban_exempt_core cal mismatch
+download_noban_core cal mismatch
+discouraged_cleared_core cal mismatch
+fallback_attempt_core cal mismatch
+blockrelay_refresh_core cal mismatch
+onion_whitelisted_core cal mismatch

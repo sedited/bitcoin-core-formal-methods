@@ -1,0 +1,4 @@
+linked validation.cpp CheckBlockHeader ContextualCheckBlockHeader CheckMerkleRoot CheckWitnessMalleation CheckBlock ContextualCheckBlock IsBlockMutated GetBlockSubsidy ChainstateManager::AcceptBlockHeader ChainstateManager::AcceptBlock ChainstateManager::ProcessNewBlock Chainstate::InvalidBlockFound Chainstate::SetBlockFailureFlags Chainstate::ResetBlockFailureFlags
+linked consensus/merkle.cpp ComputeMerkleRoot BlockMerkleRoot BlockWitnessMerkleRoot
+linked consensus/validation.h GetWitnessCommitmentIndex GetBlockWeight
+linked chain.h CBlockIndex::GetMedianTimePast CBlockIndex::IsValid CBlockIndex::RaiseValidity

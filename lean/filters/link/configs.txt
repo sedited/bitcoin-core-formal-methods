@@ -1,0 +1,14 @@
+sip link match FUZZ_MODE=sip
+sipx link match FUZZ_MODE=sipx
+murmur link match FUZZ_MODE=murmur
+bloom link match FUZZ_MODE=bloom
+rolling link match FUZZ_MODE=rolling
+gcs link match FUZZ_MODE=gcs
+basic link match FUZZ_MODE=basic
+bloom_no_tweak cal mismatch FUZZ_MODE=bloom FUZZ_CAL=bloom_no_tweak
+sip_swap_keys cal mismatch FUZZ_MODE=sip FUZZ_CAL=sip_swap_keys
+sipx_drop_extra cal mismatch FUZZ_MODE=sipx FUZZ_CAL=sipx_drop_extra
+murmur_zero_seed cal mismatch FUZZ_MODE=murmur FUZZ_CAL=murmur_zero_seed
+rolling_skip_insert cal mismatch FUZZ_MODE=rolling FUZZ_CAL=rolling_skip_insert
+gcs_wrong_p cal mismatch FUZZ_MODE=gcs FUZZ_CAL=gcs_wrong_p
+basic_drop_undo cal mismatch FUZZ_MODE=basic FUZZ_CAL=basic_drop_undo

@@ -1,0 +1,10 @@
+vb_state link match FUZZ_MODE=vb_state
+vb_since link match FUZZ_MODE=vb_since
+vb_stats link match FUZZ_MODE=vb_stats
+vb_cache_forks link match FUZZ_MODE=vb_cache_forks
+deploy_status link match FUZZ_MODE=deploy_status
+ignore_min_activation cal mismatch FUZZ_MODE=vb_state CAL_MUTANT=ignore_min_activation
+since_off_by_one cal mismatch FUZZ_MODE=vb_since CAL_MUTANT=since_off_by_one
+stats_bad_threshold cal mismatch FUZZ_MODE=vb_stats CAL_MUTANT=stats_bad_threshold
+cache_wrong_period cal mismatch FUZZ_MODE=vb_cache_forks CAL_MUTANT=cache_wrong_period
+buried_off_by_one cal mismatch FUZZ_MODE=deploy_status CAL_MUTANT=buried_off_by_one

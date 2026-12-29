@@ -1,0 +1,35 @@
+name = "filters"
+defaultTargets = ["SipHash", "Murmur", "Bloom", "Rolling", "Gcs", "Ffi", "CostBounds", "filterslink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "consensus_ser"
+path = "../../consensus_ser/lean"
+
+[[lean_lib]]
+name = "SipHash"
+
+[[lean_lib]]
+name = "Murmur"
+
+[[lean_lib]]
+name = "Bloom"
+
+[[lean_lib]]
+name = "Rolling"
+
+[[lean_lib]]
+name = "Gcs"
+
+[[lean_lib]]
+name = "Ffi"
+
+[[lean_lib]]
+name = "CostBounds"
+
+[[lean_exe]]
+name = "filterslink"
+root = "Main"

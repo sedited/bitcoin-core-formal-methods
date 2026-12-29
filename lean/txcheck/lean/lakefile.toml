@@ -1,0 +1,18 @@
+name = "txcheck"
+defaultTargets = ["TxCheck", "txchecklink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "consensus_ser"
+path = "../../consensus_ser/lean"
+
+[[lean_lib]]
+name = "TxCheck"
+globs = ["TxCheck", "TxCheck.+"]
+
+[[lean_exe]]
+name = "txchecklink"
+root = "Main"

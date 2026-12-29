@@ -1,0 +1,5 @@
+linked ipc/libmultiprocess/src/mp/proxy.cpp EventLoopRef::EventLoopRef EventLoopRef::reset Connection::~Connection Connection::addSyncCleanup Connection::removeSyncCleanup EventLoop::addAsyncCleanup EventLoop::~EventLoop EventLoop::loop EventLoop::sync EventLoop::startAsyncThread EventLoop::done SetThread ProxyClient<Thread>::~ProxyClient ProxyServer<Thread>::~ProxyServer ThreadContext::~ThreadContext ProxyServer<ThreadMap>::makeThread ProxyServer<ThreadMap>::makePool
+linked ipc/libmultiprocess/include/mp/proxy-io.h Connection::onDisconnect Waiter::post Waiter::wait ProxyClientBase::ProxyClientBase ProxyClientBase::~ProxyClientBase ProxyServerBase::~ProxyServerBase ProxyServerBase::invokeDestroy ProxyServer<Thread>::post ServerInvokeContext
+linked ipc/libmultiprocess/include/mp/type-context.h CustomBuildField PassField
+linked ipc/libmultiprocess/include/mp/proxy-types.h PassField clientInvoke serverInvoke ServerCall ServerDestroy::invoke
+linked ipc/libmultiprocess/include/mp/util.h CancelMonitor::~CancelMonitor CancelMonitor::promiseDestroyed CancelProbe::CancelProbe CancelProbe::~CancelProbe

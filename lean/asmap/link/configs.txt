@@ -1,0 +1,6 @@
+sanity link match FUZZ_MODE=sanity
+interpret link match FUZZ_MODE=interpret
+netgroup link match FUZZ_MODE=netgroup
+interpret_lsb_bits cal mismatch FUZZ_MODE=interpret FUZZ_CAL=lsb_bits
+sanity_bits_off cal mismatch FUZZ_MODE=sanity FUZZ_CAL=sanity_bits_off
+netgroup_no_asmap cal mismatch FUZZ_MODE=netgroup FUZZ_CAL=netgroup_no_asmap

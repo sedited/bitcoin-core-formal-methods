@@ -1,0 +1,14 @@
+v2_bip125_core link match
+v3_truc_1p1c_main_core link match
+v3_truc_1p1c_dust_core link match
+v3_truc_trim_core link match
+v3_truc_reorg_core link match
+no_sib_evict_core cal mismatch
+no_1p1c_core cal mismatch
+no_eph_check_core cal mismatch
+no_rbf_diag_core cal mismatch
+no_orph_iso_core cal mismatch
+hard_rej_lowfee_core cal mismatch
+no_chunk_ord_core cal mismatch
+no_orph_add_ann_core cal mismatch
+no_req_pref_core cal mismatch

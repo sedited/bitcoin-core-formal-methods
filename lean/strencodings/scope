@@ -1,0 +1,4 @@
+proved util/strencodings.cpp IsHex TryParseHex SplitHostPort EncodeBase64 DecodeBase64 EncodeBase32 DecodeBase32 ParseByteUnits
+proved util/strencodings.h ParseHex ToIntegral ConvertBits
+proved crypto/hex_base.cpp HexStr HexDigit
+proved common/signmessage.cpp MessageVerify MessageSign MessageHash

@@ -1,0 +1,10 @@
+recv_framing link match
+send_framing link match
+no_magic_core cal mismatch
+no_size_core cal mismatch
+no_cksum_core cal mismatch
+no_cmd_core cal mismatch
+over_consume_core cal mismatch
+no_reset_core cal mismatch
+send_overwrite_core cal mismatch
+bad_more_core cal mismatch

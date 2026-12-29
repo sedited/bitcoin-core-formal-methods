@@ -1,0 +1,3 @@
+proved cluster_linearize.h cluster_linearize::ChunkLinearization cluster_linearize::PostLinearize cluster_linearize::Linearize
+proved util/feefrac.cpp CompareChunks
+proved util/feefrac.h FeeFrac::FeeFrac FeeFrac::IsEmpty FeeFrac::operator+= FeeFrac::operator-= FeeFrac::operator+ FeeFrac::operator- FeeFrac::operator== FeeFrac::EvaluateFeeUp FeeFrac::EvaluateFeeDown ByRatio::operator<=> ByRatioNegSize::operator<=>

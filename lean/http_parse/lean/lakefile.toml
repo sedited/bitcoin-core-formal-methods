@@ -1,0 +1,19 @@
+name = "http_parse"
+defaultTargets = ["HttpSpec", "CostBounds", "Ffi", "httpserverlink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "HttpSpec"
+
+[[lean_lib]]
+name = "CostBounds"
+
+[[lean_lib]]
+name = "Ffi"
+
+[[lean_exe]]
+name = "httpserverlink"
+root = "Main"

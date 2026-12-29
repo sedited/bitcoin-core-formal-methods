@@ -1,0 +1,5 @@
+proved netaddress.h CNetAddr::SerializeV1Array CNetAddr::SerializeV1Stream CNetAddr::UnserializeV1Array CNetAddr::UnserializeV1Stream CNetAddr::SerializeV2Stream CNetAddr::UnserializeV2Stream CService
+proved netaddress.cpp CNetAddr::GetBIP155Network CNetAddr::SetNetFromBIP155Network CNetAddr::SetLegacyIPv6 CNetAddr::IsValid CNetAddr::IsAddrV1Compatible CNetAddr::IsRFC3849 CNetAddr::IsRFC9637
+proved protocol.h CMessageHeader CAddress CInv
+proved protocol.cpp CMessageHeader::IsMessageTypeValid
+proved primitives/block.h CBlockLocator

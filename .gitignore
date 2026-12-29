@@ -1,0 +1,10 @@
+/out/
+/tools/tla2tools.jar
+/models/*/specs/*.cfg
+/models/*/specs/MC_*.tla
+/components/*/specs/*.cfg
+/components/*/specs/MC_*.tla
+/models/*/specs/configs.meta.tsv
+/components/*/specs/configs.meta.tsv
+__pycache__/
+.lake/

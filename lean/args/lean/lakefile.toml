@@ -1,0 +1,24 @@
+name = "args"
+defaultTargets = ["BytesUtil", "Settings", "Config", "Args", "Proofs", "Ffi"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "BytesUtil"
+
+[[lean_lib]]
+name = "Settings"
+
+[[lean_lib]]
+name = "Config"
+
+[[lean_lib]]
+name = "Args"
+
+[[lean_lib]]
+name = "Proofs"
+
+[[lean_lib]]
+name = "Ffi"

@@ -1,0 +1,22 @@
+name = "txgraph_core"
+defaultTargets = ["Linearize", "Stateful", "Ffi", "ClusterCompose"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "clusterlinearize"
+path = "../../clusterlinearize/lean"
+
+[[lean_lib]]
+name = "Linearize"
+
+[[lean_lib]]
+name = "Stateful"
+
+[[lean_lib]]
+name = "Ffi"
+
+[[lean_lib]]
+name = "ClusterCompose"

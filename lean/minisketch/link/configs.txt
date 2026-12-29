@@ -1,0 +1,8 @@
+add_merge_ser link match FUZZ_MODE=add_merge_ser
+decode link match FUZZ_MODE=decode
+capacity link match FUZZ_MODE=capacity
+clmul_codec link match FUZZ_MODE=add_merge_ser FUZZ_IMPL=1
+clmul_decode link match FUZZ_MODE=decode FUZZ_IMPL=1
+drop_add cal mismatch FUZZ_MODE=add_merge_ser FUZZ_CAL=drop_add
+decode_short_cap cal mismatch FUZZ_MODE=decode FUZZ_CAL=short_cap
+fpbits_off cal mismatch FUZZ_MODE=capacity FUZZ_CAL=fpbits_off

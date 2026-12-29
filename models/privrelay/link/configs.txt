@@ -1,0 +1,11 @@
+i2p_lifecycle_core link match
+proxy_routing_core link match
+reuse_persist_core cal mismatch
+trans_key_disk_core cal mismatch
+clearnet_fall_core cal mismatch
+clearnet_tor_core cal mismatch
+push_pre_verack_core cal mismatch
+no_fin_retry_core cal mismatch
+reattempt_conf_core cal mismatch
+omit_tor_ok_core cal mismatch
+no_i2p_cache_core cal mismatch

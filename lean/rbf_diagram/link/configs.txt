@@ -1,0 +1,12 @@
+chunks link match FUZZ_MODE=chunks
+feerate link match FUZZ_MODE=feerate
+pays link match FUZZ_MODE=pays
+rbf link match FUZZ_MODE=rbf FUZZ_LINK_SECS=30
+pkgrbf link match FUZZ_MODE=pkgrbf FUZZ_LINK_SECS=30
+diagram_api link match FUZZ_MODE=diagram_api
+zero_relay_feerate cal mismatch FUZZ_MODE=pays CAL_MUTANT=zero_relay_feerate
+chunks_allow_equal cal mismatch FUZZ_MODE=chunks CAL_MUTANT=chunks_allow_equal
+feerate_offbyone cal mismatch FUZZ_MODE=feerate CAL_MUTANT=feerate_offbyone
+rbf_ignore_min_fee cal mismatch FUZZ_MODE=rbf FUZZ_LINK_SECS=30 CAL_MUTANT=rbf_ignore_min_fee
+pkgrbf_skip_min_fee cal mismatch FUZZ_MODE=pkgrbf FUZZ_LINK_SECS=30 CAL_MUTANT=pkgrbf_skip_min_fee
+diagram_allow_eq cal mismatch FUZZ_MODE=diagram_api CAL_MUTANT=diagram_allow_eq

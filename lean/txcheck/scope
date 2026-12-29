@@ -1,0 +1,2 @@
+proved consensus/tx_check.cpp CheckTransaction
+proved consensus/tx_verify.cpp IsFinalTx CalculateSequenceLocks EvaluateSequenceLocks SequenceLocks Consensus::CheckTxInputs

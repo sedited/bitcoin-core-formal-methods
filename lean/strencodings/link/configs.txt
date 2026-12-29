@@ -1,0 +1,8 @@
+base64 link match FUZZ_MODE=base64
+base32 link match FUZZ_MODE=base32
+hex_bits link match FUZZ_MODE=hex_bits
+parsers link match FUZZ_MODE=parsers
+signmessage link match FUZZ_MODE=signmessage
+b64_skip_pad cal mismatch FUZZ_MODE=base64 CAL_MUTANT=base64_skip_pad_check
+split_port0 cal mismatch FUZZ_MODE=parsers CAL_MUTANT=split_allow_port0
+msg_wrong_magic cal mismatch FUZZ_MODE=signmessage CAL_MUTANT=msg_wrong_magic

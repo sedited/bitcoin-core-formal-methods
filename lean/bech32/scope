@@ -1,0 +1,3 @@
+proved bech32.h bech32::Encoding bech32::CharLimit
+linked bech32.h bech32::DecodeResult
+proved bech32.cpp bech32::GenerateGFTables bech32::EncodingConstant bech32::PolyMod bech32::GenerateSyndromeConstants bech32::Syndrome bech32::LowerCase bech32::CheckCharacters bech32::PreparePolynomialCoefficients bech32::VerifyChecksum bech32::CreateChecksum bech32::Encode bech32::Decode bech32::LocateErrors

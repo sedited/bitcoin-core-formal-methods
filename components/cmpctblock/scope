@@ -1,0 +1,3 @@
+linked blockencodings.cpp CBlockHeaderAndShortTxIDs::GetShortID PartiallyDownloadedBlock::InitData PartiallyDownloadedBlock::IsTxAvailable PartiallyDownloadedBlock::FillBlock
+linked validation.cpp IsBlockMutated CheckMerkleRoot CheckWitnessMalleation
+linked net_processing.cpp PeerManagerImpl::ProcessCompactBlockTxns PeerManagerImpl::ProcessBlock PeerManagerImpl::FetchBlock PeerManagerImpl::BlockRequested PeerManagerImpl::RemoveBlockRequest PeerManagerImpl::AddToCompactExtraTransactions

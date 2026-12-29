@@ -1,0 +1,44 @@
+plain_sync_core link match
+bad4_core link match
+bad1_bad4_core link match
+bad4_early5_core link match
+early1_early4_core link match
+precious_siblings link match
+restart_small_fork link match
+b3e2_rs_smallfork link match
+precious_rs_siblings link match
+renumber_data_core cal mismatch
+bad4_failed_nodesc cal mismatch
+bestheader_stale_core cal mismatch
+reconsider_small_fork link match
+reconsider_small_fork cal mismatch CHAINSELECT_LINK_MUT=pnb
+reconsider_small_fork cal mismatch CHAINSELECT_LINK_MUT=nobh
+recon_no_cand_anc_core cal mismatch
+prune link match
+prune_sidefork_core link match
+prunex2_smallfork link match
+inv_prune_smallfork link match
+prune_rs_smallfork link match
+prunedflag_unset_core cal mismatch
+prune cal mismatch CHAINSELECT_LINK_MUT=nounlink
+early3_siblings_core link match
+replay_small_fork link match
+corrupt_idx_core link match
+tip_flush_fail_core link match
+prune_empty_core link match
+prune_lock_disc_core link match
+prune_auto_core link match
+prune_lock_inter_core link match
+prune_inv_rs_j link match
+prune_crash_smallfork link match
+inv_crash_j link match
+mutated_nonpoison_core link match
+mutated_nonpoison_core cal mismatch CHAINSELECT_LINK_MUT=poisonmut
+mutated_poisons_core cal mismatch
+softfork_boundary_core link match
+softfork_boundary_core cal mismatch CHAINSELECT_LINK_MUT=earlysf
+softfork_boundary_core cal mismatch CHAINSELECT_LINK_MUT=nosf
+softfork_bip9_fork_core link match
+softfork_bip9_fork_core cal mismatch CHAINSELECT_LINK_MUT=nobip9sig
+softfork_bip9_fork_core cal mismatch CHAINSELECT_LINK_MUT=allbip9sig
+softfork_bip9_fork_core cal mismatch CHAINSELECT_LINK_MUT=earlybip9

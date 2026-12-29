@@ -1,0 +1,15 @@
+standard_parallel_core link match
+standard_sequential_core link match
+flag_activation_core link match
+tbv_cached_core cal mismatch
+hit_keeps_core cal mismatch
+policy_keeps_core cal mismatch
+accept_clean_core cal mismatch
+tbv_clean_core cal mismatch
+next_flags_core cal mismatch
+sigcache_lows_core cal mismatch
+keyed_txid_core cal mismatch
+flagless_key_core cal mismatch
+reorg_policy_core cal mismatch
+connect_keeps_core cal mismatch
+diff_witness_core cal mismatch

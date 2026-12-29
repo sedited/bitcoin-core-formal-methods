@@ -1,0 +1,22 @@
+name = "bip352"
+defaultTargets = ["Bip352"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "bech32"
+path = "../../bech32/lean"
+
+[[require]]
+name = "script"
+path = "../../script/lean"
+
+[[require]]
+name = "strencodings"
+path = "../../strencodings/lean"
+
+[[lean_lib]]
+name = "Bip352"
+globs = ["Bip352", "Bip352.+"]

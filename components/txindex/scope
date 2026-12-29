@@ -1,0 +1,5 @@
+linked index/txindex.cpp TxIndex::TxIndex TxIndex::CustomAppend TxIndex::FindTx TxIndex::FindLegacyTx TxIndex::DB::DB TxIndex::DB::ReadBestBlock TxIndex::DB::WriteBestBlock TxIndex::DB::WriteTxs ReadOrCreateTxidHasher
+linked index/txindex.h TxIndex::AllowPrune
+linked index/txindex_key.h txindex::CreateKeyPrefix txindex::BlockTxPosition txindex::BlockSeqKey txindex::BlockHashKey txindex::DBKey txindex::LegacyTxKey
+linked index/disktxpos.h CDiskTxPos
+linked index/base.cpp BaseIndex::Init BaseIndex::Sync BaseIndex::Commit BaseIndex::BlockConnected BaseIndex::ChainStateFlushed BaseIndex::SetBestBlockIndex

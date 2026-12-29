@@ -1,0 +1,6 @@
+linked net.cpp CConnman::CreateNodeFromAcceptedSocket CConnman::AttemptToEvictConnection CConnman::EvictTxPeerIfFull CConnman::DisconnectNodes CConnman::DisconnectNode CConnman::PerformReconnections CConnman::AddWhitelistPermissionFlags CConnman::OpenNetworkConnection CConnman::ConnectNode CConnman::SocketSendData V2Transport::ShouldReconnectV1 V2Transport::MarkBytesSent
+linked net_processing.cpp PeerManagerImpl::Misbehaving PeerManagerImpl::MaybeDiscourageAndDisconnect PeerManagerImpl::MaybeDisconnectForTxRelayCapacity PeerManagerImpl::InitializeNode PeerManagerImpl::FinalizeNode PeerManagerImpl::ProcessMessages
+linked net_permissions.h NetPermissions::HasFlag NetPermissions::AddFlag NetPermissions::ClearFlag
+linked node/eviction.cpp SelectNodeToEvict ProtectNoBanConnections ProtectOutboundConnections ProtectEvictionCandidatesByRatio
+linked banman.cpp BanMan::Ban BanMan::IsBanned BanMan::Discourage BanMan::IsDiscouraged BanMan::ClearBanned
+linked addrman.cpp AddrManImpl::Attempt_ AddrManImpl::Good_ AddrManImpl::Connected_

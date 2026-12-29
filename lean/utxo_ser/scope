@@ -1,0 +1,6 @@
+proved compressor.h ScriptCompression AmountCompression TxOutCompression
+proved compressor.cpp CompressAmount DecompressAmount CompressScript GetSpecialScriptSize DecompressScript
+proved coins.h Coin
+proved undo.h TxInUndoFormatter CTxUndo CBlockUndo
+proved flatfile.h FlatFilePos
+proved chain.h BlockStatus CDiskBlockIndex

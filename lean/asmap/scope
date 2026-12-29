@@ -1,0 +1,5 @@
+proved util/asmap.cpp Interpret SanityCheckAsmap CheckStandardAsmap
+linked util/asmap.cpp AsmapVersion
+proved netgroup.cpp NetGroupManager::GetGroup NetGroupManager::GetMappedAS NetGroupManager::UsingASMap
+linked netgroup.cpp NetGroupManager::NetGroupManager NetGroupManager::GetAsmapVersion
+linked netgroup.h NetGroupManager::WithEmbeddedAsmap NetGroupManager::WithLoadedAsmap NetGroupManager::NoAsmap

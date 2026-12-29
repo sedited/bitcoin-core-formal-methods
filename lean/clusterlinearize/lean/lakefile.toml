@@ -1,0 +1,14 @@
+name = "clusterlinearize"
+defaultTargets = ["ClusterLinearize", "clusterlinearizelink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "ClusterLinearize"
+globs = ["ClusterLinearize", "ClusterLinearize.+"]
+
+[[lean_exe]]
+name = "clusterlinearizelink"
+root = "Main"

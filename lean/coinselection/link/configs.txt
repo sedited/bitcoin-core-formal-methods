@@ -1,0 +1,8 @@
+bnb link match FUZZ_MODE=bnb
+coingrinder link match FUZZ_MODE=coingrinder
+waste link match FUZZ_MODE=waste
+knapsack link match FUZZ_MODE=knapsack
+waste_no_bump_disc cal mismatch FUZZ_MODE=waste FUZZ_CAL=no_bump_discount
+bnb_zero_change_cost cal mismatch FUZZ_MODE=bnb FUZZ_CAL=bnb_zero_change_cost
+cg_zero_change_target cal mismatch FUZZ_MODE=coingrinder FUZZ_CAL=cg_zero_change_target
+ks_zero_change_target cal mismatch FUZZ_MODE=knapsack FUZZ_CAL=knapsack_zero_change_target

@@ -1,0 +1,20 @@
+scriptnum link match FUZZ_MODE=scriptnum
+timelock link match FUZZ_MODE=timelock
+sighash link match FUZZ_MODE=sighash
+verify link match FUZZ_MODE=verify
+verify_e2e link match FUZZ_MODE=verify_e2e FUZZ_LINK_SECS=40
+sigops link match FUZZ_MODE=sigops
+sigcache link match FUZZ_MODE=sigcache FUZZ_LINK_SECS=40
+solver link match FUZZ_MODE=solver
+sign link match FUZZ_MODE=sign FUZZ_LINK_SECS=40
+descriptor link match FUZZ_MODE=descriptor
+drop_cltv_flag cal mismatch FUZZ_MODE=timelock CAL_MUTANT=drop_cltv_flag
+scriptnum_ignore_minimal cal mismatch FUZZ_MODE=scriptnum CAL_MUTANT=scriptnum_ignore_minimal
+sighash_force_all cal mismatch FUZZ_MODE=sighash CAL_MUTANT=sighash_force_all
+verify_drop_minimaldata cal mismatch FUZZ_MODE=verify CAL_MUTANT=verify_drop_minimaldata
+verify_e2e_wrong_amount cal mismatch FUZZ_MODE=verify_e2e CAL_MUTANT=verify_e2e_wrong_amount
+sigops_drop_witness cal mismatch FUZZ_MODE=sigops CAL_MUTANT=sigops_drop_witness
+sigcache_disable_store cal mismatch FUZZ_MODE=sigcache CAL_MUTANT=sigcache_disable_store
+solver_skip_multia cal mismatch FUZZ_MODE=solver CAL_MUTANT=solver_skip_multia
+sign_skip_update_input cal mismatch FUZZ_MODE=sign CAL_MUTANT=sign_skip_update_input
+desc_require_checksum cal mismatch FUZZ_MODE=descriptor CAL_MUTANT=descriptor_require_checksum

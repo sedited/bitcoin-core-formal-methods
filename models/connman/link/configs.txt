@@ -1,0 +1,15 @@
+stale_stalling_peers link match
+mute_dead_peers link match
+restart_stale_mute link match
+dropped_peer link match
+stale_tip_peers link match
+attempt_counting link match
+mute_feeler_peers link match
+extra_peers link match
+shorter_ping_timeout cal mismatch
+shorter_sync_timeout cal mismatch
+shorter_stale_timeout cal mismatch
+extra_kept_core cal mismatch
+attempt_always_counted cal mismatch
+mute_wait_core cal mismatch
+feeler_gone_core cal mismatch

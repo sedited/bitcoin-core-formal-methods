@@ -1,0 +1,8 @@
+linked index/base.cpp BaseIndex::Init BaseIndex::Sync BaseIndex::Commit BaseIndex::Rewind BaseIndex::BlockConnected BaseIndex::ChainStateFlushed BaseIndex::ProcessBlock BaseIndex::SetBestBlockIndex BaseIndex::Stop
+linked index/blockfilterindex.cpp BlockFilterIndex::CustomInit BlockFilterIndex::CustomCommit BlockFilterIndex::CustomAppend BlockFilterIndex::CustomRemove BlockFilterIndex::LookupFilterHeader
+linked index/coinstatsindex.cpp CoinStatsIndex::CustomInit CoinStatsIndex::CustomCommit CoinStatsIndex::CustomAppend CoinStatsIndex::CustomRemove CoinStatsIndex::LookUpStats
+linked index/txindex.cpp TxIndex::CustomAppend TxIndex::FindTx
+linked index/txospenderindex.cpp TxoSpenderIndex::CustomAppend TxoSpenderIndex::CustomRemove TxoSpenderIndex::FindSpender
+linked node/blockstorage.cpp BlockManager::UpdatePruneLock BlockManager::FindFilesToPruneManual BlockManager::PruneOneBlockFile BlockManager::UnlinkPrunedFiles BlockManager::ReadBlock BlockManager::ReadBlockUndo
+linked validation.cpp Chainstate::GetPruneRange Chainstate::FlushStateToDisk Chainstate::DisconnectTip PruneBlockFilesManual ChainstateManager::ProcessNewBlock
+linked validationinterface.cpp ValidationSignals::BlockConnected ValidationSignals::ChainStateFlushed ValidationSignals::RegisterValidationInterface ValidationSignals::UnregisterValidationInterface

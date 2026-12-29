@@ -1,0 +1,15 @@
+name = "muhash"
+defaultTargets = ["Num3072", "MuHash", "Ffi"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "Num3072"
+
+[[lean_lib]]
+name = "MuHash"
+
+[[lean_lib]]
+name = "Ffi"

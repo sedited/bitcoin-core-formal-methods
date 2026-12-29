@@ -1,0 +1,31 @@
+name = "v2crypto"
+defaultTargets = ["Hkdf", "Poly1305", "Poly1305Proofs", "Bip324", "RekeyProofs", "CostBounds", "Ffi", "v2transportlink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "Hkdf"
+
+[[lean_lib]]
+name = "Poly1305"
+
+[[lean_lib]]
+name = "Poly1305Proofs"
+
+[[lean_lib]]
+name = "Bip324"
+
+[[lean_lib]]
+name = "RekeyProofs"
+
+[[lean_lib]]
+name = "CostBounds"
+
+[[lean_lib]]
+name = "Ffi"
+
+[[lean_exe]]
+name = "v2transportlink"
+root = "Main"

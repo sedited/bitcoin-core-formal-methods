@@ -1,0 +1,7 @@
+codec link match FUZZ_MODE=codec
+merge link match FUZZ_MODE=merge
+finalize link match FUZZ_MODE=finalize
+analyze link match FUZZ_MODE=analyze
+codec_skip_dup cal mismatch FUZZ_MODE=codec CAL_MUTANT=skip_dup_key
+merge_ignore_txid cal mismatch FUZZ_MODE=merge CAL_MUTANT=merge_ignore_txid
+analyze_skip_fee cal mismatch FUZZ_MODE=analyze CAL_MUTANT=analyze_skip_fee_check

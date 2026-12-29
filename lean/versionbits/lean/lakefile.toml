@@ -1,0 +1,14 @@
+name = "versionbits"
+defaultTargets = ["VersionBits", "versionbitslink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "VersionBits"
+globs = ["VersionBits", "VersionBits.+"]
+
+[[lean_exe]]
+name = "versionbitslink"
+root = "Main"

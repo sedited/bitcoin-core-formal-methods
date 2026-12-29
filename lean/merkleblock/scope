@@ -1,0 +1,2 @@
+proved merkleblock.h CPartialMerkleTree CMerkleBlock CPartialMerkleTree::CalcTreeWidth
+proved merkleblock.cpp BitsToBytes BytesToBits CPartialMerkleTree::CalcHash CPartialMerkleTree::TraverseAndBuild CPartialMerkleTree::TraverseAndExtract CPartialMerkleTree::ExtractMatches

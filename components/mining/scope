@@ -1,0 +1,3 @@
+linked node/interfaces.cpp BlockTemplateImpl::getBlockHeader BlockTemplateImpl::getBlock BlockTemplateImpl::submitSolution BlockTemplateImpl::waitNext BlockTemplateImpl::interruptWait MinerImpl::waitTipChanged MinerImpl::createNewBlock MinerImpl::interrupt MinerImpl::checkBlock
+linked node/miner.cpp BlockAssembler::CreateNewBlock AddMerkleRootAndCoinbase
+linked node/block_template_manager.cpp BlockTemplateManager::WaitTipChanged BlockTemplateManager::SubmitBlock BlockTemplateManager::InterruptWait BlockTemplateManager::WaitAndCreateNewBlock BlockTemplateManager::GetTip

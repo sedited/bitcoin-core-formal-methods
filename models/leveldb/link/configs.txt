@@ -1,0 +1,36 @@
+two_perfile_crash1 link match
+two_garbage_crash1 link match
+two_ordered_crash1 link match
+two_posix_crash1 link match
+bgcompact_perfile_crash1 link match
+bgcompact_garbage_crash1 link match
+bgcompact_ordered_crash1 link match
+bgcompact_posix_crash1 link match
+group_perfile_crash1 link match
+group_garbage_crash1 link match
+group_ordered_crash1 link match
+group_posix_crash1 link match
+compact_perfile_crash1 link match
+compact_garbage_crash1 link match
+compact_ordered_crash1 link match
+compact_posix_crash1 link match
+unsynced_perfile_crash1 link match
+unsynced_garbage_crash1 link match
+unsynced_ordered_crash1 link match
+unsynced_posix_crash1 link match
+four_perfile_crash1 link match
+four_garbage_crash1 link match
+four_ordered_crash1 link match
+four_posix_crash1 link match
+five_perfile_crash1 link match
+five_ordered_crash1 link match
+seven_perfile_crash1 link match
+seven_ordered_crash1 link match
+two_perfile_manfault link match
+four_garbage_manfault link match
+compact_posix_manfault link match
+bgcompact_perfile_crash1 cal mismatch LEVELDB_LINK_CAL=dropsync
+bgcompact_no_logsync cal mismatch
+two_garbage_onewhy cal mismatch
+four_perfile_noheads cal mismatch
+two_perfile_manfault cal mismatch LEVELDB_LINK_CAL=nofault

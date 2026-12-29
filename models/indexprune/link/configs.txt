@@ -1,0 +1,11 @@
+prune_locks_core link match
+prune_buffer_core link match
+prune_reorg_core link match
+all_indexes_core link match
+max_lock_core cal mismatch
+no_lock_buf_core cal mismatch
+no_keep_dep_core cal mismatch
+txi_in_prune_core cal mismatch
+no_rewind_core cal mismatch
+no_flush_grd_core cal mismatch
+committed_lock_core cal mismatch

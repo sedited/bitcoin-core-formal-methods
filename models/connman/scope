@@ -1,0 +1,4 @@
+linked net_processing.cpp PeerManagerImpl::CheckForStaleTipAndEvictPeers PeerManagerImpl::EvictExtraOutboundPeers PeerManagerImpl::ConsiderEviction PeerManagerImpl::TipMayBeStale PeerManagerImpl::BlockConnected PeerManagerImpl::UpdatePeerStateForReceivedHeaders PeerManagerImpl::FinalizeNode
+linked net.cpp CConnman::GetTryNewOutboundPeer CConnman::SetTryNewOutboundPeer CConnman::GetExtraFullOutboundCount CConnman::GetExtraBlockRelayCount CConnman::MultipleManualOrFullOutboundConns CConnman::ShouldRunInactivityChecks CConnman::StopNodes CConnman::ThreadOpenConnections CConnman::OpenNetworkConnection CConnman::ConnectNode CConnman::StartExtraBlockRelayPeers CConnman::DisconnectNodes CConnman::InactivityCheck CConnman::GetCurrentBlockRelayOnlyConns
+linked addrman.cpp AddrManImpl::Serialize AddrManImpl::Unserialize AddrManImpl::Select_ AddrInfo::GetChance AddrManImpl::Attempt_ AddrManImpl::Good_
+linked addrdb.cpp DumpAnchors ReadAnchors

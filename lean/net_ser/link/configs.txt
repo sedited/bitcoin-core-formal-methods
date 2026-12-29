@@ -1,0 +1,8 @@
+netaddr_v2 link match FUZZ_MODE=netaddr_v2
+service_addr link match FUZZ_MODE=service_addr
+msg_header_inv link match FUZZ_MODE=msg_header_inv
+block_locator link match FUZZ_MODE=block_locator
+addr_v1_instead_v2 cal mismatch FUZZ_MODE=service_addr FUZZ_CAL=addr_v1_instead_v2
+netaddr_drop_rfc3849 cal mismatch FUZZ_MODE=netaddr_v2 FUZZ_CAL=netaddr_drop_rfc3849
+msghdr_skip_cmd_chk cal mismatch FUZZ_MODE=msg_header_inv FUZZ_CAL=msghdr_skip_cmd_chk
+locator_bad_max_sz cal mismatch FUZZ_MODE=block_locator FUZZ_CAL=locator_bad_max_sz

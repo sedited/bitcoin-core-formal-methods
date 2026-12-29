@@ -1,0 +1,8 @@
+linked wallet/wallet.cpp wallet::CWallet::blockConnected wallet::CWallet::blockDisconnected wallet::CWallet::transactionAddedToMempool wallet::CWallet::transactionRemovedFromMempool wallet::CWallet::updatedBlockTip wallet::CWallet::BlockUntilSyncedToCurrentChain wallet::CWallet::DisconnectChainNotifications wallet::CWallet::SetLastBlockProcessed wallet::CWallet::SetLastBlockProcessedInMem wallet::CWallet::WriteBestBlock wallet::CWallet::MarkConflicted wallet::CWallet::LoadExisting wallet::CWallet::AttachChain wallet::CWallet::PopulateWalletFromDB wallet::CWallet::LoadToWallet
+linked wallet/scan.cpp wallet::ChainScanner::Scan wallet::ChainScanner::ScanBlock
+linked wallet/transaction.cpp wallet::CWalletTx::updateState
+linked wallet/receive.cpp wallet::GetBalance
+linked node/interfaces.cpp interfaces::MakeChain
+linked validation.cpp Chainstate::ActivateBestChain Chainstate::ActivateBestChainStep Chainstate::ConnectTip Chainstate::DisconnectTip Chainstate::InvalidateBlock Chainstate::ResetBlockFailureFlags Chainstate::MaybeUpdateMempoolForReorg Chainstate::ForceFlushStateToDisk ChainstateManager::ProcessNewBlock ChainstateManager::ProcessTransaction
+linked validationinterface.cpp ValidationSignals::BlockConnected ValidationSignals::BlockDisconnected ValidationSignals::TransactionAddedToMempool ValidationSignals::TransactionRemovedFromMempool ValidationSignals::UpdatedBlockTip ValidationSignals::ChainStateFlushed ValidationSignals::SyncWithValidationInterfaceQueue ValidationSignals::RegisterSharedValidationInterface ValidationSignals::UnregisterSharedValidationInterface
+linked txmempool.cpp CTxMemPool::removeForBlock CTxMemPool::removeRecursive CTxMemPool::removeUnchecked

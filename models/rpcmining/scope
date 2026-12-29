@@ -1,0 +1,2 @@
+linked rpc/mining.cpp RegisterMiningRPCCommands getblocktemplate prioritisetransaction getprioritisedtransactions submitblock submitheader getmininginfo getnetworkhashps GetNetworkHashPS BIP22ValidationResult
+linked node/block_template_manager.cpp BlockTemplateManager::CreateNewTemplate BlockTemplateManager::GetTip

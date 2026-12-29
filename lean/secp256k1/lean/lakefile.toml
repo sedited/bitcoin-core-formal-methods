@@ -1,0 +1,99 @@
+name = "secp256k1"
+defaultTargets = ["Divsteps", "Modinv", "Prime", "Field", "Scalar", "Wnaf", "GTable", "Core", "Sha256", "Bip340", "Spec", "Rep", "Group", "SecpOrder", "Ecmult", "Top", "CoreVerify", "MagGen", "MagConst", "Sign", "Ser", "CoreSign", "Ecdh", "Converge", "CTime", "Ell", "Taproot", "Ffi", "UtxoBridge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[require]]
+name = "utxo_ser"
+path = "../../utxo_ser/lean"
+
+[[lean_lib]]
+name = "Divsteps"
+
+[[lean_lib]]
+name = "Modinv"
+
+[[lean_lib]]
+name = "Prime"
+
+[[lean_lib]]
+name = "Field"
+
+[[lean_lib]]
+name = "Scalar"
+
+[[lean_lib]]
+name = "Wnaf"
+
+[[lean_lib]]
+name = "GTable"
+
+[[lean_lib]]
+name = "Core"
+
+[[lean_lib]]
+name = "Sha256"
+
+[[lean_lib]]
+name = "Bip340"
+
+[[lean_lib]]
+name = "Spec"
+
+[[lean_lib]]
+name = "Rep"
+
+[[lean_lib]]
+name = "Group"
+
+[[lean_lib]]
+name = "Ecmult"
+
+[[lean_lib]]
+name = "SecpOrder"
+
+[[lean_lib]]
+name = "Top"
+
+[[lean_lib]]
+name = "CoreVerify"
+
+[[lean_lib]]
+name = "MagGen"
+
+[[lean_lib]]
+name = "MagConst"
+
+[[lean_lib]]
+name = "Sign"
+
+[[lean_lib]]
+name = "Ser"
+
+[[lean_lib]]
+name = "CoreSign"
+
+[[lean_lib]]
+name = "Ecdh"
+
+[[lean_lib]]
+name = "Converge"
+
+[[lean_lib]]
+name = "CTime"
+
+[[lean_lib]]
+name = "Ell"
+
+[[lean_lib]]
+name = "Taproot"
+
+[[lean_lib]]
+name = "Ffi"
+globs = ["Ffi", "Ffi.+"]
+
+[[lean_lib]]
+name = "UtxoBridge"

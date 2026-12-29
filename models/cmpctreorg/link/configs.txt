@@ -1,0 +1,16 @@
+cmpct_reorg_core link match
+cmpct_intent_core link match
+block_punishment_core link match
+replaced_tx_core cal mismatch
+extra_capacity_core cal mismatch
+extra_cleared_core cal mismatch
+failed_init_core cal mismatch
+failed_fill_core cal mismatch
+poison_malleated_core cal mismatch
+invalid_cmpct_core cal mismatch
+repeat_txn_core cal mismatch
+mutated_block_core cal mismatch
+failed_init_clears cal mismatch
+equal_work_requests cal mismatch
+bad_cmpct_core cal mismatch
+invalid_block_core cal mismatch

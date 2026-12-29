@@ -1,0 +1,11 @@
+basic_sequential link match
+basic_flush_f2c1 link match
+basic_exception_f1c1 link match
+basic_injected_f1c1 link match
+invalid_block_sequential link match
+invalid_block_f1c2 link match
+reorg_sequential link match
+txid_gap_disconnect link match
+peek_inserts_core cal mismatch
+disc_skips_outputs_core cal mismatch
+basic_sequential cal mismatch CONNECTPIPE_LINK_MUT=skipflush

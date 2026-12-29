@@ -1,0 +1,2 @@
+linked logging.cpp BCLog::LogRateLimiter::LogRateLimiter BCLog::LogRateLimiter::Create BCLog::LogRateLimiter::Consume BCLog::LogRateLimiter::Reset BCLog::LogRateLimiter::Stats::Consume BCLog::Logger::LogPrint_ BCLog::Logger::LogPrint BCLog::Logger::Format util::log::Log
+linked logging.h BCLog::LogRateLimiter::SuppressionsActive BCLog::LogRateLimiter::Stats::Stats BCLog::Logger::SetRateLimiting

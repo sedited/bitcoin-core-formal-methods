@@ -1,0 +1,9 @@
+decode_addr link match FUZZ_MODE=decode_addr
+outpoint_cmp link match FUZZ_MODE=outpoint_cmp
+input_pubkey link match FUZZ_MODE=input_pubkey
+prevouts_summary link match FUZZ_MODE=prevouts_summary
+send_receive link match FUZZ_MODE=send_receive
+decode_addr_wrong_hrp cal mismatch FUZZ_MODE=decode_addr FUZZ_CAL=wrong_hrp
+outpoint_cmp_no_bswap cal mismatch FUZZ_MODE=outpoint_cmp FUZZ_CAL=no_bswap
+input_pubkey_skip_nums_h cal mismatch FUZZ_MODE=input_pubkey FUZZ_CAL=skip_nums_h
+send_recv_swap_keys cal mismatch FUZZ_MODE=send_receive FUZZ_CAL=swap_scan_spend

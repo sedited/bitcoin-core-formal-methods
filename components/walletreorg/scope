@@ -1,0 +1,4 @@
+linked wallet/wallet.cpp wallet::CWallet::blockConnected wallet::CWallet::blockDisconnected wallet::CWallet::MarkConflicted wallet::CWallet::AbandonTransaction wallet::CWallet::RecursiveUpdateTxState wallet::CWallet::SyncTransaction wallet::CWallet::AddToWalletIfInvolvingMe wallet::CWallet::LoadToWallet wallet::CWallet::PopulateWalletFromDB wallet::CWallet::HowSpent wallet::CWallet::transactionAddedToMempool wallet::CWallet::transactionRemovedFromMempool
+linked wallet/sqlite.cpp wallet::SQLiteDatabase::Open wallet::SQLiteDatabase::Close wallet::SQLiteBatch::TxnBegin wallet::SQLiteBatch::TxnCommit wallet::SQLiteBatch::TxnAbort wallet::SQLiteBatch::Close wallet::SQLiteBatch::WriteKey wallet::SQLiteBatch::ReadKey wallet::MakeSQLiteDatabase
+linked wallet/receive.cpp wallet::GetBalance wallet::CachedTxIsTrusted
+linked wallet/transaction.cpp wallet::CWalletTx::updateState

@@ -1,0 +1,35 @@
+name = "cmpctblock"
+defaultTargets = ["CmpctBlock", "Proofs", "CostBounds", "SerCompose", "WireSer", "WireSerProofs", "Ffi", "cmpctblocklink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "consensus_ser"
+path = "../../consensus_ser/lean"
+
+[[lean_lib]]
+name = "CmpctBlock"
+
+[[lean_lib]]
+name = "Proofs"
+
+[[lean_lib]]
+name = "CostBounds"
+
+[[lean_lib]]
+name = "SerCompose"
+
+[[lean_lib]]
+name = "WireSer"
+
+[[lean_lib]]
+name = "WireSerProofs"
+
+[[lean_lib]]
+name = "Ffi"
+
+[[lean_exe]]
+name = "cmpctblocklink"
+root = "Main"

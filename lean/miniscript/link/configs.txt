@@ -1,0 +1,6 @@
+parse_type link match FUZZ_MODE=parse_type
+to_script link match FUZZ_MODE=to_script
+satisfy link match FUZZ_MODE=satisfy
+ignore_tapscript_ctx cal mismatch FUZZ_MODE=parse_type CAL_MUTANT=ignore_tapscript_ctx
+script_ignore_tap cal mismatch FUZZ_MODE=to_script CAL_MUTANT=script_ignore_tap
+sat_ignore_nonmal cal mismatch FUZZ_MODE=satisfy CAL_MUTANT=sat_ignore_nonmal

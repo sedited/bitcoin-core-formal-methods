@@ -1,0 +1,14 @@
+name = "consensus_ser"
+defaultTargets = ["ConsensusSer", "consensusserlink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "ConsensusSer"
+globs = ["ConsensusSer", "ConsensusSer.+"]
+
+[[lean_exe]]
+name = "consensusserlink"
+root = "Main"

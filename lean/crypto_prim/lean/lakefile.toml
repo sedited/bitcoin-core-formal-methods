@@ -1,0 +1,24 @@
+name = "crypto_prim"
+defaultTargets = ["Sha512", "Hmac", "Sha3", "Aes", "AesProofs", "Ffi"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "Sha512"
+
+[[lean_lib]]
+name = "Hmac"
+
+[[lean_lib]]
+name = "Sha3"
+
+[[lean_lib]]
+name = "Aes"
+
+[[lean_lib]]
+name = "AesProofs"
+
+[[lean_lib]]
+name = "Ffi"

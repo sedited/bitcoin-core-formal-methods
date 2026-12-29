@@ -1,0 +1,22 @@
+name = "asmap"
+defaultTargets = ["Asmap", "NetGroup", "CostBounds", "Ffi", "asmaplink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "Asmap"
+
+[[lean_lib]]
+name = "NetGroup"
+
+[[lean_lib]]
+name = "CostBounds"
+
+[[lean_lib]]
+name = "Ffi"
+
+[[lean_exe]]
+name = "asmaplink"
+root = "Main"

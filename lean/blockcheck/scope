@@ -1,0 +1,5 @@
+proved consensus/merkle.cpp ComputeMerkleRoot BlockMerkleRoot BlockWitnessMerkleRoot
+proved validation.cpp GetBlockSubsidy
+proved consensus/validation.h GetWitnessCommitmentIndex
+proved chain.h CBlockIndex::GetMedianTimePast
+proved validation.cpp CheckBlockHeader ContextualCheckBlockHeader ContextualCheckBlock

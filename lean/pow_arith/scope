@@ -1,0 +1,2 @@
+proved pow.cpp GetNextWorkRequired CalculateNextWorkRequired PermittedDifficultyTransition CheckProofOfWork CheckProofOfWorkImpl DeriveTarget
+proved arith_uint256.cpp arith_uint256::SetCompact arith_uint256::GetCompact

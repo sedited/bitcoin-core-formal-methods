@@ -1,0 +1,13 @@
+restart_core link match
+rotation_stale_core link match
+rotation_stall_core link match
+rotation_chainsync_core link match
+hb_stall_core link match
+no_addrman_select_core cal mismatch
+no_anchors_core cal mismatch
+no_netgroup_core cal mismatch
+no_blockrelay_core cal mismatch
+no_stale_evict_core cal mismatch
+no_stall_disc_core cal mismatch
+no_hb_fallback_core cal mismatch
+no_presync_work_core cal mismatch

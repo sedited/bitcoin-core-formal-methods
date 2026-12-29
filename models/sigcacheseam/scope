@@ -1,0 +1,5 @@
+linked validation.cpp GetBlockScriptFlags ChainstateManager::GetAllConsensusScriptFlags Chainstate::ConnectBlock Chainstate::DisconnectBlock TestBlockValidity ValidationCache::ValidationCache CheckInputScripts CheckInputsFromMempoolAndCache MemPoolAccept::PreChecks MemPoolAccept::PolicyScriptChecks MemPoolAccept::ConsensusScriptChecks MemPoolAccept::AcceptSingleTransactionInternal MemPoolAccept::AcceptMultipleTransactionsInternal MemPoolAccept::AcceptPackage AcceptToMemoryPool ProcessNewPackage Chainstate::DisconnectTip Chainstate::ConnectTip Chainstate::MaybeUpdateMempoolForReorg Chainstate::InvalidateBlock
+linked cuckoocache.h CuckooCache::cache::insert CuckooCache::cache::contains CuckooCache::cache::allow_erase CuckooCache::cache::please_keep
+linked policy/policy.cpp IsStandardTx ValidateInputsStandardness IsWitnessStandard
+linked script/sigcache.cpp SignatureCache::ComputeEntryECDSA SignatureCache::Get SignatureCache::Set CachingTransactionSignatureChecker::VerifyECDSASignature
+linked script/interpreter.cpp VerifyScript EvalScript EvalChecksigPreTapscript CheckSignatureEncoding CheckPubKeyEncoding

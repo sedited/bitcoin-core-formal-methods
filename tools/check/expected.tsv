@@ -1,0 +1,4232 @@
+model	config	verdict	name
+addrman	addr_becomes_terrible	invariant	WNoTerrible
+addrman	addr_moves_tried	invariant	WNoTried
+addrman	always_terrible	pass	
+addrman	attempt_gate_removed	pass	
+addrman	bad_tried	invariant	DisjointTables
+addrman	connected_sets_lasttry	pass	
+addrman	dead_collision_pending	invariant	WNoDeadColl
+addrman	dead_tried_collision	pass	
+addrman	delorean_terrible	invariant	WNoTerrible
+addrman	distinct_buckets	pass	
+addrman	distinct_buckets_core	pass	
+addrman	evict_untested	pass	
+addrman	horizon_core	pass	
+addrman	horizon_terrible	invariant	WNoTerrible
+addrman	new_bucket_collision	pass	
+addrman	new_collision_core	pass	
+addrman	readd_services_core	pass	
+addrman	readd_times_core	pass	
+addrman	refinement_distinct	pass	
+addrman	refinement_shared	pass	
+addrman	replaces_wrong_entry	pass	
+addrman	shared_buckets	pass	
+addrman	shared_buckets_core	pass	
+addrman	three_addrs_mixed	pass	
+addrman	three_collisions_core	pass	
+addrman	tried_bucket_collision	pass	
+addrman	tried_collision_core	pass	
+addrman	tried_collision_pending	invariant	WNoCollision
+addrmanconn	a1_blocked_process_addrs	invariant	WReachedA1BlockedInProcessAddrs
+addrmanconn	a3_relayed_to_in2	invariant	WReachedA3RelayedToIn2
+addrmanconn	added_nodes_normalised	pass	
+addrmanconn	addr_relay	pass	
+addrmanconn	addr_relay_core	pass	
+addrmanconn	addr_relay_push	pass	
+addrmanconn	addr_relay_push_core	pass	
+addrmanconn	addr_relay_push_live	pass	
+addrmanconn	addrfetch_addnode	pass	
+addrmanconn	addrfetch_addnode_core	pass	
+addrmanconn	addrfetch_opens_banned	invariant	NoBannedAddrFetchOpen
+addrmanconn	addrfetch_skips_banned	pass	
+addrmanconn	addrfetch_skips_core	pass	
+addrmanconn	already_conn_outbound	pass	
+addrmanconn	anchor_banned_zombie	invariant	NoBannedOrZombieAnchor
+addrmanconn	anchor_before_handshake	invariant	NoUnhandshakedAnchor
+addrmanconn	anchor_connections	pass	
+addrmanconn	anchor_core	pass	
+addrmanconn	anchors_addrfetch	pass	
+addrmanconn	anchors_addrfetch_core	pass	
+addrmanconn	anchors_addrfetch_live	pass	
+addrmanconn	anchors_avoid_banned	pass	
+addrmanconn	anchors_only_handshaked	pass	
+addrmanconn	anchors_only_healthy	pass	
+addrmanconn	avoid_banned_core	pass	
+addrmanconn	banned_addrfetch_opened	invariant	WReachedAddrFetchBanned
+addrmanconn	banned_anchor_saved	invariant	WReachedAnchorSavedBanned
+addrmanconn	banned_collision_stalls	invariant	BannedFeelerRecordsAttempt
+addrmanconn	banned_feeler_attempt	pass	
+addrmanconn	banned_served_cached	invariant	WReachedCachedBannedServed
+addrmanconn	block_relay_addrs	invariant	BlockRelayNoAddrRelay
+addrmanconn	block_relay_core	pass	
+addrmanconn	cache_filters_banned	pass	
+addrmanconn	cache_filters_core	pass	
+addrmanconn	cache_serves_banned	invariant	NoBannedServedFromCache
+addrmanconn	clear_clears_discouraged	invariant	ClearPreservesDiscouraged
+addrmanconn	clears_discouraged_core	pass	
+addrmanconn	feeler_attempt_core	pass	
+addrmanconn	feeler_checks_services	pass	
+addrmanconn	feeler_connections	pass	
+addrmanconn	feeler_core	pass	
+addrmanconn	feeler_services_core	pass	
+addrmanconn	fetch_dns_core	pass	
+addrmanconn	fetch_name_proxy_core	pass	
+addrmanconn	fetch_no_dns_core	pass	
+addrmanconn	fetch_stalls_live	temporal	
+addrmanconn	flush_in1_stalls_live	temporal	
+addrmanconn	flush_in2_stalls_live	temporal	
+addrmanconn	forty_minute_fallback	invariant	WReached40mFallback
+addrmanconn	name_proxy_ignored_core	pass	
+addrmanconn	nodes_normalised_core	pass	
+addrmanconn	noncanonical_node_missed	invariant	AddedNodeAlwaysContained
+addrmanconn	only_handshaked_core	pass	
+addrmanconn	only_healthy_core	pass	
+addrmanconn	outbound_only_core	pass	
+addrmanconn	outbound_skips_services	invariant	OutFullRejectsZeroService
+addrmanconn	permission_rate_limited	invariant	AddrPermNeverRateLimited
+addrmanconn	process_addrs_ban_core	pass	
+addrmanconn	process_addrs_no_ban	invariant	ProcessAddrsFiltersBanned
+addrmanconn	promotes_serviceless	invariant	NoZeroServicePromoted
+addrmanconn	queued_filter_banned	pass	
+addrmanconn	queued_filter_core	pass	
+addrmanconn	queued_flush_banned	invariant	NoQueuedBannedFlushed
+addrmanconn	rate_limited_core	pass	
+addrmanconn	reap_stalls_live	temporal	
+addrmanconn	relay_anchors	pass	
+addrmanconn	relay_anchors_core	pass	
+addrmanconn	relay_anchors_live	pass	
+addrmanconn	relay_feelers	pass	
+addrmanconn	relay_filters_banned	pass	
+addrmanconn	relay_ignores_setup	invariant	ComponentInvs
+addrmanconn	relay_ignores_setup_core	pass	
+addrmanconn	relay_push_anchors	pass	
+addrmanconn	relay_push_anchors_core	pass	
+addrmanconn	relay_skips_add_core	pass	
+addrmanconn	relay_skips_addrman	invariant	RelayAddsToAddrman
+addrmanconn	serviceless_in_tried	invariant	WReachedZeroSvcInTried
+addrmanconn	skips_services_core	pass	
+addrmanconn	unauth_inbound_blocks	invariant	NoUnauthInboundAlreadyConn
+addrrelay	addr_blockrelay_core	pass	
+addrrelay	addr_on_blockrelay	invariant	BlockOnly
+addrrelay	addr_third_hand	invariant	WNoThirdHand
+addrrelay	addrfetch_completes	invariant	WNoFetchDone
+addrrelay	addrfetch_connection	pass	
+addrrelay	addrfetch_to_adversary	pass	
+addrrelay	advin_addr_rate	pass	
+addrrelay	advin_getaddr_addrs	pass	
+addrrelay	advin_getaddr_only	pass	
+addrrelay	advin_known_dedup	pass	
+addrrelay	advin_rate_bound	pass	
+addrrelay	advin_refill_rate	pass	
+addrrelay	advin_stale_relay	pass	
+addrrelay	advout_block_addr	pass	
+addrrelay	advout_block_oneaddr	pass	
+addrrelay	advout_block_relay	pass	
+addrrelay	advout_full_oneaddr	pass	
+addrrelay	advout_full_relay	pass	
+addrrelay	answer_on_outbound	invariant	OneAnswer
+addrrelay	answer_without_setup	invariant	NoBlackHole
+addrrelay	before_verack_core	pass	
+addrrelay	block_full_peers	pass	
+addrrelay	block_refines_ref	pass	
+addrrelay	block_relay_triangle	pass	
+addrrelay	block_relay_up	invariant	WNoBlockUp
+addrrelay	chain_addr_echoed	invariant	NoEcho
+addrrelay	chain_of_three	pass	
+addrrelay	cycle_addr_echoed	invariant	NoEcho
+addrrelay	cycle_liveness	pass	
+addrrelay	cycle_self_twice	invariant	NoDup
+addrrelay	cycle_two_announcements	pass	
+addrrelay	feeler_connection	pass	
+addrrelay	fetch_refines_ref	pass	
+addrrelay	full_relay_cycle	pass	
+addrrelay	getaddr_answered	invariant	WNoAnswer
+addrrelay	getaddr_before_verack	invariant	NoHonestIgnored
+addrrelay	getaddr_marks_sent	property	FreshRelayed
+addrrelay	getaddr_nonrelay_core	pass	
+addrrelay	getaddr_nonrelay_out	invariant	BlockOnly
+addrrelay	getaddr_v2addr_answer	pass	
+addrrelay	getaddr_v2addr_core	pass	
+addrrelay	ibd_node_fed	pass	
+addrrelay	ibd_self_ratelimited	invariant	NoSelfLimited
+addrrelay	ibd_self_unspread	temporal	
+addrrelay	ibd_two_refills	pass	
+addrrelay	inbound_early_drops	invariant	NoDroppedQueue
+addrrelay	inbound_relay_early	invariant	NoBlackHole
+addrrelay	inbound_relay_enabled	invariant	WNoInboundRelay
+addrrelay	lone_feeler	pass	
+addrrelay	no_addr_ratelimit	invariant	RateBound
+addrrelay	no_ratelimit_core	pass	
+addrrelay	no_token_bonus	invariant	NoRespLimited
+addrrelay	pair_fresh_addrs	pass	
+addrrelay	pair_full_relay	pass	
+addrrelay	pair_refines_ref	pass	
+addrrelay	pair_stale_addr	pass	
+addrrelay	pair_two_announcements	pass	
+addrrelay	pair_v2self_v1peer	pass	
+addrrelay	refill_before_connect	invariant	Tokens
+addrrelay	relay_on_feeler	invariant	BlockOnly
+addrrelay	relay_queue_full	invariant	WNoQueueFull
+addrrelay	repeated_getaddr_answers	invariant	OneAnswer
+addrrelay	self_announce_queued	property	FirstSelfAlone
+addrrelay	token_bonus_used	invariant	WNoBonusFull
+addrrelay	triangle_liveness	pass	
+addrrelay	uncapped_addr_queue	invariant	QueueCap
+addrrelay	unfair_flush	temporal	
+addrrelay	v1_peer_v2only	pass	
+addrrelay	v1_peer_v2self	pass	
+addrrelay	v1_refines_ref	pass	
+addrrelay	v2_addr_delivered	invariant	WNoV2Addr
+addrrelay	v2addr_to_v1peer	invariant	Format
+addrrelay	v2addr_v1peer_core	pass	
+addrrelay	v2self_to_v1peer	invariant	Format
+addrrelay	v2self_v1peer_core	pass	
+assumeutxo	activated_tip_past	invariant	NoCorruptSnapshotPromotion
+assumeutxo	activated_twice	invariant	NoCorruptSnapshotPromotion
+assumeutxo	activated_twice_core	pass	
+assumeutxo	activated_without_header	invariant	NoCorruptSnapshotPromotion
+assumeutxo	background_past_core	pass	
+assumeutxo	background_past_snapshot	invariant	BgStopsAtTarget
+assumeutxo	bg_ibd_stalled	temporal	
+assumeutxo	corrupt_one_restart	pass	
+assumeutxo	corrupt_refines_abstract	pass	
+assumeutxo	corrupt_two_restarts	pass	
+assumeutxo	drops_work_core	pass	
+assumeutxo	hash_mismatch_fallback	invariant	WNoHashMismatchFallback
+assumeutxo	invalid_keeps_target	invariant	SingleActiveChainstate
+assumeutxo	keeps_target_core	pass	
+assumeutxo	live_bg_validation	pass	
+assumeutxo	live_valid_snap	pass	
+assumeutxo	promoted_mismatch_core	pass	
+assumeutxo	promoted_on_mismatch	invariant	NoCorruptSnapshotPromotion
+assumeutxo	reorg_during_background	invariant	WNoReorgDuringBg
+assumeutxo	restart_before_complete	invariant	WNoRestartBeforeComplete
+assumeutxo	restart_drops_work	invariant	RestartDeterminism
+assumeutxo	snap_finalize_skipped	temporal	
+assumeutxo	tip_past_core	pass	
+assumeutxo	unknown_hash_core	pass	
+assumeutxo	unknown_snapshot_hash	invariant	NoCorruptSnapshotPromotion
+assumeutxo	valid_refines_abstract	pass	
+assumeutxo	valid_two_restarts	pass	
+assumeutxo	validated_handoff	invariant	WNoValidatedHandoff
+assumeutxo	without_header_core	pass	
+assumeutxoprune	assumed_file_pruned	invariant	WPrunedAssumedWhileUnval
+assumeutxoprune	below_unvalidated_core	pass	
+assumeutxoprune	bg_tip_preserved	pass	
+assumeutxoprune	bg_tip_prune_unval	invariant	BgValidationTipDataPreserved
+assumeutxoprune	blockfile_split_snapshot	pass	
+assumeutxoprune	cleanup_after_restart	invariant	WCleanupRestart
+assumeutxoprune	cleanup_clears_cursor	pass	
+assumeutxoprune	cleanup_cursor_covers	pass	
+assumeutxoprune	cleanup_keeps_cursor	invariant	NoCleanupStaleAssumedCursor
+assumeutxoprune	clears_cursor_core	pass	
+assumeutxoprune	disconnect_keeps_lock	invariant	LockRewoundOnReorg
+assumeutxoprune	ignores_lock_buffer	invariant	PruneLockProtected111
+assumeutxoprune	ignores_min_blocks	invariant	PruneRespectsMinBlocks
+assumeutxoprune	keeps_lock_core	pass	
+assumeutxoprune	lock_all_no_buf	invariant	PruneLockProtectsAllFiles
+assumeutxoprune	lock_below_floor	invariant	PruneLockFloorSafe
+assumeutxoprune	lock_buffer_core	pass	
+assumeutxoprune	lock_protects_all	pass	
+assumeutxoprune	lock_rewound_reorg	invariant	WLockReorgRewind
+assumeutxoprune	lock_selective_prune	invariant	WLockSelectivePrune
+assumeutxoprune	min_blocks_core	pass	
+assumeutxoprune	presnap_undo_crash	invariant	NoUndoCursorCrash
+assumeutxoprune	prune_below_unvalidated	invariant	NoPreSnapFilePrunedWhileUnval
+assumeutxoprune	prune_blocked_after_val	temporal	
+assumeutxoprune	pruned_cursor_reused	invariant	WPrunedCursorHijackReuse
+assumeutxoprune	reuses_pruned_cursor	invariant	NoPrunedCursorHijack
+assumeutxoprune	skips_cursor_core	pass	
+assumeutxoprune	skips_pruned_cursor	pass	
+assumeutxoprune	snap_val_prune_live	pass	
+assumeutxoprune	snap_validation_stalls	temporal	
+assumeutxoprune	snapshot_prune_restart	pass	
+assumeutxoprune	snapshot_sync_pruning	pass	
+assumeutxoprune	tip_data_no_min	invariant	ActiveTipDataPreserved
+assumeutxoprune	unpruned_restart_ok	pass	
+assumeutxoprune	validated_prunes_normal	invariant	WValidatedPrunesNormal
+banman	address_discouraged	invariant	WNoDiscouraged
+banman	ban_lapses	invariant	WNoExpiryBoundary
+banman	banned_via_subnet	invariant	WNoSubnetOnlyBan
+banman	dedup_discourage	pass	
+banman	dedup_discourage_core	pass	
+banman	discourage_persists	invariant	ReloadResetsDisc
+banman	discourage_persists_core	pass	
+banman	early_sweep	invariant	ReloadResetsDisc
+banman	early_sweep_core	pass	
+banman	expiry_banned	invariant	BannedViewConsistent
+banman	expiry_banned_core	pass	
+banman	filter_rollover	pass	
+banman	filter_rollover_core	pass	
+banman	filter_two_generations	pass	
+banman	ip_expiry	pass	
+banman	ip_expiry_core	pass	
+banman	ip_flushes_filter	invariant	NoSingleIpFlush
+banman	reban_shortens	invariant	ExpiryMonotone
+banman	reban_shortens_core	pass	
+banman	refines_filter	pass	
+banman	refines_subnet	pass	
+banman	refines_two_ips	pass	
+banman	subnet_bans	pass	
+banman	subnet_bans_core	pass	
+banman	three_ips_subnet	pass	
+banman	unban_subnet	invariant	UnbanExact
+banman	unban_subnet_core	pass	
+banman	wipes_discouraged	invariant	ClearPreservesDisc
+banman	wipes_discouraged_core	pass	
+blockcheck	core_fork_reconsider	pass	
+blockcheck	core_gates_poison	pass	
+blockcheck	core_merkle_witness	pass	
+blockcheck	core_weight_future	pass	
+blockcheck	descendant_reconsidered	invariant	WNoDescendantPoisoned
+blockcheck	fork_partial_clear	invariant	WNoSiblingStillPoisoned
+blockcheck	fork_reconsider	pass	
+blockcheck	honest_after_mutated	invariant	WNoHonestAfterMutated
+blockcheck	honest_and_defects	pass	
+blockcheck	mtp_equal_core	pass	
+blockcheck	mtp_equal_ok	invariant	ContextualGatesEnforced
+blockcheck	no_bip34_core	pass	
+blockcheck	no_bip34_gate	invariant	ContextualGatesEnforced
+blockcheck	no_witness_core	pass	
+blockcheck	no_witness_gate	invariant	ContextualGatesEnforced
+blockcheck	poison_mut_core	pass	
+blockcheck	poison_mutated	invariant	MutatedNeverPoisons
+blockcheck	pre_softfork_gates	pass	
+blockcheck	refines_reference	pass	
+blockcheck	refines_witness_weight	pass	
+blockcheck	witness_and_weight	pass	
+blockdownload	all_announce_reject	pass	
+blockdownload	all_four_live	pass	
+blockdownload	all_four_wide	pass	
+blockdownload	all_three_peers	pass	
+blockdownload	announce_direct_core	pass	
+blockdownload	announce_nodirect_core	pass	
+blockdownload	announce_raises_best	pass	
+blockdownload	best_known_raised	invariant	NeverRaised
+blockdownload	block_not_finalized	invariant	InFlightConnected
+blockdownload	block_rejected	invariant	NeverRejected
+blockdownload	compact_far_tip	pass	
+blockdownload	compact_near_tip	pass	
+blockdownload	compact_refines_ref	pass	
+blockdownload	compact_three_slow	pass	
+blockdownload	compact_window_edge	pass	
+blockdownload	direct_fetch_core	pass	
+blockdownload	direct_fetch_tip	pass	
+blockdownload	disconnect_keeps_queue	invariant	CountsMatch
+blockdownload	download_completes	invariant	NeverDone
+blockdownload	fetch_beyond_window	invariant	WindowBound
+blockdownload	fetch_disconnected_core	pass	
+blockdownload	fetch_disconnected_peer	invariant	InFlightConnected
+blockdownload	fetch_from_peer	pass	
+blockdownload	fetch_peer_core	pass	
+blockdownload	fetch_return_core	pass	
+blockdownload	fetch_unready_bug	invariant	NoStrandedInFlight
+blockdownload	fetch_unready_core	pass	
+blockdownload	fetch_unready_fixed	pass	
+blockdownload	fetch_unready_fixed_core	pass	
+blockdownload	five_peers_long	pass	
+blockdownload	four_peers	pass	
+blockdownload	four_peers_live	pass	
+blockdownload	good_peer_staller	invariant	NoGoodStalled
+blockdownload	good_silent_peer	pass	
+blockdownload	good_slow_core	pass	
+blockdownload	good_slow_peer	pass	
+blockdownload	good_slow_refines	pass	
+blockdownload	good_slow_silent	pass	
+blockdownload	have_data_core	pass	
+blockdownload	header_raises_best	pass	
+blockdownload	ignores_have_data	invariant	NoHaveInFlight
+blockdownload	ignores_in_flight	invariant	ParLimit
+blockdownload	ignores_window	invariant	WindowBound
+blockdownload	ignores_window_core	pass	
+blockdownload	in_flight_core	pass	
+blockdownload	inv_availability_core	pass	
+blockdownload	inv_no_resolve_core	pass	
+blockdownload	inv_raises_best	pass	
+blockdownload	keeps_queue_core	pass	
+blockdownload	lags_tip_core	pass	
+blockdownload	leaves_other_requests	invariant	NoHaveInFlight
+blockdownload	no_parallel_limit	invariant	ParLimit
+blockdownload	no_peer_limit	invariant	PerPeerLimit
+blockdownload	no_timeout_n2	temporal	
+blockdownload	no_timeout_n5	temporal	
+blockdownload	not_finalized_core	pass	
+blockdownload	not_reset_core	pass	
+blockdownload	other_requests_core	pass	
+blockdownload	parallel_compact	invariant	NeverParallel
+blockdownload	parallel_limit_core	pass	
+blockdownload	partial_direct_fetch	invariant	NeverPartialDirect
+blockdownload	peer_limit_core	pass	
+blockdownload	peer_queue_full	invariant	NeverFull
+blockdownload	peer_stalled	invariant	NeverStalled
+blockdownload	rejected_blocks	pass	
+blockdownload	rejected_blocks_core	pass	
+blockdownload	request_above_best	invariant	NeverAboveBest
+blockdownload	shared_block_stalled	invariant	NeverStalledShared
+blockdownload	short_best_chain	pass	
+blockdownload	sixteen_per_peer	pass	
+blockdownload	slow_silent_only	pass	
+blockdownload	stall_clear_blocking	property	StallNotClearedWhileBlocking
+blockdownload	stall_cleared	property	StallClearOnProgress
+blockdownload	stall_not_reset	invariant	StallJustified
+blockdownload	three_per_peer	pass	
+blockdownload	three_slow_compact	pass	
+blockdownload	two_good_peers	pass	
+blockdownload	unsolicited_blocks	pass	
+blockdownload	unsolicited_core	pass	
+blockdownload	window_full	invariant	NeverWindowFull
+blockdownload	window_lags_tip	property	StallAtWindowEnd
+blockdownload	window_one_block	pass	
+blockdownload	window_two_blocks	pass	
+blockdownload	wrong_staller	invariant	StallJustified
+blockdownload	wrong_staller_core	pass	
+blockfilterindex	always_synced	invariant	ActiveChainIndexedWhenSynced
+blockfilterindex	always_synced_core	pass	
+blockfilterindex	checkpoint_cached	invariant	WNoCheckpointCached
+blockfilterindex	fork_n5	pass	
+blockfilterindex	fork_n5_core	pass	
+blockfilterindex	fork_n7	pass	
+blockfilterindex	fork_no_restart	pass	
+blockfilterindex	live_restart_n5	pass	
+blockfilterindex	live_sync_n5	pass	
+blockfilterindex	no_fallback	invariant	ReorgedBlocksRemainLookupable
+blockfilterindex	no_fallback_core	pass	
+blockfilterindex	presync_connected	invariant	UnsyncedMatchesDbBest
+blockfilterindex	presync_connected_core	pass	
+blockfilterindex	refines_reference	pass	
+blockfilterindex	reorg_hash_index	invariant	WNoReorgHashIdx
+blockfilterindex	restart_after_reorg	invariant	RestartNeverCorrupts
+blockfilterindex	restart_lookup	pass	
+blockfilterindex	restart_lookup_core	pass	
+blockfilterindex	restart_resync	invariant	WNoRestartResync
+blockfilterindex	return_reorg	invariant	WNoReturnReorg
+blockfilterindex	second_crash	invariant	WNoSecondCrash
+blockfilterindex	stale_lock	invariant	PruneLockMatchesBestBlock
+blockfilterindex	stale_lock_core	pass	
+blockfilterindex	stall_init_live	temporal	
+blockfilterindex	stall_resync_live	temporal	
+blockfilterindex	stall_sync_live	temporal	
+blockfilterindex	two_restarts	pass	
+blockfilterindex	uncommitted_lost_resync	invariant	WrittenFiltersRemainLookupable
+blockfilterindex	unflushed_commit	invariant	CommittedWithinFlushedHeight
+blockfilterindex	unflushed_commit_core	pass	
+blockfilterindex	unpersisted_rewind	invariant	DbPosProtectsHashIdx
+blockfilterindex	unpersisted_rewind_core	pass	
+blockfilterindex	unrewound_index	invariant	ReorgedBlocksRemainLookupable
+blockfilterindex	unrewound_index_core	pass	
+blockstorage	data_kept	invariant	PrunedFileBlocksCleared
+blockstorage	data_kept_core	pass	
+blockstorage	depth_ignored	invariant	PruneFloorAndLockRespected
+blockstorage	depth_ignored_core	pass	
+blockstorage	height_ignored	invariant	PruneFloorAndLockRespected
+blockstorage	height_ignored_core	pass	
+blockstorage	lock_ignored	invariant	PruneFloorAndLockRespected
+blockstorage	lock_ignored_core	pass	
+blockstorage	ooo_block_protected	invariant	WNoOutOfOrderBlockProtected
+blockstorage	prune_reload	pass	
+blockstorage	prune_reload_core	pass	
+blockstorage	pruned_after_reload	invariant	WNoPrunedAfterReload
+blockstorage	pruned_file	invariant	WNoPrunedFile
+blockstorage	refines_reference	pass	
+blockstorage	reload_unflagged	invariant	HavePrunedConsistent
+blockstorage	reload_unflagged_core	pass	
+blockstorage	small_keep_depth	pass	
+blockstorage	undo_kept	invariant	UndoImpliesData
+blockstorage	undo_kept_core	pass	
+blockstorage	unflagged_prune	invariant	HavePrunedConsistent
+blockstorage	unflagged_prune_core	pass	
+chain	all_bad4_f7f8	invariant	NoFlags
+chain	all_bad4_pr36149	invariant	ChainValid
+chain	all_bad4_seqsafe	invariant	ChainValid
+chain	allb4_seqsafe_nof8	invariant	NoFlags
+chain	allb5_branch3_nof8	invariant	NoFlags
+chain	allb5e6_wt3_nof8	invariant	NoFlags
+chain	b1e5_recon_prec	pass	
+chain	b1e5_recprec_seq	pass	
+chain	b3e2_recprec_smallfork	pass	
+chain	b3e2_rs_smallfork	pass	
+chain	b4_recon_live	invariant	CBI_FailedClosed
+chain	b4e1_weighted	pass	
+chain	b4e2_live	pass	
+chain	b4e2_prune_safe	pass	
+chain	b4e2_recon_prec	pass	
+chain	b4e2_recprec_refined	pass	
+chain	b4e2_recprec_seq	pass	
+chain	b4e2_restart	pass	
+chain	b4e2_restart_seq	pass	
+chain	b4e2prune_seq_f7f8	pass	
+chain	b4e2recon_sansfc	invariant	CBI_BestHeader
+chain	b4e2recon_sansfc_seq	invariant	CBI_BestHeader
+chain	b4recon_live_sansfcbh	invariant	CBI_CandRequired
+chain	b4recon_live_sansfcbhcr	invariant	CBI_Unlinked
+chain	b4recon_sidefork_pr36149	invariant	CBI_CandRequired
+chain	b4recon_sidefork_seq	pass	
+chain	b4recon_weighted_live	pass	
+chain	b4recprec_prune_seq	pass	
+chain	b4recprec_seq	pass	
+chain	b5e2_branch3	pass	
+chain	b5e2_branch3_seq	pass	
+chain	b5e6_weighted3	pass	
+chain	b5inv_branch3_live	pass	
+chain	b5inv_sansfc	invariant	CBI_BestHeader
+chain	b5inv_sansfc_seq	invariant	CBI_BestHeader
+chain	b5recon_wt_sansfcbhcr	invariant	CBI_Unlinked
+chain	bad1	pass	
+chain	bad1_bad4	pass	
+chain	bad1_bad4_core	pass	
+chain	bad1_bad4_seq	pass	
+chain	bad1_failed_nodesc	invariant	CBI_FailedClosed
+chain	bad1_seq	pass	
+chain	bad2	pass	
+chain	bad2_early4	pass	
+chain	bad2_early4_seq	pass	
+chain	bad2_seq	pass	
+chain	bad3	pass	
+chain	bad3_seq	pass	
+chain	bad4	pass	
+chain	bad4_core	pass	
+chain	bad4_early5	pass	
+chain	bad4_early5_core	pass	
+chain	bad4_early5_seq	pass	
+chain	bad4_failed_nodesc	pass	
+chain	bad4_recon_prec	pass	
+chain	bad4_seq	pass	
+chain	bad4_syserr	pass	
+chain	bad4_syserr_seq	pass	
+chain	bad5	pass	
+chain	bad5_seq	pass	
+chain	bad5_sidefork_pr36149	pass	
+chain	bad5_sidefork_seq	pass	
+chain	bad_block_found	invariant	Reach_BadFound
+chain	best_header_stale	invariant	CBI_BestHeader
+chain	bestheader_stale_core	pass	
+chain	branch3_seq	pass	
+chain	candidate_tie	invariant	Reach_CandTie
+chain	chaintx_no_cascade	invariant	CBI_ChainTx
+chain	corrupt_idx_core	pass	
+chain	early1	pass	
+chain	early1_early4	pass	
+chain	early1_early4_core	pass	
+chain	early1_early4_seq	pass	
+chain	early1_seq	pass	
+chain	early2	pass	
+chain	early2_seq	pass	
+chain	early3	pass	
+chain	early3_seq	pass	
+chain	early3_siblings_core	pass	
+chain	early4	pass	
+chain	early4_seq	pass	
+chain	early5	pass	
+chain	early5_seq	pass	
+chain	early5_sidefork_pr36149	pass	
+chain	early5_sidefork_seq	pass	
+chain	early_script_level	invariant	CBI_Levels
+chain	find_missing_pruned	invariant	Reach_FindMissing
+chain	flush_fail_siblings	pass	
+chain	flush_fail_switch	invariant	DurableRefs
+chain	flush_marker_set	invariant	Reach_Marker
+chain	flushfail_prune_unlinked	property	PrunedUnlinked
+chain	flushfail_writes_index	invariant	DurableRefs
+chain	heavy_keepseq_only	pass	
+chain	heavy_pr36149	pass	
+chain	heavy_rs_pr36149	invariant	NoFlags
+chain	heavy_seq	pass	
+chain	heavy_seq_f7f8	invariant	NoFlags
+chain	heavy_seq_safe	invariant	NoFlags
+chain	inv_crash_j	pass	
+chain	inv_idle_cands	pass	
+chain	inv_idle_nocleanup	invariant	CBI_CandRequiredIdle
+chain	inv_prec_weighted3	pass	
+chain	inv_prune_safe	invariant	ChainValid
+chain	inv_prune_smallfork	pass	
+chain	inv_quiet_nocleanup	pass	
+chain	inv_quiet_nohighpow	invariant	CBI_CandRequired
+chain	inv_quiet_seq	pass	
+chain	inv_restart_syserr	invariant	ChainValid
+chain	inv_sidefork_pr36149	invariant	CBI_CandRequired
+chain	inv_sidefork_seq	pass	
+chain	invalidate	invariant	CBI_FailedClosed
+chain	invalidate_disconnects	invariant	Reach_InvDisc
+chain	invalidate_quiet	pass	
+chain	invalidate_seq	invariant	CBI_FailedClosed
+chain	invprune_seq_f7f8	invariant	NoFlags
+chain	invrs_syserr_f7f8	pass	
+chain	invrs_syserr_seq	invariant	ChainValid
+chain	invsidefork_keepseq_only	invariant	CBI_ChainTx
+chain	invsidefork_noqs_pr36149	invariant	CBI_CandRequired
+chain	invsidefork_noqs_seq	pass	
+chain	invsidefork_rs_pr36149	invariant	ChainValid
+chain	invsidefork_seq_f7f8	invariant	NoFlags
+chain	invsidefork_seq_safe	invariant	ChainValid
+chain	live	pass	
+chain	live_activation_loop	temporal	
+chain	mutated_honest_reach	invariant	Reach_MutatedThenHonest
+chain	mutated_nonpoison	pass	
+chain	mutated_nonpoison_core	pass	
+chain	mutated_poisons_bug	invariant	MutatedNeverPoisons
+chain	mutated_poisons_core	pass	
+chain	no_activation_guard	invariant	QuietSettled
+chain	no_prunecand	invariant	CBI_CandForbidden
+chain	node_halted	invariant	Reach_Halted
+chain	plain_sync	pass	
+chain	plain_sync_core	pass	
+chain	plain_sync_seq	pass	
+chain	precious_live	pass	
+chain	precious_noerase	invariant	NoFlags
+chain	precious_restart	pass	
+chain	precious_rs_seq	pass	
+chain	precious_rs_siblings	pass	
+chain	precious_seq	pass	
+chain	precious_siblings	pass	
+chain	precious_switch	invariant	Reach_PrecSwitch
+chain	precious_weighted	pass	
+chain	precious_weighted3	pass	
+chain	precious_x2	pass	
+chain	prune	pass	
+chain	prune_auto_core	pass	
+chain	prune_crash_smallfork	pass	
+chain	prune_empty_core	pass	
+chain	prune_flushfail_pr36735	pass	
+chain	prune_flushfail_seqsafe	pass	
+chain	prune_heavy	invariant	NoFlags
+chain	prune_inv_rs_j	pass	
+chain	prune_lock_disc_core	pass	
+chain	prune_lock_inter_core	pass	
+chain	prune_restart	invariant	NoFlags
+chain	prune_rs_smallfork	pass	
+chain	prune_safe	invariant	NoFlags
+chain	prune_seq_f7f8	invariant	NoFlags
+chain	prune_seq_rollback	invariant	NoFlags
+chain	prune_side_fork	invariant	CBI_ChainTx
+chain	prune_sidefork_core	pass	
+chain	prune_syserr_safe	invariant	NoFlags
+chain	pruned_above_coins	invariant	Reach_PrunedAboveCoins
+chain	pruned_candidate	invariant	Reach_PrunedCand
+chain	prunedflag_unset	invariant	CBI_NotPruned
+chain	prunedflag_unset_core	pass	
+chain	prunesyserr_seq_f7f8	invariant	NoFlags
+chain	prunewt_safe_pr36149	invariant	CBI_CandRequired
+chain	prunewt_seq_f7f8	invariant	NoFlags
+chain	prunewt_seq_safe	invariant	NoFlags
+chain	prunex2_br3_seqsafe	invariant	NoFlags
+chain	prunex2_branch3_pr36149	pass	
+chain	prunex2_branch3_seq	pass	
+chain	prunex2_smallfork	pass	
+chain	prunex2_wt3_pr36149	pass	
+chain	quiet_after_invalidate	invariant	Reach_QuietAfterInv
+chain	quiet_after_restart	invariant	Reach_QuietAfterRestart
+chain	recinv2_wt3_seq	pass	
+chain	recinv2prec_branch3	pass	
+chain	recinv2prec_branch3_seq	pass	
+chain	recon_cand_cover	pass	
+chain	recon_cand_reorg	invariant	Reach_ReconReorg
+chain	recon_inv2_wt3	pass	
+chain	recon_live	pass	
+chain	recon_no_cand_anc	invariant	CandidatesCoverBestValid
+chain	recon_no_cand_anc_core	pass	
+chain	recon_prec_weighted	pass	
+chain	recon_prec_weighted3	pass	
+chain	recon_restart	invariant	ChainValid
+chain	recon_restart_seq	invariant	ChainValid
+chain	recon_rs_f7f8	pass	
+chain	recon_rs_pruneafter	invariant	ChainValid
+chain	recon_weighted3	pass	
+chain	reconsider	pass	
+chain	reconsider_restores	invariant	Reach_ReconRestored
+chain	reconsider_seq	pass	
+chain	reconsider_small_fork	pass	
+chain	recprecrs_wt3_nof8	pass	
+chain	renumber_data_core	pass	
+chain	renumber_on_data	invariant	CBI_SeqUnprocessed
+chain	reorg	invariant	Reach_Reorg
+chain	replay_small_fork	pass	
+chain	restart	pass	
+chain	restart_flush_fail	pass	
+chain	restart_seq	pass	
+chain	restart_small_fork	pass	
+chain	restart_syserr	pass	
+chain	restart_syserr_live	pass	
+chain	restart_syserr_seq	pass	
+chain	restart_x2	pass	
+chain	sibling_tie_reorders	property	RestartKeepsTip
+chain	siblings_keep_tip	pass	
+chain	sidefork_nofmwcunlink	invariant	CBI_UnlinkedPruned
+chain	sidefork_pr36149	pass	
+chain	sidefork_restart	invariant	NoFlags
+chain	sidefork_rs_pr36149	invariant	NoFlags
+chain	sidefork_rs_seq	invariant	NoFlags
+chain	sidefork_safe_pr36149	invariant	CBI_CandRequired
+chain	sidefork_seq	pass	
+chain	sidefork_seq_f7f8	invariant	NoFlags
+chain	sidefork_seq_safe	invariant	NoFlags
+chain	sidefork_seqsafe_refined	pass	
+chain	softfork_bip9_fork_core	pass	
+chain	softfork_boundary_core	pass	
+chain	softfork_boundary_fork	pass	
+chain	softfork_split_reach	invariant	Reach_SoftForkSplit
+chain	three_branch	pass	
+chain	tip_flush_fail_core	pass	
+chain	tip_moves_bad	invariant	ChainValid
+chain	unlinked_block	invariant	Reach_Unlinked
+chain	unlinked_untracked	invariant	CBI_Unlinked
+chain	weighted	pass	
+chain	weighted3	pass	
+clusterlinearize	allow_cycle	invariant	GraphAcyclic
+clusterlinearize	chunk_no_merge	invariant	ChunksCoverAndMonotonic
+clusterlinearize	chunk_nomerge_core	pass	
+clusterlinearize	drop_opt_core	pass	
+clusterlinearize	drops_grandparent_core	pass	
+clusterlinearize	grandparent_kept	invariant	WNoGrandparentPreserved
+clusterlinearize	ignore_strict_core	pass	
+clusterlinearize	lin_drop_opt	invariant	PostLinChunksConnected
+clusterlinearize	linearize_negfee	pass	
+clusterlinearize	linearize_negfee_core	pass	
+clusterlinearize	linearize_tx3	pass	
+clusterlinearize	linearize_tx3_core	pass	
+clusterlinearize	linearize_tx4	pass	
+clusterlinearize	linearize_tx4_core	pass	
+clusterlinearize	merge_equal_core	pass	
+clusterlinearize	postlin_improves	invariant	WNoPostLinImprovement
+clusterlinearize	postlin_no_reverse	invariant	PostLinTreeOptimal
+clusterlinearize	postlin_reverse_core	pass	
+clusterlinearize	refinement_tx3	pass	
+clusterlinearize	strictly_better	invariant	WNoStrictImprovement
+cmpctblock	adv_delivery_cap1	temporal	
+cmpctblock	adv_delivery_cap3	pass	
+cmpctblock	adv_delivery_clear	pass	
+cmpctblock	adv_inbound_cap1	pass	
+cmpctblock	adv_inbound_cap3	pass	
+cmpctblock	adv_mempool_churn	pass	
+cmpctblock	adv_outbound_honest	pass	
+cmpctblock	ambiguous_global_use	invariant	NoAmbiguousUseGlobal
+cmpctblock	block_mutation_core	pass	
+cmpctblock	block_mutation_off	invariant	NoWrongBlock
+cmpctblock	block_reconstructed	invariant	WitHave
+cmpctblock	clear_all_inflight	temporal	
+cmpctblock	clearall_inflight_core	pass	
+cmpctblock	cmpct_unpunished_core	pass	
+cmpctblock	collided_mark_core	pass	
+cmpctblock	collided_mark_off	invariant	NoAmbiguousUse
+cmpctblock	duplicate_detect_core	pass	
+cmpctblock	duplicate_detect_off	invariant	NoAmbiguousUse
+cmpctblock	equal_work_cmpct	pass	
+cmpctblock	equal_work_core	pass	
+cmpctblock	eqwork_verify_off	pass	
+cmpctblock	extra_pool_core	pass	
+cmpctblock	extra_wrap_core	pass	
+cmpctblock	failed_punished	invariant	NoPunishHonest
+cmpctblock	failed_punished_core	pass	
+cmpctblock	fallback_core	pass	
+cmpctblock	fallback_full_block	invariant	WitFallback
+cmpctblock	fallback_off	temporal	
+cmpctblock	fetch_churn_one	pass	
+cmpctblock	fetch_mempool_churn	pass	
+cmpctblock	fetch_static_mempool	pass	
+cmpctblock	fetch_static_one	pass	
+cmpctblock	first_inflight_adversary	pass	
+cmpctblock	global_use_noexit	pass	
+cmpctblock	honest_recon	pass	
+cmpctblock	honest_recon_extra2	pass	
+cmpctblock	inflight_cap_core	pass	
+cmpctblock	inflight_cap_off	invariant	InflightOK
+cmpctblock	inflight_over_cap	pass	
+cmpctblock	init_failed	property	NotInitFailed
+cmpctblock	invalid_cmpct_punished	pass	
+cmpctblock	invalid_cmpct_unpunished	property	InvalidPunished
+cmpctblock	merkle_verify_core	pass	
+cmpctblock	merkle_verify_off	invariant	NoWrongBlock
+cmpctblock	multi_peer_announce	pass	
+cmpctblock	multi_peer_fetch	pass	
+cmpctblock	null_guard_off	assert	
+cmpctblock	outbound_slot_reserved	pass	
+cmpctblock	peer_punished	invariant	WitPunish
+cmpctblock	refinement_equal_work	pass	
+cmpctblock	refinement_honest	pass	
+cmpctblock	request_reset	property	NotReqReset
+cmpctblock	reserved_outbound_slot	property	NotReserved
+cmpctblock	short_id_collision	invariant	WitCollided
+cmpctblock	short_id_collisions	pass	
+cmpctblock	single_peer_churn	pass	
+cmpctblock	single_peer_delivery	pass	
+cmpctblock	stale_blocktxn	property	NotStaleTxn
+cmpctblock	syncing_peer	property	NotSyncing
+cmpctblock	temporary_inflight_slot	property	NotTemp
+cmpctblock	temporary_slot_unused	property	NotTempNoUse
+cmpctblock	two_inbound_cap1	pass	
+cmpctblock	two_inbound_cap2	pass	
+cmpctblock	two_inbound_cap3	pass	
+cmpctblock	two_outbound_cap2	pass	
+cmpctblock	two_outbound_cap3	pass	
+cmpctblock	two_peer_cap1	pass	
+cmpctblock	two_peer_cap3	pass	
+cmpctblock	unsol_blocktxn_dropped	pass	
+cmpctblock	unsol_blocktxn_kept	property	NoUnsolicitedPb
+cmpctblock	unsol_kept_core	pass	
+cmpctblock	witness_verify_core	pass	
+cmpctblock	witness_verify_off	invariant	NoWrongBlock
+cmpctreorg	bad_block_disconnect	invariant	WNoBadBlkPunish
+cmpctreorg	bad_cmpct_core	pass	
+cmpctreorg	bad_cmpct_kept	invariant	WNoBadCmpctExempt
+cmpctreorg	bad_cmpct_punished	invariant	CompactBadExempt
+cmpctreorg	bad_vs_live	pass	
+cmpctreorg	block_punishment_core	pass	
+cmpctreorg	cmpct_across_reorg	pass	
+cmpctreorg	cmpct_intent_bad	pass	
+cmpctreorg	cmpct_intent_core	pass	
+cmpctreorg	cmpct_intent_reorg	pass	
+cmpctreorg	cmpct_reorg_core	pass	
+cmpctreorg	dirty_invalid_blocktxn	invariant	WNoDirtyPbInv
+cmpctreorg	dirty_partial_block	invariant	WNoBug1DirtyPb
+cmpctreorg	disconnected_tx_restored	invariant	WNoDiscARestore
+cmpctreorg	equal_work_requests	pass	
+cmpctreorg	equal_work_wasted	invariant	WNoBug2EqWorkWaste
+cmpctreorg	extra_after_reorg	invariant	WNoExtraAfterReorg
+cmpctreorg	extra_capacity_core	pass	
+cmpctreorg	extra_capacity_one	invariant	ExtraRingRescuesRbf
+cmpctreorg	extra_cleared_block	invariant	ExtraRingRescuesRbf
+cmpctreorg	extra_cleared_core	pass	
+cmpctreorg	extra_ring_eviction	invariant	WNoExtraRingEvict
+cmpctreorg	failed_fill_core	pass	
+cmpctreorg	failed_fill_punished	invariant	FailedFallbackBenign
+cmpctreorg	failed_init_clears	pass	
+cmpctreorg	failed_init_core	pass	
+cmpctreorg	failed_init_punished	invariant	FailedFallbackBenign
+cmpctreorg	fast_announce_repeated	invariant	FastAnnounceMonotonic
+cmpctreorg	invalid_block_core	pass	
+cmpctreorg	invalid_block_punishment	pass	
+cmpctreorg	invalid_block_unpunished	invariant	InvalidAndDoubleFailPunished
+cmpctreorg	invalid_cmpct_core	pass	
+cmpctreorg	invalid_cmpct_unpunished	invariant	InvalidAndDoubleFailPunished
+cmpctreorg	mutated_block_core	pass	
+cmpctreorg	mutated_block_unpunished	invariant	InvalidAndDoubleFailPunished
+cmpctreorg	newpow_before_data	invariant	WNoVsNewPow
+cmpctreorg	orphan_survives_ring	invariant	WNoSnapshotSurvivesRingEvict
+cmpctreorg	poison_malleated_cmpct	invariant	MutatedCmpctNeverPoisons
+cmpctreorg	poison_malleated_core	pass	
+cmpctreorg	reorg_validation_signals	pass	
+cmpctreorg	reorg_via_cmpct	invariant	WNoCmpctReorg
+cmpctreorg	reorg_vs_live	pass	
+cmpctreorg	repeat_txn_core	pass	
+cmpctreorg	repeat_txn_unpunished	invariant	InvalidAndDoubleFailPunished
+cmpctreorg	replaced_tx_core	pass	
+cmpctreorg	replaced_tx_rescued	invariant	WNoRbfExtraRescue
+cmpctreorg	replaced_tx_unpooled	invariant	ExtraRingRescuesRbf
+cmpctreorg	unsol_cmpct_header	invariant	WNoCmpctUnsolHdr
+cmpctreorg	vs_bad_checked_dropped	temporal	
+cmpctreorg	vs_checked_stalled	temporal	
+coinscache	accessor_ops	pass	
+coinscache	all_c1_o2	pass	
+coinscache	all_c1_o3	pass	
+coinscache	all_c2_o2	pass	
+coinscache	all_c2_v3	pass	
+coinscache	all_c3_o1	pass	
+coinscache	always_fresh	invariant	FreshParentNone
+coinscache	always_fresh_core	pass	
+coinscache	core_c1_o3	pass	
+coinscache	core_c2_o3	pass	
+coinscache	core_c3_o2	pass	
+coinscache	core_no_contract	pass	
+coinscache	dirty_count_differs	invariant	FailKeepsDirty
+coinscache	dirty_count_drifts	invariant	DirtyCount
+coinscache	fail_post_c1_o2	pass	
+coinscache	fail_stack_c2_o2	pass	
+coinscache	failing_writes_c1	pass	
+coinscache	failing_writes_c2	pass	
+coinscache	flush_changes_view	property	FlushKeepsView
+coinscache	flush_hygiene_c2_o2	pass	
+coinscache	fresh_flush_error	invariant	NoFreshError
+coinscache	fresh_over_parent	invariant	FreshParentNone
+coinscache	heap_exact_c1	pass	
+coinscache	heap_exact_c2	invariant	HeapIsExact
+coinscache	moved_coin_visible	invariant	NoMoved
+coinscache	no_contract_c1	pass	
+coinscache	no_contract_c2	pass	
+coinscache	no_contract_c3_o1	pass	
+coinscache	overwrites_unspent	invariant	NoOverwriteError
+coinscache	partial_flush	property	FreshErrorAtomic
+coinscache	read_errors_c1	pass	
+coinscache	read_errors_c2	pass	
+coinscache	read_missing	property	ReadsMatchView
+coinscache	read_missing_core	pass	
+coinscache	read_noentry_core	pass	
+coinscache	reads_match_c1	pass	
+coinscache	reads_match_c2	pass	
+coinscache	refines_c1	pass	
+coinscache	refines_c2	pass	
+coinscache	spent_copied	invariant	SpentNoHeap
+coinscache	sync_dirty	invariant	NoSyncError
+coinscache	sync_dirty_core	pass	
+coinscache	uncache_ops	pass	
+coinscache	unspendable_added_core	pass	
+coinscache	usage_kept_c1	pass	
+coinscache	usage_kept_c2	pass	
+coinscache	write_changes_view	property	FailKeepsView
+coinscache	write_ops	pass	
+coinscache	zeroed_keeps_view	pass	
+coinscache	zeroed_usage	invariant	FailKeepsUsage
+coinscache	zeroed_usage_core	pass	
+coinselection	add_inputs_core	pass	
+coinselection	all_bnb_patched	pass	
+coinselection	always_change_core	pass	
+coinselection	always_excess_core	pass	
+coinselection	always_prune_core	pass	
+coinselection	bnb_always_prune	invariant	BnBOptimalWaste
+coinselection	bnb_consolidates	invariant	WNoBnBConsolidate
+coinselection	bnb_high_feerate	pass	
+coinselection	bnb_low_feerate	pass	
+coinselection	bnb_quirk_inputs	pass	
+coinselection	bnb_skips_weight	invariant	BnBOptimalWaste
+coinselection	bnb_strict_window	invariant	BnBOptimalWaste
+coinselection	bnb_waste_tiebreak	pass	
+coinselection	bnb_weight_core	pass	
+coinselection	bump_over_prunes	invariant	BnBOptimalWaste
+coinselection	bump_prune_quirk	invariant	WNoBnBQuirkBumpPrune
+coinselection	cg_cut_core	pass	
+coinselection	cg_no_target	invariant	CoinGrinderCoversTarget
+coinselection	cg_no_tiebreak	invariant	CoinGrinderOptimalWeight
+coinselection	cg_skips_weight	invariant	CoinGrinderOptimalWeight
+coinselection	cg_tail_core	pass	
+coinselection	cg_target_core	pass	
+coinselection	cg_tiebreak_core	pass	
+coinselection	cg_two_light	invariant	WNoCGTwoLight
+coinselection	cg_weight_core	pass	
+coinselection	cg_wrong_cut	invariant	CoinGrinderOptimalWeight
+coinselection	cg_wrong_tail	invariant	CoinGrinderOptimalWeight
+coinselection	change_ignores_fee	invariant	WasteFormulaConsistent
+coinselection	change_strict_minimum	invariant	WasteFormulaConsistent
+coinselection	clone_misses_lighter	invariant	BnBOptimalWaste
+coinselection	clone_weight_quirk	invariant	WNoBnBQuirkCloneWeight
+coinselection	coingrinder	pass	
+coinselection	coingrinder_core	pass	
+coinselection	combined_bnb_patched	pass	
+coinselection	combined_coingrinder	pass	
+coinselection	combined_srd_knapsack	pass	
+coinselection	fewer_inputs_core	pass	
+coinselection	groups_and_waste	pass	
+coinselection	groups_waste_core	pass	
+coinselection	high_feerate_core	pass	
+coinselection	ignores_fee_core	pass	
+coinselection	knapsack	pass	
+coinselection	knapsack_core	pass	
+coinselection	knapsack_fallback	invariant	WNoKSFallback
+coinselection	knapsack_filter_core	pass	
+coinselection	knapsack_no_filter	invariant	KnapsackSoundness
+coinselection	ks_bump_core	pass	
+coinselection	ks_shuffle_core	pass	
+coinselection	low_feerate_core	pass	
+coinselection	lowfee_superset_missed	invariant	BnBOptimalWaste
+coinselection	lowfee_superset_quirk	invariant	WNoBnBQuirkLowFeeSuperset
+coinselection	negative_coin_core	pass	
+coinselection	negative_coin_kept	invariant	NoNegativeEffValueSelected
+coinselection	no_discount_core	pass	
+coinselection	patched_clone_rule	pass	
+coinselection	patched_early_shift	pass	
+coinselection	patched_high_feerate	pass	
+coinselection	prefers_fewer_inputs	invariant	EligibilityAndOrderingSound
+coinselection	random_draw_core	pass	
+coinselection	single_random_draw	pass	
+coinselection	srd_evict_core	pass	
+coinselection	srd_evicts_input	invariant	WNoSRDEvict
+coinselection	srd_evicts_largest	pass	
+coinselection	srd_fee_core	pass	
+coinselection	srd_lower_core	pass	
+coinselection	srd_no_evict	invariant	SRDSoundness
+coinselection	srd_no_fee	invariant	SRDSoundness
+coinselection	srd_no_lower	invariant	SRDSoundness
+coinselection	srd_tie_weight	pass	
+coinselection	strict_minimum_core	pass	
+coinselection	strict_window_core	pass	
+coinselection	waste_always_change	invariant	WasteFormulaConsistent
+coinselection	waste_always_excess	invariant	WasteFormulaConsistent
+coinselection	waste_no_discount	invariant	WasteFormulaConsistent
+coinselection	window_upper_edge	invariant	WNoBnBWindowUpper
+coinstatsindex	bip30_unspendable	pass	
+coinstatsindex	deep_reorg_core	pass	
+coinstatsindex	deep_reorg_fixed_core	pass	
+coinstatsindex	fork_n5	pass	
+coinstatsindex	fork_n5_core	pass	
+coinstatsindex	fork_n7	pass	
+coinstatsindex	fork_no_restart	pass	
+coinstatsindex	indexes_unspendable	invariant	MuHashMatchesUtxo
+coinstatsindex	indexes_unspendable_core	pass	
+coinstatsindex	init_no_fallback	invariant	RestartNeverCorrupts
+coinstatsindex	init_no_fallback_core	pass	
+coinstatsindex	live_spend_n5	pass	
+coinstatsindex	live_sync_n5	pass	
+coinstatsindex	muhash_on_append	invariant	DbMuHashMatchesDbBest
+coinstatsindex	muhash_on_append_core	pass	
+coinstatsindex	refines_reference	pass	
+coinstatsindex	reorg_hash_index	invariant	WNoReorgHashIdx
+coinstatsindex	restart_resync	invariant	WNoRestartResync
+coinstatsindex	restart_revert_fail	invariant	RevertAssertNeverFails
+coinstatsindex	restart_revert_fixed	pass	
+coinstatsindex	reverts_undo_spend	invariant	WNoUndoSpendRevert
+coinstatsindex	skips_unclaimed	invariant	AccountingConservation
+coinstatsindex	skips_unclaimed_core	pass	
+coinstatsindex	spend_reorg_core	pass	
+coinstatsindex	stale_prune_lock	invariant	PruneLockMatchesBest
+coinstatsindex	stale_prune_lock_core	pass	
+coinstatsindex	stall_init_live	temporal	
+coinstatsindex	stall_resync_live	temporal	
+coinstatsindex	stall_sync_live	temporal	
+coinstatsindex	tracks_unclaimed	invariant	WNoUnclaimedReward
+coinstatsindex	tracks_unspendable	invariant	WNoUnspendable
+coinstatsindex	unflushed_commit	invariant	CommittedWithinFlushedHeight
+coinstatsindex	unflushed_commit_core	pass	
+coinstatsindex	unreverted_muhash	invariant	RevertAssertNeverFails
+coinstatsindex	unreverted_muhash_core	pass	
+coinstatsindex	unrewound_hash_idx	invariant	RestartNeverCorrupts
+coinstatsindex	unrewound_hash_idx_core	pass	
+connectpipe	abandoned_queue	invariant	R_AbandonedQueue
+connectpipe	basic_batch1_spurious	pass	
+connectpipe	basic_exc_f1c1_live	pass	
+connectpipe	basic_exception_f1c1	pass	
+connectpipe	basic_f0c2	pass	
+connectpipe	basic_f1c2_live	pass	
+connectpipe	basic_f2c0	pass	
+connectpipe	basic_f2c2	pass	
+connectpipe	basic_flush_f2c1	pass	
+connectpipe	basic_injected	pass	
+connectpipe	basic_injected_exception	pass	
+connectpipe	basic_injected_f1c1	pass	
+connectpipe	basic_sequential	pass	
+connectpipe	basic_two_injected	pass	
+connectpipe	bip30_consumed_queue	invariant	R_Bip30ConsumedQueue
+connectpipe	block_freed_early	invariant	InputsLive
+connectpipe	block_freed_errors	invariant	NoErrors
+connectpipe	chain_of_two	invariant	R_ChainOfTwo
+connectpipe	disc_skips_outputs_core	pass	
+connectpipe	disconnect_skips_outputs	invariant	IdleMatchesSpec
+connectpipe	disconnected_after_flush	invariant	R_DisconnectedAfterFlush
+connectpipe	early_return_alone	pass	
+connectpipe	early_return_errors	invariant	NoErrors
+connectpipe	early_return_txsdata	invariant	ChecksLive
+connectpipe	early_todo	invariant	NoErrors
+connectpipe	exception_to_idle	invariant	R_ExcBackToIdle
+connectpipe	exception_unwound	invariant	R_ExcUnwoundWithChecks
+connectpipe	fetch_raced_main	invariant	R_FetchRacedMain
+connectpipe	flush_exception	invariant	IdleMatchesSpec
+connectpipe	flush_exception_disc	invariant	IdleMatchesSpec
+connectpipe	invalid_block	pass	
+connectpipe	invalid_block_exception	pass	
+connectpipe	invalid_block_f1c2	pass	
+connectpipe	invalid_block_sequential	pass	
+connectpipe	master_not_notified	deadlock	
+connectpipe	master_not_notified_live	temporal	
+connectpipe	master_waited	invariant	R_MasterWaited
+connectpipe	no_input_filter	invariant	NoErrors
+connectpipe	no_input_verify	invariant	NoErrors
+connectpipe	no_ready_wait	invariant	NoErrors
+connectpipe	no_swap	invariant	NoErrors
+connectpipe	non_atomic_claim	invariant	NoErrors
+connectpipe	peek_inserts	invariant	NoErrors
+connectpipe	peek_inserts_core	pass	
+connectpipe	prefetch_degraded	pass	
+connectpipe	prefetch_used	invariant	R_PrefetchUsedOnValid
+connectpipe	reorg_f0c2	pass	
+connectpipe	reorg_f1c1_live	pass	
+connectpipe	reorg_f2c0	pass	
+connectpipe	reorg_f2c2	pass	
+connectpipe	reorg_inj2_exception	pass	
+connectpipe	reorg_inj2_f0c2	pass	
+connectpipe	reorg_inj2_f2c0	pass	
+connectpipe	reorg_inj2_f2c2	pass	
+connectpipe	reorg_inj2_spurious	pass	
+connectpipe	reorg_inj_sequential	pass	
+connectpipe	reorg_injected_f0c2	pass	
+connectpipe	reorg_injected_f2c0	pass	
+connectpipe	reorg_injected_f2c2	pass	
+connectpipe	reorg_sequential	pass	
+connectpipe	reorged	invariant	R_Reorged
+connectpipe	reset_without_stop	invariant	IdleQuiet
+connectpipe	script_exception	deadlock	
+connectpipe	script_exception_live	temporal	
+connectpipe	skipped_work	invariant	R_SkippedWork
+connectpipe	stale_across_batch1	pass	
+connectpipe	stale_across_blocks	invariant	R_StaleLocalAcrossBlocks
+connectpipe	stale_into_valid	invariant	R_StaleIntoValidBlock
+connectpipe	stale_leak	invariant	NoErrors
+connectpipe	stale_next_block	invariant	R_StaleNextBlockSkip
+connectpipe	stale_skips_batch	invariant	R_StaleSkipBatch
+connectpipe	stop_waits_claim	invariant	R_StopWaitsForClaim
+connectpipe	txid_gap_disconnect	pass	
+connectpipe	txid_gap_fallback	invariant	R_TxidGapFallback
+connectpipe	txid_gap_injected	pass	
+connectpipe	txid_gap_outpoint	pass	
+connectpipe	txid_gap_spurious	pass	
+connectpipe	txid_gap_uncache	pass	
+connectpipe	txsdata_first	invariant	ControlBeforeTxsdata
+connectpipe	worker_caught_failure	invariant	R_WorkerCaughtFailure
+connman	all_outbound_honest	invariant	WNoHonest
+connman	anchor_reused_restart	property	WNoAnchorReuse
+connman	anchors_not_first	property	AnchorFirst
+connman	attempt_always_counted	pass	
+connman	attempt_counted	invariant	WNoCount
+connman	attempt_counting	pass	
+connman	budget_dead1	pass	
+connman	budget_dead1_backoff	pass	
+connman	budget_dead1_fastrep	pass	
+connman	budget_dead1_prefer	pass	
+connman	budget_dead3	pass	
+connman	budget_dead3_backoff	pass	
+connman	budget_dead3_fastrep	pass	
+connman	budget_dead3_prefer	pass	
+connman	budget_mute1	pass	
+connman	budget_mute1_backoff	pass	
+connman	budget_mute1_fastrep	pass	
+connman	budget_mute1_prefer	pass	
+connman	budget_mute2	pass	
+connman	budget_mute2_backoff	pass	
+connman	budget_mute2_fastrep	pass	
+connman	budget_mute2_prefer	pass	
+connman	budget_mute3	pass	
+connman	budget_mute3_backoff	pass	
+connman	budget_mute3_fastrep	pass	
+connman	budget_mute3_prefer	pass	
+connman	budget_restart	pass	
+connman	budget_restart_backoff	pass	
+connman	budget_restart_fastrep	pass	
+connman	budget_restart_prefer	pass	
+connman	budget_stale2	pass	
+connman	budget_stale2_backoff	pass	
+connman	budget_stale2_fastrep	pass	
+connman	budget_stale2_prefer	pass	
+connman	budget_stall1	pass	
+connman	budget_stall1_backoff	pass	
+connman	budget_stall1_fastrep	pass	
+connman	budget_stall1_prefer	pass	
+connman	chainsync_timeout_off	temporal	
+connman	dropped_peer	pass	
+connman	extra_blockrelay_peer	invariant	WNoExtraB
+connman	extra_full_kept	property	ExtraGone
+connman	extra_full_outbound	invariant	WNoExtraF
+connman	extra_kept_core	pass	
+connman	extra_outbound_evicted	property	WNoExtraEvict
+connman	extra_outbound_kept	temporal	
+connman	extra_peers	pass	
+connman	feeler_gone_core	pass	
+connman	feeler_marks_good	property	WNoFeelerGood
+connman	full_outbound_honest	invariant	WNoFull
+connman	group_diversity_ignored	invariant	DistinctGroups
+connman	intent_anchor_restart	pass	
+connman	intent_honest_evict	pass	
+connman	intent_stale_extra	pass	
+connman	mute_anchor_saved	property	AnchorsVetted
+connman	mute_dead_peers	pass	
+connman	mute_feeler_peers	pass	
+connman	mute_timeout_missing	temporal	
+connman	mute_wait_core	pass	
+connman	ping_timeout_missing	temporal	
+connman	recent_eviction_ignored	property	NoThrash
+connman	recovery_mixed	pass	
+connman	recovery_mixed_backoff	pass	
+connman	recovery_mixed_fastrep	pass	
+connman	recovery_mixed_prefer	pass	
+connman	recovery_restart	pass	
+connman	recovery_restart_backoff	pass	
+connman	recovery_restart_fastrep	pass	
+connman	recovery_restart_prefer	pass	
+connman	recovery_stale	pass	
+connman	recovery_stale_backoff	pass	
+connman	recovery_stale_fastrep	pass	
+connman	recovery_stale_prefer	pass	
+connman	recovery_thin	temporal	
+connman	restart_stale_mute	pass	
+connman	settling_mixed	pass	
+connman	settling_mixed_backoff	pass	
+connman	settling_mixed_fastrep	pass	
+connman	settling_mixed_prefer	temporal	
+connman	settling_optional_conns	pass	
+connman	settling_restart	pass	
+connman	settling_restart_backoff	pass	
+connman	settling_restart_fastrep	pass	
+connman	settling_restart_prefer	temporal	
+connman	settling_stale	pass	
+connman	settling_stale_backoff	pass	
+connman	settling_stale_fastrep	pass	
+connman	settling_stale_prefer	temporal	
+connman	shorter_ping_timeout	pass	
+connman	shorter_stale_timeout	pass	
+connman	shorter_sync_timeout	pass	
+connman	slot_cap_ignored	invariant	SlotLimits
+connman	slots_dropped	pass	
+connman	slots_dropped_backoff	pass	
+connman	slots_dropped_fastrep	pass	
+connman	slots_dropped_prefer	pass	
+connman	slots_mixed	pass	
+connman	slots_mixed_backoff	pass	
+connman	slots_mixed_fastrep	pass	
+connman	slots_mixed_prefer	pass	
+connman	slots_restart	pass	
+connman	slots_restart_backoff	pass	
+connman	slots_restart_fastrep	pass	
+connman	slots_restart_prefer	pass	
+connman	slots_shared	pass	
+connman	slots_shared_backoff	pass	
+connman	slots_shared_fastrep	pass	
+connman	slots_shared_prefer	pass	
+connman	slots_stale	pass	
+connman	slots_stale_backoff	pass	
+connman	slots_stale_fastrep	pass	
+connman	slots_stale_prefer	pass	
+connman	stale_peer_evicted	property	WNoStaleEvict
+connman	stale_stalling_peers	pass	
+connman	stale_tip_peers	pass	
+connman	stalling_ping_evicted	property	WNoPingEvict
+connman	thrash_mixed	property	NoThrash
+connman	thrash_mixed_backoff	pass	
+connman	thrash_mixed_fastrep	property	NoThrash
+connman	thrash_mixed_prefer	property	NoThrash
+connman	thrash_thin	property	NoThrash
+connman	thrash_thin_backoff	pass	
+connman	thrash_thin_fastrep	property	NoThrash
+connman	thrash_thin_prefer	property	NoThrash
+connman	trynew_ignored	temporal	
+connman	trynew_outbound_set	invariant	WNoTryNew
+crosslayer	empty_paused_core	pass	
+crosslayer	empty_queue_paused	invariant	EmptyQueueNeverPaused
+crosslayer	flow_control	pass	
+crosslayer	flow_control_core	pass	
+crosslayer	flow_control_live	pass	
+crosslayer	poll_stalls_live	temporal	
+crosslayer	recv_flood_pauses	invariant	WRecvFloodPauses
+crosslayer	small_pauses_core	pass	
+crosslayer	small_send_pauses	invariant	BelowSendCapNeverPaused
+crosslayer	small_send_stall	invariant	SmallSendNoStallTimer
+crosslayer	stall_never_disc_live	temporal	
+crosslayer	stalled_disconnected	invariant	WStalledDisconnects
+crosslayer	stalled_kept_core	pass	
+crosslayer	stalled_peer_kept	invariant	StalledPeerDisconnectedAt20m
+crosslayer	upload_ignored_core	pass	
+crosslayer	upload_target_download	invariant	WUploadTargetAllowsDownload
+crosslayer	upload_target_ignored	invariant	UploadTargetBlocksUnpermittedHist
+eclipse	extra_evict_staller	invariant	WNoPreArmedExtraEvict
+eclipse	hb_stall_5blk	pass	
+eclipse	hb_stall_core	pass	
+eclipse	hb_stall_scaled	pass	
+eclipse	hb_stall_sync	pass	
+eclipse	no_addrman_select_core	pass	
+eclipse	no_anchors_catch	invariant	BlockRelayAnchorsSurviveAddrFlood
+eclipse	no_anchors_core	pass	
+eclipse	no_blockrelay_catch	invariant	BlockRelayAnchorsSurviveAddrFlood
+eclipse	no_blockrelay_core	pass	
+eclipse	no_hb_fallback_catch	temporal	
+eclipse	no_hb_fallback_core	pass	
+eclipse	no_netgroup_catch	invariant	NoSingleNetgroupMonopoly
+eclipse	no_netgroup_core	pass	
+eclipse	no_presync_work_catch	invariant	LowWorkNotAcceptedInIBD
+eclipse	no_presync_work_core	pass	
+eclipse	no_stale_evict_catch	temporal	
+eclipse	no_stale_evict_core	pass	
+eclipse	no_stall_disc_catch	temporal	
+eclipse	no_stall_disc_core	pass	
+eclipse	no_stall_hb_catch	temporal	
+eclipse	restart_anchors	pass	
+eclipse	restart_core	pass	
+eclipse	restart_netgroup	pass	
+eclipse	restart_stress	pass	
+eclipse	rotation_chainsync_core	pass	
+eclipse	rotation_core	pass	
+eclipse	rotation_stale_core	pass	
+eclipse	rotation_stall_core	pass	
+eclipse	rotation_sybil	pass	
+eclipse	rotation_sybil_2blk	pass	
+eclipse	rotation_sybil_pool	pass	
+eviction	announce_order_eviction	pass	
+eviction	attack_evicts_honest	invariant	AllHonestStay
+eviction	attack_ping_off	invariant	PingSafeKept
+eviction	attack_three_honest	pass	
+eviction	block_time_swap	invariant	NoBlockTimeSwap
+eviction	blockrelay_only_n5	pass	
+eviction	blockrelay_only_n6	pass	
+eviction	blockrelay_protect_core	pass	
+eviction	blockrelay_protect_off	invariant	BroTopK
+eviction	blocktime_protect_core	pass	
+eviction	blocktime_protect_off	invariant	BlkTopK
+eviction	blocktime_rule_off	property	BlockKeepsFreshest
+eviction	chain_sync_eviction	pass	
+eviction	chain_sync_evicts	invariant	NoChainSyncEvict
+eviction	chainsync_and_extra	pass	
+eviction	chainsync_expire_off	temporal	
+eviction	chainsync_protect_core	pass	
+eviction	chainsync_protect_full	pass	
+eviction	chainsync_protect_off	invariant	ProtectedNotEvicted
+eviction	chainsync_rearm_both	pass	
+eviction	chainsync_rearm_core	pass	
+eviction	chainsync_rearm_off	invariant	HonestNotChainSync
+eviction	chainsync_two_protected	pass	
+eviction	extra_blockrelay_evict	pass	
+eviction	extra_blockrelay_peer	invariant	NoExtraBlock
+eviction	extra_evict_off	temporal	
+eviction	extra_full_block	pass	
+eviction	extra_full_eviction	pass	
+eviction	extra_full_outbound	invariant	NoExtraFull
+eviction	extra_nets_n3	pass	
+eviction	extra_nets_n4	pass	
+eviction	extra_protect_off	invariant	ProtectedNotEvicted
+eviction	final_pick_protected	pass	
+eviction	getheaders_first_core	pass	
+eviction	getheaders_first_off	invariant	HonestNotChainSync
+eviction	honest_tx_evicted	invariant	NoTxEvict
+eviction	inbound_evicted	invariant	NoEvict
+eviction	inbound_ref_attack	pass	
+eviction	inbound_ref_pick	pass	
+eviction	inflight_guard_off	property	NotWhileDownloading
+eviction	last_net_evicted	property	NetLastActive
+eviction	live_chainsync_evict	pass	
+eviction	live_extra_block	pass	
+eviction	live_extra_full	pass	
+eviction	local_ipv4_onion	pass	
+eviction	local_onion_i2p	pass	
+eviction	marked_exclusion_off	property	TargetKept
+eviction	net_ratio_cjdns	pass	
+eviction	net_ratio_core	pass	
+eviction	net_ratio_n8	pass	
+eviction	net_ratio_n9	pass	
+eviction	net_ratio_off	invariant	RatioHalf
+eviction	net_ratio_protected	pass	
+eviction	net_ratio_protects	invariant	NoRatioNet
+eviction	netgroup_ping_n5	pass	
+eviction	netgroup_ping_n6	pass	
+eviction	netgroup_ping_n7	pass	
+eviction	netgroup_protect_core	pass	
+eviction	netgroup_protect_off	invariant	NetTopK
+eviction	netgroup_tie_broken	invariant	NoTieBreak
+eviction	network_protect_off	property	NetLast
+eviction	noban_protect_core	pass	
+eviction	noban_protect_off	invariant	NotProtectedKind
+eviction	outbound_protect_core	pass	
+eviction	outbound_protect_off	invariant	NotProtectedKind
+eviction	outbound_ref_chainsync	pass	
+eviction	outbound_ref_extra	pass	
+eviction	pick_by_netgroup	pass	
+eviction	ping_protect_core	pass	
+eviction	ping_protect_off	invariant	PingTopK
+eviction	prefer_rule_core	pass	
+eviction	prefer_rule_off	invariant	PreferRespected
+eviction	preferred_peer_picked	invariant	NoPrefPick
+eviction	protected_kinds_n5	pass	
+eviction	protected_kinds_n6	pass	
+eviction	protected_peer_live	invariant	NoProtectedLive
+eviction	ratio_fill_core	pass	
+eviction	ratio_fill_off	invariant	NetFill
+eviction	single_netgroup_attack	pass	
+eviction	tip_peer_evicted	property	TipPeerRetained
+eviction	tx_cap_off	invariant	TxCapEnforceable
+eviction	tx_relay_attack	pass	
+eviction	txblock_protect_n5	pass	
+eviction	txblock_protect_n6	pass	
+eviction	txrelay_bloom_protect	pass	
+eviction	txrelay_rule_off	invariant	TxOnlyRelay
+eviction	txtime_protect_core	pass	
+eviction	txtime_protect_off	invariant	TxTopK
+eviction	unique_announcement_off	invariant	AnnStrict
+feebump	cpfp_core	pass	
+feebump	cpfp_desc_core	pass	
+feebump	cpfp_fixed	pass	
+feebump	cpfp_live	pass	
+feebump	guard_fee_chk_core	pass	
+feebump	guard_mark_repl_core	pass	
+feebump	guard_prio_fee_core	pass	
+feebump	mark_replaced_brick	invariant	ReplacedOnlyIfReplacementAccepted
+feebump	mut_allow_unc_core	pass	
+feebump	mut_allow_unconf	invariant	NoNewUnconfirmedInputs
+feebump	mut_drop_old_input	invariant	BumpReusesAllOldInputs
+feebump	mut_keep_chg_core	pass	
+feebump	mut_no_mm_bf_core	pass	
+feebump	mut_no_pers_core	pass	
+feebump	mut_skip_desc_core	pass	
+feebump	mut_skip_mine_core	pass	
+feebump	mut_stall_commit	temporal	
+feebump	mut_stall_sign	temporal	
+feebump	mut_zero_locktime	invariant	LocktimeMonotonic
+feebump	normal_core	pass	
+feebump	normal_fixed	pass	
+feebump	normal_live	pass	
+feebump	prioritise_rbf_gap	invariant	ValidBumpMeetsRbfRules
+feebump	reorg_reload_core	pass	
+feebump	reorg_replaced_brick	invariant	ReplacedOnlyIfReplacementAccepted
+feebump	two_change_core	pass	
+feebump	two_change_fixed	pass	
+feebump	two_change_rbf_gap	invariant	ValidBumpMeetsRbfRules
+feebump	unconf_core	pass	
+feebump	unconf_only_fixed	pass	
+feebump	witness_bricked_ab	invariant	WNoBrickedAfterAbandon
+feebump	witness_change_drop	invariant	WNoChangeDrop
+feebump	witness_cpfp_bump	invariant	WNoCpfpBump
+feebump	witness_extra_coin	invariant	WNoExtraConfCoin
+feebump	witness_reorg_recov	invariant	WNoReorgRecovery
+feeestimator	accepts_old_core	pass	
+feeestimator	aged_removal_failure	invariant	NoAgedNonBlockRemovalFailInv
+feeestimator	aged_removal_uncounted	pass	
+feeestimator	all_fee_reasons	pass	
+feeestimator	avg_untracked_core	pass	
+feeestimator	block_lifecycle	pass	
+feeestimator	block_lifecycle_core	pass	
+feeestimator	bucket_combination	pass	
+feeestimator	bucket_combination_core	pass	
+feeestimator	buckets_combined	invariant	WNoBucketCombine
+feeestimator	cons_below_core	pass	
+feeestimator	cons_below_econ	invariant	ConservativeGeEconomicalInv
+feeestimator	cons_ge_core	pass	
+feeestimator	cons_ge_econ	pass	
+feeestimator	conservative_core	pass	
+feeestimator	conservative_reason	invariant	WNoConsReason
+feeestimator	conservative_skipped	invariant	ConsUsesLongHorizonInv
+feeestimator	current_not_cleared	invariant	UnconfConservationInv
+feeestimator	deprecated_target1	invariant	DeprecatedFeeTarget1Inv
+feeestimator	deprecated_target1_core	pass	
+feeestimator	double_estimate_reason	invariant	WNoDoubleReason
+feeestimator	estimate_not_monotone	invariant	TargetMonotoneInv
+feeestimator	estimator_reloaded	invariant	WNoReload
+feeestimator	fail_avg_recorded	invariant	WNoFailAvg
+feeestimator	fail_avg_untracked	invariant	FailAvgTrackedInv
+feeestimator	fail_reason_dirty	invariant	FailReasonNoneInv
+feeestimator	fail_reason_reset	pass	
+feeestimator	failed_read_keeps	pass	
+feeestimator	failed_read_partial	invariant	ReadPreservesStateConsistencyInv
+feeestimator	failure_decay	pass	
+feeestimator	fee_reasons_core	pass	
+feeestimator	fee_rounder	pass	
+feeestimator	fee_rounder_core	pass	
+feeestimator	full_estimate_reason	invariant	WNoFullReason
+feeestimator	half_estimate_reason	invariant	WNoHalfReason
+feeestimator	height_mismatch_accepted	invariant	UnconfConservationInv
+feeestimator	inblock_as_failure	invariant	NoFailWithoutEvictionInv
+feeestimator	invalid_file_rejected	invariant	WNoReadReject
+feeestimator	jump_keeps_core	pass	
+feeestimator	jump_keeps_unconf	pass	
+feeestimator	jump_leaks_core	pass	
+feeestimator	jump_leaks_unconf	invariant	UnconfConservationInv
+feeestimator	jump_refines_ref	pass	
+feeestimator	keeps_legacy_core	pass	
+feeestimator	legacy_file_migration	pass	
+feeestimator	legacy_file_removed	invariant	WNoMigrateRemove
+feeestimator	legacy_file_renamed	invariant	WNoMigrateRename
+feeestimator	legacy_migration_core	pass	
+feeestimator	lifecycle_refines_ref	pass	
+feeestimator	migration_keeps_legacy	invariant	MigrateCleanInv
+feeestimator	migration_skips_rename	invariant	MigrateCleanInv
+feeestimator	never_down_core	pass	
+feeestimator	no_underflow_core	pass	
+feeestimator	not_clamped_core	pass	
+feeestimator	not_decayed_core	pass	
+feeestimator	not_monotone_core	pass	
+feeestimator	old_unconf_rolled	invariant	WNoOldUnconf
+feeestimator	persist_reload	pass	
+feeestimator	persist_reload_core	pass	
+feeestimator	read_accepts_buckets	invariant	ReadValidatesBucketsAndHorizonsInv
+feeestimator	read_accepts_nan	invariant	ReadValidatesDecayFiniteInv
+feeestimator	read_accepts_old	invariant	ReadRejectsInvalidInv
+feeestimator	read_bad_histogram	invariant	ReadRejectsInvalidInv
+feeestimator	read_corrupt_files	pass	
+feeestimator	read_rejects_buckets	pass	
+feeestimator	read_rejects_nan	pass	
+feeestimator	read_valid_invalid	pass	
+feeestimator	read_zero_scale	invariant	ReadRejectsInvalidInv
+feeestimator	reason_dirty_core	pass	
+feeestimator	reason_reset_core	pass	
+feeestimator	rejects_buckets_core	pass	
+feeestimator	rejects_nan_core	pass	
+feeestimator	rounder_never_down	invariant	RounderBoundsInv
+feeestimator	rounder_steps_down	invariant	WNoRounderStepDown
+feeestimator	rounder_steps_up	invariant	WNoRounderStepUp
+feeestimator	shorter_horizon_skipped	pass	
+feeestimator	skips_rename_core	pass	
+feeestimator	stale_block_ignored	invariant	WNoStaleIgnored
+feeestimator	stale_block_processed	invariant	HeightSpanInv
+feeestimator	stats_not_decayed	invariant	DecayAppliedInv
+feeestimator	target_not_clamped	invariant	TargetClampInv
+feeestimator	unconf_no_underflow	pass	
+feeestimator	unconf_underflows	invariant	NoUnderflowExtraInv
+feeestimator	unconf_underflows_core	pass	
+feeestimator	underflow_refines_ref	pass	
+feeestimator	valid_file_read	invariant	WNoReadValid
+feeestimator	valid_invalid_core	pass	
+feeestimator	wrong_period_floor	pass	
+feeestimator	wrong_span_written	invariant	WriteSpanRuleInv
+feereorg	aged_replaced_failure	invariant	WNoRbfAgedFail
+feereorg	async_queue	pass	
+feereorg	async_queue_live	pass	
+feereorg	barrier_drains_queue	invariant	WNoVsBarrierDrains
+feereorg	bypass_resurrected	invariant	WNoReorgBypassResurrect
+feereorg	confirmed_flush_failure	invariant	WNoConfirmedFlushFail
+feereorg	coverage_healthy	pass	
+feereorg	coverage_healthy_core	pass	
+feereorg	deprio_trim_failure	invariant	NoDeprioTrimFailAvg
+feereorg	deprio_trimmed_failure	invariant	WNoDeprioTrimFail
+feereorg	deprio_untracks	pass	
+feereorg	deprio_untracks_core	pass	
+feereorg	disconnect_persist_fails	invariant	WNoDisconnPersistFail
+feereorg	failure_in_average	invariant	WNoReorgFailAvg
+feereorg	ghost_tracked	invariant	WNoReorgGhostLeak
+feereorg	height_mismatch	invariant	HeightMismatchTxMUnseen
+feereorg	height_mismatch_core	pass	
+feereorg	lifo_notifications	invariant	VsFifoBlockOrder
+feereorg	low_coverage_reported	invariant	ReorgPreservesMempoolHealth
+feereorg	mined_stays_tracked	invariant	NoGhostTrackedAfterConfirm
+feereorg	mined_untracked	pass	
+feereorg	mined_untracked_core	pass	
+feereorg	package_tracked	invariant	PkgNeverTracked
+feereorg	package_tracked_core	pass	
+feereorg	policy_deep	pass	
+feereorg	policy_deep_core	pass	
+feereorg	prio_untracked	pass	
+feereorg	prio_untracked_core	pass	
+feereorg	rbf_unrecorded	invariant	RbfAgedRecordsFail
+feereorg	rbf_unrecorded_core	pass	
+feereorg	readded_tracked	invariant	ReorgBypassNeverTracked
+feereorg	readded_tracked_core	pass	
+feereorg	reorg_counts_failure	invariant	NoReorgRemovalFailAvg
+feereorg	reorg_low_coverage	invariant	WNoReorgLowCoverage
+feereorg	reorg_persist	pass	
+feereorg	reorg_persist_core	pass	
+feereorg	reorg_uncounted	pass	
+feereorg	reorg_uncounted_core	pass	
+feereorg	replaced_tracked	invariant	RbfReplacesAndUntracks
+feereorg	replaced_tracked_core	pass	
+feereorg	rpc_no_barrier	invariant	VsRpcBarrierFresh
+feereorg	rpc_waits	pass	
+feereorg	rpc_waits_live	pass	
+feereorg	sibling_evicted	invariant	WNoTrucSibEvict
+feereorg	sibling_kept	invariant	TrucSibExclusivity
+feereorg	sibling_kept_core	pass	
+feereorg	stale_mined_window	invariant	MinedWindowMatchesTip
+feereorg	vs_barrier_dropped	temporal	
+feereorg	vs_dispatch_stalled	temporal	
+feereorg	window_reset	pass	
+feereorg	window_reset_core	pass	
+feereorg	zero_fee_tracked	invariant	NoZeroFeerateTrackedOrRecorded
+feereorg	zero_feerate_recorded	invariant	WNoPrioZeroFeerateRec
+feereorg	zerofee_accepted	invariant	PrioFloorEnforced
+feereorg	zerofee_accepted_core	pass	
+handshake	addrv2_negotiated	invariant	WNoA2
+handshake	adversarial_block_b4	pass	
+handshake	adversarial_inbound_b2	pass	
+handshake	adversarial_inbound_b4	pass	
+handshake	adversarial_inbound_b5	pass	
+handshake	adversarial_outbound_b2	pass	
+handshake	adversarial_outbound_b4	pass	
+handshake	adversarial_outbound_b5	pass	
+handshake	application_message	invariant	WNoApp
+handshake	block_relay_current	pass	
+handshake	block_relay_flag_core	pass	
+handshake	block_relay_negotiation	pass	
+handshake	disconnect_after_verack	invariant	WNoLateDisc
+handshake	early_feefilter	property	EarlyIgnored
+handshake	early_feefilter_core	pass	
+handshake	early_messages	property	EarlyIgnored
+handshake	early_messages_core	pass	
+handshake	early_sendcmpct	invariant	WNoEarlyCmpct
+handshake	feefilter_received	invariant	WNoFee
+handshake	honest_inbound_70015	pass	
+handshake	honest_inbound_70016	pass	
+handshake	honest_inbound_70017	pass	
+handshake	honest_inbound_norecon	pass	
+handshake	honest_outbound_70015	pass	
+handshake	honest_outbound_70016	pass	
+handshake	honest_outbound_70017	pass	
+handshake	inbound_current_version	pass	
+handshake	inbound_negotiation_b3	pass	
+handshake	inbound_negotiation_b5	pass	
+handshake	inbound_norecon	pass	
+handshake	inbound_recon_neg	pass	
+handshake	late_feature	property	LateNegDisconnects
+handshake	late_feature_core	pass	
+handshake	late_sendaddrv2	property	FeaturesFrozen
+handshake	late_wtxidrelay	property	FeaturesFrozen
+handshake	late_wtxidrelay_core	pass	
+handshake	local_addr_inbound	pass	
+handshake	local_addr_outbound	pass	
+handshake	long_subversion	pass	
+handshake	lowversion_wtxid	invariant	WtxidBoth
+handshake	lowversion_wtxid_core	pass	
+handshake	outbound_current_version	pass	
+handshake	outbound_neg_norecon	pass	
+handshake	outbound_negotiation_b3	pass	
+handshake	outbound_negotiation_b5	pass	
+handshake	outbound_norecon	pass	
+handshake	recon_forgotten	invariant	WNoForget
+handshake	recon_kept_core	pass	
+handshake	recon_negotiated	invariant	WNoRecon
+handshake	recon_not_forgotten	invariant	ReconNeedsWtxid
+handshake	refines_honest_inbound	pass	
+handshake	refines_honest_outbound	pass	
+handshake	refines_inbound	pass	
+handshake	refines_outbound	pass	
+handshake	subversion_over_256	pass	
+handshake	unanswered_version	temporal	
+handshake	unanswered_version_core	pass	
+handshake	wtxidrelay_negotiated	invariant	WNoWtx
+handshake	your_addr_core	pass	
+headerssync	adv_headers_stored	invariant	NeverStored
+headerssync	adv_intent_invariants	pass	
+headerssync	adv_neartip	pass	
+headerssync	adv_neartip_core	pass	
+headerssync	adv_offline_24h	pass	
+headerssync	adv_p2b1_intent	pass	
+headerssync	adv_p3b3_core	pass	
+headerssync	adv_presync	pass	
+headerssync	adv_presync_core	pass	
+headerssync	adv_presync_p2b1	pass	
+headerssync	adv_reaches_redownload	invariant	NeverRedl
+headerssync	adv_synced	pass	
+headerssync	adv_synced_core	pass	
+headerssync	adversary_evicted	invariant	NeverEvicted
+headerssync	after_target_core	pass	
+headerssync	after_target_off	pass	
+headerssync	ancestor_gate_off	pass	
+headerssync	antidos_limit_broken	invariant	AntiDoS
+headerssync	antidos_work_zero	pass	
+headerssync	commit_cap_core	pass	
+headerssync	commit_cap_off	invariant	MemoryBound
+headerssync	commit_verify_core	pass	
+headerssync	commit_verify_off	invariant	OnlyHonestStored
+headerssync	commitments_full	invariant	NeverCommFull
+headerssync	deep_fork	pass	
+headerssync	deep_fork_core	pass	
+headerssync	deep_restart	pass	
+headerssync	deep_restart_long	invariant	NeverRestart
+headerssync	empty_headers_noreset	pass	
+headerssync	fast1_double_getheaders	invariant	SingleGetHeadersInFlight
+headerssync	fast1_synced	pass	
+headerssync	fast_double_getheaders	invariant	SingleGetHeadersInFlight
+headerssync	fast_evicted_serving	invariant	NoEvictionWhileServing
+headerssync	fast_sync_aborted	invariant	NoHonestSyncAborted
+headerssync	fast_synced	pass	
+headerssync	fast_timestamp_kept	pass	
+headerssync	getheaders_unthrottled	pass	
+headerssync	headers_announce	pass	
+headerssync	headers_announce_core	pass	
+headerssync	headers_fully_synced	invariant	NeverSynced
+headerssync	headers_requests_stop	temporal	
+headerssync	headers_timeout_fires	invariant	NeverHeadersTimeout
+headerssync	honest_intent_invariants	pass	
+headerssync	honest_redownload	invariant	NeverRedl
+headerssync	honest_sync	pass	
+headerssync	honest_sync_core	pass	
+headerssync	ibd_inbound_bypass	invariant	PNoInboundBypassAfterTimeout
+headerssync	inbound_headers_timeout	pass	
+headerssync	inbound_timeout_bypassed	invariant	NoInboundTimeoutBypass
+headerssync	inflight_tracking_off	invariant	SingleGetHeadersInFlight
+headerssync	inv_announce	pass	
+headerssync	inv_announce_core	pass	
+headerssync	inv_announce_overrun	invariant	NeverOverrun
+headerssync	inv_long_c3	pass	
+headerssync	inv_restart	pass	
+headerssync	inv_restart_long	invariant	NeverRestart
+headerssync	neartip_work_core	pass	
+headerssync	neartip_work_off	invariant	OnlyHonestStored
+headerssync	offline_inbound_bypass	invariant	PNoInboundBypassAfterTimeout
+headerssync	offline_redownload	invariant	NeverRedl
+headerssync	old_chain_detected	invariant	NeverOldChain
+headerssync	out_lowwork_nodisc	pass	
+headerssync	out_protect_off	pass	
+headerssync	outbound_headers_timeout	invariant	PNoOutTimeout
+headerssync	peer_ancestor_off	pass	
+headerssync	peer_ibd	pass	
+headerssync	peer_ibd_core	pass	
+headerssync	peer_ibd_intent	pass	
+headerssync	peer_in_redownload	invariant	NeverRE
+headerssync	peer_offline_24h	pass	
+headerssync	peer_offline_core	pass	
+headerssync	peer_offline_intent	pass	
+headerssync	peer_protected	invariant	NeverProtected
+headerssync	peer_refinement_ibd	pass	
+headerssync	peer_refinement_synced	pass	
+headerssync	peer_single_outbound	pass	
+headerssync	peer_synced_core	pass	
+headerssync	peer_synced_node	pass	
+headerssync	pref_download_ungated	pass	
+headerssync	presync_continuity_off	invariant	OnlyHonestStored
+headerssync	protect_cap_broken	invariant	ProtectCount
+headerssync	redownload_buffer_full	invariant	NeverBufFull
+headerssync	redownload_buffer_one	invariant	OnlyHonestStored
+headerssync	redownload_not_stored	pass	
+headerssync	refinement_adversarial	pass	
+headerssync	refinement_honest	pass	
+headerssync	sendheaders_gate_off	pass	
+headerssync	single_outbound_core	pass	
+headerssync	slow_allfixes_capped	invariant	NoEvictionWhileServing
+headerssync	slow_presync_evicted	invariant	NoEvictionWhileServing
+headerssync	slow_progress_capped	invariant	NoEvictionWhileServing
+headerssync	slow_renewed_restart	invariant	NoEvictionWhileServing
+headerssync	slow_sync_aborted	invariant	NoHonestSyncAborted
+headerssync	slow_timestamp_kept	invariant	NoHonestSyncAborted
+headerssync	slowish1_renewed_synced	pass	
+headerssync	slowish1_synced	temporal	
+headerssync	slowish_preempted	invariant	HeadersTimeoutGoverns
+headerssync	slowish_renewed	invariant	NoEvictionWhileServing
+headerssync	slowish_renewed_kept	pass	
+headerssync	slowish_synced	pass	
+headerssync	sync_count_undecremented	invariant	SyncCount
+headerssync	timers_adversarial_peer	pass	
+headerssync	timers_fast_peers	pass	
+headerssync	timers_inbound_peer	pass	
+headerssync	timers_no_honest	pass	
+headerssync	transition_req_core	pass	
+headerssync	transition_request_off	temporal	
+headerssync	unconn_no_getheaders	pass	
+headerssync	unconnecting_headers	pass	
+headerssync	unk_not_cleared_core	pass	
+httpipc	accepts_after_interrupt	invariant	PostInterruptRejectsNew
+httpipc	batch_400_core	pass	
+httpipc	batch_500_core	pass	
+httpipc	batch_method_denied	invariant	WReachedBatchDenied
+httpipc	batch_missing_500	invariant	WhitelistBatchMalformedNot500
+httpipc	batch_nonobject_400	invariant	WhitelistBatchNonObjKeepsBatch
+httpipc	batch_partial_core	pass	
+httpipc	batch_partial_exec	invariant	BatchForbiddenRejectsAll
+httpipc	close_disconnects	pass	
+httpipc	close_disconnects_core	pass	
+httpipc	close_header_kept	invariant	WReachedCloseKeptAlive
+httpipc	close_kept_alive	invariant	NoCloseHeaderKeptAlive
+httpipc	close_lifecycle	pass	
+httpipc	close_lifecycle_core	pass	
+httpipc	concurrent_wake_lost	invariant	InterruptWakesAllConcurrentWaiters
+httpipc	dup_header_keepalive	invariant	WReachedDupConnKa
+httpipc	exec_after_interrupt	invariant	NoRpcExecAfterInterrupt
+httpipc	forbidden_batch_refused	invariant	WReachedBatchRefused
+httpipc	http_close	pass	
+httpipc	http_close_core	pass	
+httpipc	http_stop_skips_drain	temporal	
+httpipc	interrupt_broadcast	pass	
+httpipc	interrupt_broadcast_core	pass	
+httpipc	ipc_drops_forbidden	invariant	IpcForbiddenNotSilentNull
+httpipc	ipc_forbidden_core	pass	
+httpipc	ipc_forbidden_error	invariant	WReachedIpcForbiddenErr
+httpipc	lifecycle_longpoll	pass	
+httpipc	lifecycle_longpoll_core	pass	
+httpipc	longpoll_interrupt_lost	invariant	WReachedLostInterrupt
+httpipc	longpoll_waiters	pass	
+httpipc	longpoll_waiters_core	pass	
+httpipc	post_interrupt_core	pass	
+httpipc	request_close_core	pass	
+httpipc	request_close_kept	invariant	ReqCloseDisconnects
+httpipc	revoke_bypassed	invariant	WReachedRevokeBypass
+httpipc	revoke_order_core	pass	
+httpipc	revoke_order_dependent	invariant	WhitelistRevokeOrderIndependent
+httpipc	revoke_order_independent	pass	
+httpipc	rpc_running_core	pass	
+httpipc	rpc_running_gate	pass	
+httpipc	rpc_running_gate_live	pass	
+httpipc	rpc_whitelist	pass	
+httpipc	rpc_whitelist_core	pass	
+httpipc	runs_after_stop	invariant	WReachedDrainExecAfterStop
+httpipc	server_lifecycle	pass	
+httpipc	server_lifecycle_core	pass	
+httpipc	server_lifecycle_live	pass	
+httpipc	shutdown_misses_waiter	invariant	ShutdownWakesAllWaiters
+httpipc	shutdown_waiter_core	pass	
+httpipc	slice_queue_core	pass	
+httpipc	stop_rpc_waits_for_queue	temporal	
+httpipc	v1_body_core	pass	
+httpipc	v1_drops_body	invariant	SingleV1ForbiddenReturns403Error
+httpipc	v1_forbidden_403	invariant	WReachedV1Forbidden403
+httpipc	v2_403_core	pass	
+httpipc	v2_returns_403	invariant	SingleV2ForbiddenReturnsJsonError
+httpipc	warmup_allows_v1	invariant	WarmupBlocksV1With500
+httpipc	warmup_v1_core	pass	
+httpipc	whitelist_lifecycle	pass	
+httpipc	whitelist_lifecycle_core	pass	
+httpserver	all_requests_answered	invariant	Reach_Answered
+httpserver	bad_version_len	pass	
+httpserver	bad_version_minor	pass	
+httpserver	busy_disconnect	invariant	NoTruncated
+httpserver	busy_disconnect_core	pass	
+httpserver	busy_read	invariant	OneInFlight
+httpserver	busy_read_core	pass	
+httpserver	busy_read_reordered	invariant	InOrderInv
+httpserver	chunked_too_large	pass	
+httpserver	complete_request_held	invariant	Reach_Held
+httpserver	connection_close_request	pass	
+httpserver	connection_lifetime	pass	
+httpserver	connection_limit	pass	
+httpserver	connection_limit_core	pass	
+httpserver	conns_kept	invariant	CleanStop
+httpserver	conns_kept_core	pass	
+httpserver	content_too_large	pass	
+httpserver	disconnect_all	invariant	Reach_All
+httpserver	forced_disconnect	invariant	Reach_Forced
+httpserver	helper_worker_runs	invariant	Reach_Helper
+httpserver	idle_blocks_shutdown	temporal	
+httpserver	idle_shutdown	pass	
+httpserver	intent_deadline_pipe	pass	
+httpserver	intent_framing_leak	pass	
+httpserver	intent_reject_reset	pass	
+httpserver	intent_slow_reaped	pass	
+httpserver	keepalive_race	pass	
+httpserver	keepalive_race_stop	invariant	NoTruncated
+httpserver	keepalive_then_close	pass	
+httpserver	keepalive_three	pass	
+httpserver	keepalive_two	pass	
+httpserver	keepalive_two_core	pass	
+httpserver	late_queue	invariant	InOrderInv
+httpserver	listener_at_limit	pass	
+httpserver	listener_spins	invariant	NoSpin
+httpserver	malformed_request	pass	
+httpserver	methods_and_versions	pass	
+httpserver	no_content_reply	pass	
+httpserver	no_send_cap	invariant	SendBound
+httpserver	old_send_ready	invariant	ReadyImpliesData
+httpserver	old_send_ready_core	pass	
+httpserver	parse_error	pass	
+httpserver	parse_error_truncates	invariant	NoPriorTruncated
+httpserver	partial_request	invariant	Reach_Partial
+httpserver	partial_send_ready_core	pass	
+httpserver	pipe_toolarge_ka	pass	
+httpserver	pipelined_bad_keepalive	pass	
+httpserver	pipelined_close	pass	
+httpserver	pipelined_close_answered	invariant	NoSentAfterClose
+httpserver	pipelined_close_executed	invariant	NoExecAfterClose
+httpserver	pipelined_reset_abort	pass	
+httpserver	pipelined_slow_deadline	pass	
+httpserver	queue_full_reject	pass	
+httpserver	queue_strong_reference	property	WeakRefDrop
+httpserver	queued_work_dropped	invariant	Reach_Dropped
+httpserver	receive_throttled	pass	
+httpserver	recv_reset_abort	pass	
+httpserver	refines_conn_limit	pass	
+httpserver	refines_keepalive	pass	
+httpserver	refines_single_request	pass	
+httpserver	reject_drop_reply	pass	
+httpserver	reject_wrong_status	pass	
+httpserver	request_body_split	pass	
+httpserver	reset_ev_none_core	pass	
+httpserver	return_after_erase	invariant	Reach_RetLife
+httpserver	return_beside_holder	invariant	Reach_RetLock
+httpserver	send_buf_boundary	pass	
+httpserver	send_buffer_bound	pass	
+httpserver	send_close_wouldblock	pass	
+httpserver	send_ready_drain	invariant	Reach_IODrain
+httpserver	shutdown_all_answered	invariant	Reach_Done
+httpserver	silent_handler_settles	pass	
+httpserver	silent_never_settles	temporal	
+httpserver	single_request_shutdown	pass	
+httpserver	slow_request_timeout	pass	
+httpserver	split_chunk_crlf	pass	
+httpserver	split_chunk_size	pass	
+httpserver	split_req_line	pass	
+httpserver	split_request_abort	pass	
+httpserver	split_request_close	pass	
+httpserver	throwing_close_stop	invariant	NoCloseKept
+httpserver	throwing_handler	pass	
+httpserver	throwing_then_close	invariant	NoExecAfterClose
+httpserver	timeout_disconnect	invariant	Reach_Timeout
+httpserver	unlimited_conns	invariant	ConnLimit
+httpserver	unlimited_conns_core	pass	
+httpserver	unthrottled_receive	property	RecvThrottled
+httpserver	unthrottled_receive_core	pass	
+httpserver	weak_reference_dropped	pass	
+httpserver	worker_no_reference	invariant	Alive
+httpserver	worker_sending	invariant	Reach_OSend
+i2p	accept_error_core	pass	
+i2p	accept_error_keeps	invariant	AcceptI2PErrTearsDown
+i2p	accept_intr_stalls	temporal	
+i2p	accept_invalid_core	pass	
+i2p	accept_invalid_keeps	invariant	InvalidIdTearsDown
+i2p	accept_succeeds	invariant	WNoAcceptOk
+i2p	bad_port_session	invariant	SessionImpliesKeyAndAddr
+i2p	connect_invalid_core	pass	
+i2p	connect_invalid_keeps	invariant	InvalidIdTearsDown
+i2p	control_drop_recovery	invariant	WNoControlDropRecovery
+i2p	create_loses_key	invariant	PersistentCreateFailSavesKey
+i2p	key_written_core	pass	
+i2p	lookup_hides_core	pass	
+i2p	lookup_hides_error	invariant	ProxyErrorSemantics
+i2p	loses_key_core	pass	
+i2p	persistent_core	pass	
+i2p	persistent_key_reused	invariant	WNoPersistentReuse
+i2p	persistent_refines_ref	pass	
+i2p	persistent_session	pass	
+i2p	persistent_session_live	pass	
+i2p	port_proxy_core	pass	
+i2p	port_proxy_error	invariant	ProxyErrorSemantics
+i2p	port_session_core	pass	
+i2p	reuse_dead_ctrl_stalls	temporal	
+i2p	stream_drops_core	pass	
+i2p	stream_error_drops	invariant	StreamErrPreservesSession
+i2p	three_sessions	pass	
+i2p	transient_core	pass	
+i2p	transient_key_written	invariant	TransientNeverWritesDisk
+i2p	transient_refines_ref	pass	
+i2p	transient_session	pass	
+i2p	transient_session_live	pass	
+i2p	unreachable_core	pass	
+i2p	unreachable_proxy_error	invariant	ProxyErrorSemantics
+index	after_flush_core	pass	
+index	async_live_sync	pass	
+index	async_validation_signals	pass	
+index	backlog_barrier_fixed	pass	
+index	barrier_drain_core	pass	
+index	becomes_synced	invariant	WNoSynced
+index	commit_without_guard	invariant	CommitGuard
+index	commits_best_block	invariant	WNoCommit
+index	dup_genesis_core	pass	
+index	dup_genesis_fixed	pass	
+index	dup_genesis_rewind	invariant	NoGenesisRewindNull
+index	dup_genesis_witness	invariant	WNoDupGenesisRewind
+index	empty_barrier_core	pass	
+index	empty_barrier_fixed	pass	
+index	empty_barrier_witness	invariant	WNoEmptyChainBarrier
+index	empty_chain_barrier	invariant	BarrierNullSafe
+index	flush_before_connected	pass	
+index	flush_commit_skipped	temporal	
+index	flush_overtakes_block	invariant	WNoFlushBeforeBc
+index	follows_reorg	invariant	WNoReorg
+index	fork_reorg_core	pass	
+index	fork_reorg_sync	pass	
+index	ignores_sync_gate	pass	
+index	interrupt_sync_core	pass	
+index	linear_chain_sync	pass	
+index	linear_sync_core	pass	
+index	mid_sync_interrupt	pass	
+index	missing_locator_core	pass	
+index	missing_locator_init	pass	
+index	not_extending_best	pass	
+index	prune_lock_ordering	pass	
+index	prune_options_core	pass	
+index	reorg_without_rewind	invariant	IndexedMatchesBest
+index	restart_after_flush	pass	
+index	restarts_from_disk	invariant	WNoRestart
+index	rewinds_stale_flush	pass	
+index	snapshot_restart	pass	
+index	snapshot_restart_core	pass	
+index	stale_backlog_barrier	invariant	BarrierPreventsStaleRewind
+index	stale_backlog_core	pass	
+index	stale_backlog_witness	invariant	WNoStaleBacklogRewind
+index	sync_barrier_async	pass	
+index	sync_handoff_stuck	temporal	
+index	sync_skips_barrier	invariant	BarrierSynced
+index	synced_not_set	pass	
+index	unread_at_same_tip	invariant	WNoUnreadAtSameTip
+index	unread_barrier_backlog	invariant	WNoUnreadBacklogAtBarrier
+index	unvalidated_role_signal	invariant	IndexedOnlyValidated
+index	without_guard_core	pass	
+index	without_rewind_core	pass	
+indexprune	all_indexes_core	pass	
+indexprune	all_indexes_live	pass	
+indexprune	all_indexes_safe	pass	
+indexprune	committed_lock_core	pass	
+indexprune	max_lock_core	pass	
+indexprune	max_prune_lock	invariant	PruneRespectsAllIndexLocks
+indexprune	no_flush_grd_core	pass	
+indexprune	no_flush_guard	invariant	ComponentInvs
+indexprune	no_keep_dep_core	pass	
+indexprune	no_keep_depth	invariant	PruneRespectsKeepDepth
+indexprune	no_lock_buf_core	pass	
+indexprune	no_lock_buffer	invariant	PruneRespectsAllIndexLocks
+indexprune	no_rewind_core	pass	
+indexprune	no_rewind_reorg	invariant	CoinStatsMatchesActiveBest
+indexprune	prune_buffer_core	pass	
+indexprune	prune_buffer_live	pass	
+indexprune	prune_buffer_safe	pass	
+indexprune	prune_locks_core	pass	
+indexprune	prune_locks_live	pass	
+indexprune	prune_locks_safe	pass	
+indexprune	prune_reorg_core	pass	
+indexprune	reach_buf_protect	invariant	WNoBufferProtectedFile1
+indexprune	reach_prune_both	invariant	WNoBothFilesPruned
+indexprune	reach_reorg_all	invariant	WNoReorgAllFourSynced
+indexprune	reach_restart_rec	invariant	WNoRestartRecovery
+indexprune	restart_fixed_all	pass	
+indexprune	restart_fixed_prune	pass	
+indexprune	stale_rewind_restart	invariant	ComponentInvs
+indexprune	stall_bfi_sync	temporal	
+indexprune	stall_vs_dispatch	temporal	
+indexprune	txi_in_prune	invariant	PruneCompatibleOnlyInPruneMode
+indexprune	txi_in_prune_core	pass	
+indexprune	uncommitted_lock_bug	invariant	IndexReadsNeverPruned
+leveldb	bgcompact_garbage_crash1	pass	
+leveldb	bgcompact_no_logsync	pass	
+leveldb	bgcompact_ordered_crash1	pass	
+leveldb	bgcompact_perfile_crash1	pass	
+leveldb	bgcompact_posix_crash1	pass	
+leveldb	compact_garbage_crash1	pass	
+leveldb	compact_ordered_crash1	pass	
+leveldb	compact_perfile_crash1	pass	
+leveldb	compact_posix_crash1	pass	
+leveldb	compact_posix_manfault	pass	
+leveldb	early_delete	invariant	NoBadDelete
+leveldb	early_delete_durable	invariant	Durable
+leveldb	five_ordered_crash1	pass	
+leveldb	five_perfile_crash1	pass	
+leveldb	four_garbage_crash1	pass	
+leveldb	four_garbage_manfault	pass	
+leveldb	four_ordered_crash1	pass	
+leveldb	four_perfile_crash1	pass	
+leveldb	four_perfile_noheads	pass	
+leveldb	four_posix_crash1	pass	
+leveldb	fresh_db_open	invariant	OpenOK
+leveldb	fresh_db_synced	pass	
+leveldb	garbage_beyond_log	invariant	OpenFailsOnlyOnLog
+leveldb	garbage_open_fails	invariant	OpenOK
+leveldb	garbage_recovery_live	pass	
+leveldb	garbage_synced	pass	
+leveldb	garbage_synced_wide	pass	
+leveldb	group_commit_batch	invariant	W_Group
+leveldb	group_garbage_crash1	pass	
+leveldb	group_ordered_crash1	pass	
+leveldb	group_perfile_crash1	pass	
+leveldb	group_posix_crash1	pass	
+leveldb	log_replay_level0	invariant	W_ReplayL0
+leveldb	major_compaction_synced	pass	
+leveldb	manifest_switch_crash	invariant	W_ManSwitchCrash
+leveldb	memcap2_big_write	pass	
+leveldb	no_log_sync	invariant	Durable
+leveldb	ordered_fresh_db	pass	
+leveldb	ordered_fresh_wide	pass	
+leveldb	ordered_major_compaction	pass	
+leveldb	ordered_writes	pass	
+leveldb	ordered_writes_big	pass	
+leveldb	ordered_writes_crash2	pass	
+leveldb	ordered_writes_wide	pass	
+leveldb	partial_addrec_fix_wide	pass	
+leveldb	partial_addrec_fixed	pass	
+leveldb	partial_addrec_open	invariant	OpenOK
+leveldb	perfile_no_sync	invariant	Prefix
+leveldb	perfile_synced	pass	
+leveldb	perfile_synced_big	pass	
+leveldb	perfile_synced_crash2	pass	
+leveldb	perfile_synced_live	pass	
+leveldb	perfile_synced_wide	pass	
+leveldb	perfile_unprefixed	pass	
+leveldb	perfile_unprefixed_big	pass	
+leveldb	perfile_unprefixed_wide	pass	
+leveldb	perfile_writes	invariant	Prefix
+leveldb	posix_bad_delete	invariant	NoBadDelete
+leveldb	posix_dir	pass	
+leveldb	posix_dir_big	pass	
+leveldb	posix_dir_crash2	pass	
+leveldb	posix_dir_wide	pass	
+leveldb	posix_lost_write	invariant	Durable
+leveldb	rename_before_write	invariant	OpenOK
+leveldb	seven_ordered_crash1	pass	
+leveldb	seven_perfile_crash1	pass	
+leveldb	stalled_bg_delete	temporal	
+leveldb	stalled_open_delete	temporal	
+leveldb	torn_log_tail	invariant	W_TornTail
+leveldb	torn_record_accepted	invariant	Prefix
+leveldb	two_garbage_crash1	pass	
+leveldb	two_garbage_onewhy	pass	
+leveldb	two_ordered_crash1	pass	
+leveldb	two_perfile_crash1	pass	
+leveldb	two_perfile_manfault	pass	
+leveldb	two_posix_crash1	pass	
+leveldb	unsynced_garbage_crash1	pass	
+leveldb	unsynced_ordered_crash1	pass	
+leveldb	unsynced_perfile_crash1	pass	
+leveldb	unsynced_posix_crash1	pass	
+libmultiprocess	async_cleanup_noref	invariant	NoErrors
+libmultiprocess	async_noref_core	pass	
+libmultiprocess	both_threads_syncing	invariant	W_BothSyncing
+libmultiprocess	callback_runs	invariant	W_Callback
+libmultiprocess	cancel_keeps_monitor	invariant	NoErrors
+libmultiprocess	cancel_skips_canceled	invariant	NoErrors
+libmultiprocess	cancel_without_lock	invariant	NoErrors
+libmultiprocess	canceled_while_executing	invariant	W_CanceledWhileExecuting
+libmultiprocess	client_release	pass	
+libmultiprocess	construct_cleanup_errors	invariant	NoErrors
+libmultiprocess	construct_fail_cleanup	pass	
+libmultiprocess	construct_fail_safety	pass	
+libmultiprocess	construct_stale_cleanup	invariant	NoStaleCleanup
+libmultiprocess	destroy_locked_disc	invariant	NoCancelSyncCycle
+libmultiprocess	destroy_locked_stalls	temporal	
+libmultiprocess	destroy_param_core	invariant	NoCancelSyncCycle
+libmultiprocess	destroy_sync_disconnect	pass	
+libmultiprocess	destroy_sync_live	pass	
+libmultiprocess	destroy_sync_n3	pass	
+libmultiprocess	destroy_sync_param	pass	
+libmultiprocess	destroy_sync_release	pass	
+libmultiprocess	destroy_throw_caught	invariant	W_DestroyThrowCaught
+libmultiprocess	destroy_throw_terminates	invariant	NoTerminate
+libmultiprocess	disconnect_in_destroy	invariant	W_DisconnectInDestroy
+libmultiprocess	dtor_during_teardown	invariant	W_UserDtorDuringTeardown
+libmultiprocess	dtor_nofree_core	pass	
+libmultiprocess	dtor_skips_free	invariant	XDestroyedAtEnd
+libmultiprocess	dtor_skips_free_stalls	temporal	
+libmultiprocess	early_q_release_stalls	temporal	
+libmultiprocess	early_queue_release	invariant	NoStrandedSync
+libmultiprocess	event_loop_lifecycle	pass	
+libmultiprocess	event_loop_live	pass	
+libmultiprocess	exit_after_call	invariant	W_ThreadExitedAfterCall
+libmultiprocess	handler_deletes_entry	invariant	W_HandlerDeletes
+libmultiprocess	hostile_assert_mfn	invariant	NoAssertMfn
+libmultiprocess	hostile_busy_join	invariant	NoJoinOfBusyWorker
+libmultiprocess	hostile_offloop_destroy	invariant	NoRequestDestroyedOffLoop
+libmultiprocess	hostile_post_false	invariant	NoPostedFalse
+libmultiprocess	hostile_postexit_context	invariant	NoThreadContextAfterExit
+libmultiprocess	hostile_sameserver_n2	pass	
+libmultiprocess	hostile_sameserver_n3	pass	
+libmultiprocess	hostile_sameserver_n4	pass	
+libmultiprocess	loop_exits_cleanly	invariant	W_CleanExit
+libmultiprocess	loop_lifecycle_core	pass	
+libmultiprocess	loop_noclient	pass	
+libmultiprocess	loop_noclient_core	pass	
+libmultiprocess	loop_noclient_safety	pass	
+libmultiprocess	loop_refines_ref	pass	
+libmultiprocess	loop_safety_full	pass	
+libmultiprocess	nested_request	invariant	W_NestedRequest
+libmultiprocess	noclient_refines_ref	pass	
+libmultiprocess	old_handler	invariant	NoErrors
+libmultiprocess	old_thread_map	invariant	NoErrors
+libmultiprocess	old_threadmap_core	pass	
+libmultiprocess	old_threadmap_handler	invariant	NoErrors
+libmultiprocess	on_cancel_runs	invariant	W_OnCancelRuns
+libmultiprocess	owner_after_remote	invariant	W_OwnerDeletesAfterRemote
+libmultiprocess	param_client_deadlock	deadlock	
+libmultiprocess	param_client_disconnect	invariant	NoCancelSyncCycle
+libmultiprocess	param_client_live	pass	
+libmultiprocess	param_client_outlives	invariant	W_ParamClientOutlivesConn
+libmultiprocess	param_client_release	pass	
+libmultiprocess	param_client_stalls	temporal	
+libmultiprocess	polite_eager_answer	invariant	NoErrors
+libmultiprocess	polite_peer_n3	pass	
+libmultiprocess	polite_peer_n4	pass	
+libmultiprocess	polite_peer_safety_n4	pass	
+libmultiprocess	queued_request_canceled	invariant	W_QueuedCanceled
+libmultiprocess	ref_after_pop	invariant	NoErrors
+libmultiprocess	request_no_selfref	invariant	NoErrors
+libmultiprocess	request_succeeds	invariant	W_RequestSucceeds
+libmultiprocess	requests_disconnect	pass	
+libmultiprocess	sameserver_unchained	property	NoSameServerLoss
+libmultiprocess	sameserver_unchained_n3	property	NoSameServerLoss
+libmultiprocess	sync_after_disconnect	invariant	W_ThreadSyncAfterConnGone
+libmultiprocess	thread_map_lifecycle	pass	
+libmultiprocess	thread_map_live	pass	
+libmultiprocess	thread_runs_callback	invariant	W_ThreadRunsCallback
+libmultiprocess	thread_server_joined	invariant	W_ThreadServerJoined
+libmultiprocess	thread_took_entry	invariant	W_ThreadTookEntry
+libmultiprocess	threadmap_lifecycle_core	pass	
+libmultiprocess	threadmap_refines_ref	pass	
+libmultiprocess	throw_client_release	pass	
+libmultiprocess	throw_construct_failure	pass	
+libmultiprocess	throw_param_client	pass	
+libmultiprocess	throw_param_n3	pass	
+libmultiprocess	throw_strands_waiter	invariant	NoStrandedSync
+libmultiprocess	throw_waiter_stalls	temporal	
+libmultiprocess	worker_joined	invariant	W_WorkerJoined
+lockcontention	all_locks_released	invariant	WNoRelease
+lockcontention	connection_thread_locks	pass	
+lockcontention	full_lock_chain	invariant	WNoFullLockChain
+lockcontention	getblocktxn_handled	invariant	WNoGbt
+lockcontention	handler_locks	pass	
+lockcontention	handler_locks_core	pass	
+lockcontention	headers_handled	invariant	WNoHeaders
+lockcontention	init_no_csmain	pass	
+lockcontention	inverted_order	invariant	LockOrderOK
+lockcontention	inverted_order_core	pass	
+lockcontention	inverted_owner	invariant	LockOwnershipOK
+lockcontention	limit_queue_wait	invariant	WNoLimitQueueWait
+lockcontention	mempool_contention	invariant	WNoContention
+lockcontention	mempool_rpc_handled	invariant	WNoRpcMp
+lockcontention	net_nodes_handled	invariant	WNoNetNodes
+lockcontention	net_still_waits	invariant	NetNeverWaitsCsMain
+lockcontention	net_wait_bounded	pass	
+lockcontention	net_waits_disk	invariant	NetWaitBounded
+lockcontention	orphan_tx_handled	invariant	WNoOrphan
+lockcontention	ping_no_csmain	pass	
+lockcontention	ping_takes_mempool	pass	
+lockcontention	reap_no_csmain	pass	
+lockcontention	reap_nonblocking	pass	
+lockcontention	scheduler_deadlock	invariant	NoDeadlockInv
+lockcontention	sync_csmain_stalls	temporal	
+lockcontention	sync_cswallet_stalls	temporal	
+lockcontention	sync_under_csmain	invariant	NoDeadlockInv
+lockcontention	sync_under_cswallet	invariant	NoDeadlockInv
+lockcontention	thread_lock_order	pass	
+lockcontention	tip_mempool_stalls	temporal	
+lockcontention	tip_under_mempool	invariant	NoDeadlockInv
+lockcontention	tx_no_csmain	pass	
+lockcontention	tx_no_mempool	pass	
+lockcontention	val_locks_live	pass	
+lockcontention	validation_queue_barrier	pass	
+lockcontention	validation_queue_locks	pass	
+logratelimit	becomes_suppressed	invariant	WNoSuppression
+logratelimit	budget_kept	invariant	SuppressionMonotonicWithinWindow
+logratelimit	budget_kept_core	pass	
+logratelimit	exactfit_dropped	invariant	PerSiteByteCapRespected
+logratelimit	exactfit_dropped_core	pass	
+logratelimit	kept_drops	invariant	SuppressionMonotonicWithinWindow
+logratelimit	kept_drops_core	pass	
+logratelimit	kept_flag_live	temporal	
+logratelimit	kept_suppression	invariant	ResetRestoresBudget
+logratelimit	kept_suppression_core	pass	
+logratelimit	logging_resumes	invariant	WNoResetRecovery
+logratelimit	newly_dropped_core	pass	
+logratelimit	oversized_logged	invariant	PerSiteByteCapRespected
+logratelimit	oversized_logged_core	pass	
+logratelimit	reported_new	invariant	PerSiteByteCapRespected
+logratelimit	reported_new_core	pass	
+logratelimit	reset_stalled_live	temporal	
+logratelimit	shared_budget	invariant	SiteIsolation
+logratelimit	shared_budget_core	pass	
+logratelimit	site_isolation	invariant	WNoSiteIsolation
+logratelimit	stays_suppressed	invariant	WNoStillSuppressed
+logratelimit	three_sites	pass	
+logratelimit	three_sites_live	pass	
+logratelimit	two_sites	pass	
+logratelimit	two_sites_core	pass	
+logratelimit	two_sites_live	pass	
+logratelimit	unstarred_core	pass	
+mempool	accept_evicts_limit	property	WLimitATMP
+mempool	block_conflict_removal	property	WConnConflict
+mempool	block_tx_kept	invariant	NotConfirmed
+mempool	byte_trim	pass	
+mempool	byte_trim_best	pass	
+mempool	bytes_keep_minfee	pass	
+mempool	bytes_minfee_unchecked	pass	
+mempool	child_without_parent	invariant	NoOrphans
+mempool	cluster_unchecked	invariant	NotOversized
+mempool	conflict_cap_unchecked	property	ConflictCap
+mempool	conflict_desc_kept	invariant	NoOrphans
+mempool	conflict_not_removed	invariant	NoOrphans
+mempool	decay_without_block	pass	
+mempool	delta_dropped	invariant	FeesMatch
+mempool	delta_dropped_core	pass	
+mempool	deps_unrestricted	invariant	DepsSound
+mempool	dpool_eviction	property	WEvict
+mempool	dust_rbf_broken	invariant	DustOK
+mempool	dust_reorg_broken	invariant	DustOK
+mempool	ephemeral_dust	pass	
+mempool	ephemeral_dust_reorg	pass	
+mempool	evicted_desc_kept	invariant	RmReorgInputs
+mempool	evicts_truc_sibling	invariant	RmReorgInputs
+mempool	expiry_keeps_desc	pass	
+mempool	failed_readd_desc	invariant	RmReorgInputs
+mempool	failed_readd_spenders	invariant	RmReorgInputs
+mempool	fee_basic	pass	
+mempool	fee_byte_limit	pass	
+mempool	fee_decay	pass	
+mempool	fee_expiry	pass	
+mempool	fee_pool_limit	pass	
+mempool	fee_prioritise	pass	
+mempool	fee_removal_reasons	pass	
+mempool	fee_reorg	pass	
+mempool	full_cluster	invariant	WFullCluster
+mempool	gap_step_change	property	WGap
+mempool	intent_truc_dust_fee	pass	
+mempool	intent_truc_dust_link	pass	
+mempool	intent_truc_dust_reorg	pass	
+mempool	invalidated_block_readd	property	WInvReAdd
+mempool	limit_evicts_any	invariant	NoFlags
+mempool	lower_absolute_fee	pass	
+mempool	min_fee_decay	pass	
+mempool	min_fee_unchecked	invariant	MinFeeMet
+mempool	min_relay_unchecked	invariant	MinRelayMet
+mempool	nine_all_ops4	pass	
+mempool	nine_all_ops5	pass	
+mempool	nine_cluster	pass	
+mempool	nine_cluster_core	pass	
+mempool	nine_pool	pass	
+mempool	nine_prioritise	pass	
+mempool	nine_readd_replaces	pass	
+mempool	nine_reorg	pass	
+mempool	nine_reorg_core	pass	
+mempool	nine_reorgs	pass	
+mempool	nine_reorgs_core	pass	
+mempool	nine_small_dpool	pass	
+mempool	no_diagram	property	RbfNoWorse
+mempool	no_diagram_core	pass	
+mempool	no_incremental_fee	property	RelayPaid
+mempool	old_floor	invariant	PkgFeeAccept
+mempool	old_floor_core	pass	
+mempool	old_floor_dust	pass	
+mempool	old_rbf_pinning	invariant	PinFreeBig
+mempool	old_rbf_rules	property	RbfNoWorse
+mempool	package_replaces_tx	property	WPkgRbf
+mempool	package_spends_conflict	invariant	PkgAccept
+mempool	pin_free_large	pass	
+mempool	pinning_possible	invariant	PinFree
+mempool	pool_trim	pass	
+mempool	rbf_rules	pass	
+mempool	rbf_without_fees	property	RbfNoWorse
+mempool	readd_dust_unchecked	invariant	ReAddFree
+mempool	readd_fails	property	WReAddFail
+mempool	readd_keeps_priority	property	WReAddPrio
+mempool	readd_with_child	property	WReAddChild
+mempool	readds_one_tx	invariant	DQEmpty
+mempool	refines_core	pass	
+mempool	refines_fee_policy	pass	
+mempool	relay_package_fee	pass	
+mempool	relay_rbf_broken	invariant	MinRelayMet
+mempool	reorg_adds_deps	property	WUpdate
+mempool	reorg_bip68_drop	pass	
+mempool	reorg_bip68_valid_lp	pass	
+mempool	reorg_cb_bip68	pass	
+mempool	reorg_deep_inv_chk	pass	
+mempool	reorg_keeps_nonfinal	property	WRmReorgKeep
+mempool	reorg_limit_eviction	property	WLimitReorg
+mempool	reorg_no_trim	invariant	NoFlags
+mempool	reorg_removal_32838	property	W32838
+mempool	reorg_removes_tx	property	WRmReorg
+mempool	replaced_kept	invariant	NoConflicts
+mempool	replaced_kept_core	pass	
+mempool	rise_without_eviction	property	WTrimNew
+mempool	six_all_ops4	pass	
+mempool	six_all_ops5	pass	
+mempool	six_cluster	pass	
+mempool	six_cluster_core	pass	
+mempool	six_nonfinal	pass	
+mempool	six_nonfinal_core	pass	
+mempool	six_package_accept	pass	
+mempool	six_pool	pass	
+mempool	six_pool_core	pass	
+mempool	six_pool_expiry	pass	
+mempool	six_prioritise	pass	
+mempool	six_prioritise_core	pass	
+mempool	six_reorg	pass	
+mempool	six_reorg_core	pass	
+mempool	six_reorgs	pass	
+mempool	six_reorgs_core	pass	
+mempool	six_reorgs_expiry	pass	
+mempool	six_small_dpool	pass	
+mempool	smoke_three_ops	pass	
+mempool	stale_deps	invariant	DepsComplete
+mempool	stale_deps_core	pass	
+mempool	trim_best	property	TrimOrder
+mempool	trim_best_core	pass	
+mempool	trim_evicts_any	property	MinFeeRises
+mempool	trim_keeps_minfee	property	MinFeeRises
+mempool	truc_basic	pass	
+mempool	truc_cap_off	pass	
+mempool	truc_fees	pass	
+mempool	truc_off	invariant	TrucOK
+mempool	truc_off_core	pass	
+mempool	truc_pinning_possible	invariant	PinFree
+mempool	truc_pkg_checks	pass	
+mempool	truc_policy_basic	pass	
+mempool	truc_policy_cap	pass	
+mempool	truc_policy_reorg	pass	
+mempool	truc_readd_replaces	pass	
+mempool	truc_reorg_broken	invariant	TrucOK
+mempool	truc_rules	pass	
+mempool	truc_sib_reorg	pass	
+mempool	truc_sibling_fees	invariant	RmReorgInputs
+mempool	truc_sibling_replace	property	WReAddRbf
+mempool	tx_replaced	property	WRbf
+mempool	unspent_dust_allowed	invariant	DustOK
+mempool	update_trims_pool	property	WTrim
+mempool	wrong_removal_reason	pass	
+miniminer	bump_anc_core	pass	
+miniminer	bump_anc_only	invariant	BumpFeesNonNegative
+miniminer	cluster_bailout	invariant	WReachClusterBailout
+miniminer	cluster_bailout_safe	pass	
+miniminer	cluster_limit_core	pass	
+miniminer	cpfp_include	invariant	WReachCpfpInclude
+miniminer	dag_bump_core	pass	
+miniminer	dag_live	pass	
+miniminer	dag_manual_core	pass	
+miniminer	dag_negfee_safe	pass	
+miniminer	dag_safe	pass	
+miniminer	dag_sizes_core	pass	
+miniminer	dag_spent_core	pass	
+miniminer	diamond_bump_pos	invariant	WReachDiamondBumpPos
+miniminer	diamond_core	pass	
+miniminer	diamond_live	pass	
+miniminer	diamond_safe	pass	
+miniminer	diamond_total_fix	pass	
+miniminer	diamond_total_neg	invariant	TotalBumpFeeNonNegative
+miniminer	double_deduct	invariant	AncestorCacheExact
+miniminer	double_deduct_core	pass	
+miniminer	ignore_not_ready	invariant	ReadyClearedAfterBuild
+miniminer	ignore_not_ready_core	pass	
+miniminer	neg_fee_core	pass	
+miniminer	no_replace_core	pass	
+miniminer	no_replace_desc	invariant	SanityCheckInv
+miniminer	omit_delete_live	temporal	
+miniminer	refines_dag	pass	
+miniminer	refines_diamond	pass	
+miniminer	replaced_zero	invariant	WReachReplacedZero
+miniminer	sort_anc_core	pass	
+miniminer	sort_anc_only	invariant	BestScoreUsesMin
+miniminer	stall_finish_live	temporal	
+miniminer	wrong_tiebreak_core	pass	
+mining	active_unchecked_up	invariant	Alive
+mining	after_destroy_up	pass	
+mining	all_calls_36525	pass	
+mining	all_calls_c1	pass	
+mining	all_calls_c2	pass	
+mining	all_calls_race	invariant	NoBlockRace
+mining	all_calls_up	pass	
+mining	all_patches	invariant	ShutdownSafe
+mining	call_after_destroy	invariant	Alive
+mining	call_rejected	invariant	W_CallRejected
+mining	calls_during_shutdown	pass	
+mining	checkblock_freed	invariant	NoChainFreed
+mining	checkblock_freed_35932	pass	
+mining	checkblock_on_shutdown	invariant	ShutdownSafe
+mining	checkblock_reset_35932	invariant	NoChainReset
+mining	checkblock_shutdown_405	invariant	ShutdownSafe
+mining	checkblock_shutdown_up	invariant	ShutdownSafe
+mining	clean_exit	invariant	W_CleanExit
+mining	concurrent_submits	invariant	NoBlockRace
+mining	concurrent_submits_36525	pass	
+mining	create_returns_null	invariant	W_CreateNull
+mining	destroy_disconnect	pass	
+mining	destroy_disconnect_405	pass	
+mining	destroy_disconnect_up	invariant	NoCancelSyncCycle
+mining	destroy_during_wait	invariant	Alive
+mining	destroy_live_405	pass	
+mining	destroy_live_up	temporal	
+mining	destroy_rejected	invariant	W_DestroyRejected
+mining	destroy_shutdown	pass	
+mining	destroy_shutdown_35932	temporal	
+mining	destroy_shutdown_405	pass	
+mining	destroy_shutdown_up	invariant	NoCancelSyncCycle
+mining	destroy_unchecked_up	invariant	Alive
+mining	destroy_wait_up	pass	
+mining	disconnect_calls_405	pass	
+mining	disconnect_calls_up	pass	
+mining	disconnect_releases_get	pass	
+mining	disconnect_releases_wait	temporal	
+mining	double_destroy	invariant	Alive
+mining	double_destroy_up	pass	
+mining	drop_deferred	temporal	
+mining	drop_releases_template	pass	
+mining	fee_returns_wait	pass	
+mining	fee_wakes_waiter	invariant	W_FeeWake
+mining	get_checkblock_calls	pass	
+mining	get_submit_36525	pass	
+mining	get_submit_race	invariant	NoBlockRace
+mining	interrupt_after_destroy	invariant	Alive
+mining	interrupt_ignored	temporal	
+mining	interrupt_ignored_core	pass	
+mining	interrupt_returns_wait	pass	
+mining	keeps_incoming	temporal	
+mining	old_submit	property	SubmitHonest
+mining	old_submit_core	pass	
+mining	own_block_wakes	invariant	W_TipWake
+mining	patches_live_c1	pass	
+mining	patches_live_c2	pass	
+mining	patches_nofree_c1	pass	
+mining	patches_nofree_c2	pass	
+mining	race_up_36525	pass	
+mining	refines_get_checkblock	pass	
+mining	refines_shutdown	pass	
+mining	refines_wait_calls	pass	
+mining	shutdown_after_destroy	pass	
+mining	shutdown_calls	pass	
+mining	shutdown_completes	pass	
+mining	shutdown_frees_tipwait	pass	
+mining	shutdown_live_35932	pass	
+mining	shutdown_unnotified	temporal	
+mining	shutdown_unnotified_core	pass	
+mining	shutdown_unnotified_next	pass	
+mining	shutdown_wakes_waiter	invariant	W_ShutdownWaiter
+mining	stale_template	invariant	Freshness
+mining	stale_template_core	pass	
+mining	submit_accepted	invariant	W_SubmitAccepted
+mining	submit_freed_35932	pass	
+mining	submit_honest	pass	
+mining	submit_on_shutdown	invariant	ShutdownSafe
+mining	submit_race_up	invariant	NoBlockRace
+mining	timeout_after_tip	invariant	W_TimeoutAfterTip
+mining	tip_unnotified	temporal	
+mining	tip_unnotified_next	pass	
+mining	tip_wait_returns	pass	
+mining	tip_wait_wakes	invariant	W_TipWaitWake
+mining	tip_wakes_waiter	invariant	W_TipWake
+mining	toctou_fee_wake_new_tip	invariant	W_FeeWakeOnNewTip
+mining	toctou_stale_tip_flag	invariant	W_StaleTipFlag
+mining	toctou_submit_stale_tip	invariant	W_StaleTipFlag
+mining	toctou_tip_discarded_end	invariant	W_TipDiscardedAtEnd
+mining	two_clients_big	temporal	
+mining	two_clients_small	pass	
+mining	two_tip_waiters	temporal	
+mining	two_waiters	temporal	
+mining	wait_calls	pass	
+mining	wait_calls_t4	pass	
+mining	wait_chain_t4	pass	
+mining	wait_fee_calls	pass	
+mining	wait_fee_mix	pass	
+mining	wait_freed_35932	pass	
+mining	wait_interrupted	invariant	W_Interrupt
+mining	wait_on_shutdown	invariant	ShutdownSafe
+mining	wait_reset_35932	invariant	NoChainReset
+mining	wait_submit_calls	pass	
+mining	wait_times_out	invariant	W_Timeout
+mining	wait_tip_calls	pass	
+mining	waiter_canceled	invariant	W_CanceledWaiter
+miningmempool	adj_weight_limit_core	pass	
+miningmempool	adj_weight_skipped	invariant	SigopChunkNotFalselySkipped
+miningmempool	bailout_bound_core	pass	
+miningmempool	bailout_work_bound	pass	
+miningmempool	catcher_check_stalled	temporal	
+miningmempool	catcher_checks_block	invariant	WNoCatcherChecked
+miningmempool	catcher_left_registered	invariant	CatcherUnregisteredAfterSubmitInv
+miningmempool	catcher_unreg_stalled	temporal	
+miningmempool	competing_block_dup	invariant	WSubmitCompInconcDup
+miningmempool	conflict_clears_prio	pass	
+miningmempool	conflict_delta_returns	invariant	WConflictDeltaReturns
+miningmempool	conflict_desc_delta	invariant	WConflictDescKeepsDelta
+miningmempool	cpfp_prio_block	invariant	WCpfpPrioBlock
+miningmempool	deprio_coinbase_only	invariant	WDeprioCoinbaseFallback
+miningmempool	deprio_resubmit_fails	invariant	WDeprioPoisonResubmit
+miningmempool	fee_bounds	pass	
+miningmempool	fee_bounds_core	pass	
+miningmempool	intent_limits_prio	pass	
+miningmempool	intent_miner_limits	pass	
+miningmempool	min_feerate_chunk	invariant	WNoMinFeerateChunk
+miningmempool	miner_limits_core	pass	
+miningmempool	misses_val_notify	invariant	ValTipTracksTip
+miningmempool	no_bailout_core	pass	
+miningmempool	no_bailout_scan	invariant	BailoutWorkBounded
+miningmempool	parent_ignores_conflict	invariant	MempoolConsistentWithTip
+miningmempool	parent_ignores_core	pass	
+miningmempool	post_reorg_truc	invariant	WPostReorgTrucSubmit
+miningmempool	premempool_prio_counts	pass	
+miningmempool	prio_blocks_rbf	invariant	WPrioBlocksRbf
+miningmempool	prio_kept_block	invariant	NoPrioOnConfirmed
+miningmempool	prio_kept_core	pass	
+miningmempool	prio_skips_txupdate	pass	
+miningmempool	rbf_clears_prio	pass	
+miningmempool	rbf_keeps_delta	invariant	WRbfReplacedKeepsDelta
+miningmempool	rbf_relay_boundary	invariant	WNoRbfRelayFail
+miningmempool	reorg_drops_prio	invariant	WReorgDropsConfirmedPrio
+miningmempool	reorg_truc_cluster	invariant	WReorgTruc3TxCluster
+miningmempool	sigop_weight_bounds	pass	
+miningmempool	sigop_weight_core	pass	
+miningmempool	submit_catcher_live	pass	
+miningmempool	submit_with_catcher	pass	
+miningmempool	template_prio_core	pass	
+miningmempool	template_prioritise	pass	
+miningmempool	template_short_run	pass	
+miningmempool	tight_chunk_skipped	invariant	WNoTightChunkSkip
+miningmempool	val_notify_core	pass	
+miningmempool	wait_ignores_interrupt	pass	
+miningmempool	waitnext_bounds_core	pass	
+miningmempool	waitnext_counts_prio	pass	
+miningmempool	waitnext_ignores_prio	invariant	NoPrioritiseWaitNextBlindspot
+miningmempool	waitnext_misses_tip	pass	
+miningmempool	waitnext_nomindiff_core	pass	
+miningmempool	waitnext_prio_core	pass	
+miningmempool	waitnext_wakes_child	invariant	WWaitNextWakesOnC2
+miningmempool	waitnext_wakes_tip	invariant	WWaitNextWakesOnTip
+miningmempool	waitnext_zerofee_core	pass	
+miningmempool	waitnext_zerofee_deprio	invariant	WWaitNextZeroFeeDropsOnDeprio
+miniscript	andb_e_core	pass	
+miniscript	andb_e_nos	invariant	SatTypeConsistency
+miniscript	both_contexts	pass	
+miniscript	both_contexts_core	pass	
+miniscript	combinators	pass	
+miniscript	combinators_core	pass	
+miniscript	dup_key_core	pass	
+miniscript	dup_key_ignored	invariant	SanityImpliesAll
+miniscript	dwrapper_unit_core	pass	
+miniscript	dwrapper_unit_p2wsh	invariant	TypeSanityInv
+miniscript	illtyped_invalid_p2wsh	pass	
+miniscript	illtyped_stack_invalid	pass	
+miniscript	illtyped_stack_wraps	invariant	NoIllTypedStackUnderflow
+miniscript	leaves_p2wsh	pass	
+miniscript	leaves_p2wsh_core	pass	
+miniscript	leaves_tapscript	pass	
+miniscript	leaves_tapscript_core	pass	
+miniscript	malleable_as_nonmal	invariant	SatTypeConsistency
+miniscript	malleable_sat_core	pass	
+miniscript	only_malleable_sat	invariant	WNoMalNotNonMal
+miniscript	orb_nonmal_core	pass	
+miniscript	orb_nonmal_noe	invariant	SatTypeConsistency
+miniscript	p2wsh_over_opslimit	invariant	WNoOpsLimitDiff
+miniscript	resource_limits	pass	
+miniscript	resource_limits_core	pass	
+miniscript	sane_p2wsh_nonmal	invariant	WNoSaneP2WSH
+miniscript	sane_tap_nonmal	invariant	WNoSaneTap
+miniscript	tap_exec_overlimit	invariant	WNoTapExecFail
+miniscript	tap_stack_core	pass	
+miniscript	tap_stack_nonexec	invariant	SanityImpliesAll
+miniscript	tapscript_ops_core	pass	
+miniscript	tapscript_ops_limit	invariant	SanityImpliesAll
+miniscript	tapsign_skips_sane	invariant	TapSignRequiresSane
+miniscript	thresh_bounded_sane	pass	
+miniscript	thresh_bounded_sane_core	pass	
+miniscript	thresh_cubic_dp	invariant	ThreshDpCubicBound
+miniscript	thresh_dp	pass	
+miniscript	thresh_dp_core	pass	
+miniscript	thresh_timelocks	pass	
+miniscript	thresh_timelocks_core	pass	
+miniscript	threshk1_mix_allowed	invariant	TimeLockMixSound
+miniscript	threshk1_mix_core	pass	
+miniscript	timelock_mix_core	pass	
+miniscript	timelock_mix_ignored	invariant	TimeLockMixSound
+miniscript	top_duplicate_key	invariant	WNoDupKeyFail
+miniscript	top_timelock_mix	invariant	WNoTLMixFail
+miniscript	vwrapper_always_verify	invariant	SanityImpliesAll
+miniscript	vwrapper_verify_core	pass	
+miniscript	wrappers	pass	
+miniscript	wrappers_core	pass	
+msgflow	adversary_core_error	pass	
+msgflow	adversary_getdata_ping	pass	
+msgflow	adversary_holds_pause	invariant	BoundedHold
+msgflow	adversary_kernel_room	pass	
+msgflow	adversary_large_buffers	pass	
+msgflow	adversary_large_msgs	pass	
+msgflow	adversary_orphans	pass	
+msgflow	adversary_push1	pass	
+msgflow	adversary_push2	pass	
+msgflow	adversary_read_error	pass	
+msgflow	adversary_refines_ref	pass	
+msgflow	adversary_timed_out	invariant	WTimeout
+msgflow	adversary_two_honest	pass	
+msgflow	caught_on_reconnect	pass	
+msgflow	core_pq_bound	pass	
+msgflow	detector_states	pass	
+msgflow	detector_states_all	pass	
+msgflow	detector_states_mutual	pass	
+msgflow	detector_states_quiet	pass	
+msgflow	detector_states_stall	pass	
+msgflow	disc_clears_buffers	pass	
+msgflow	disc_clears_reconnect	pass	
+msgflow	err_read_send_bound	pass	
+msgflow	error_read_paused	invariant	RecvBound
+msgflow	four_getdata_all	invariant	HonestKept
+msgflow	four_getdata_mutual	pass	
+msgflow	four_getdata_quiet	invariant	HonestKept
+msgflow	four_stall_hd1	pass	
+msgflow	four_stall_hd2	invariant	HonestKept
+msgflow	gd_pause_blocks_poll	pass	
+msgflow	getdata_ignores_pause	invariant	SendBound
+msgflow	getdata_pause_core	pass	
+msgflow	getdata_pause_held	invariant	WGdHeld
+msgflow	getdata_ping_core	pass	
+msgflow	getdata_ping_live	pass	
+msgflow	hold_bound_all	pass	
+msgflow	hold_bound_mutual	invariant	BoundedHold
+msgflow	hold_bound_quiet	pass	
+msgflow	hold_bound_stall	invariant	BoundedHold
+msgflow	hold_ends_all	pass	
+msgflow	hold_ends_mutual	temporal	
+msgflow	hold_ends_quiet	pass	
+msgflow	hold_ends_stall	temporal	
+msgflow	holds_pause_forever	temporal	
+msgflow	honest_bulk	pass	
+msgflow	honest_bulk_live	temporal	
+msgflow	honest_four_getdata	pass	
+msgflow	honest_mutual_pause	invariant	WHonestBoth
+msgflow	honest_peer_slow	invariant	WSlow
+msgflow	honest_peer_waits	invariant	WWait
+msgflow	honest_two_getdata	pass	
+msgflow	honest_wait_n2	pass	
+msgflow	honest_wait_n3	pass	
+msgflow	honest_wait_n4	pass	
+msgflow	kernel_room_core	pass	
+msgflow	kernel_room_live	pass	
+msgflow	mixed_getdata	pass	
+msgflow	msgs_per_round	invariant	OnePerRound
+msgflow	msgs_round_core	pass	
+msgflow	msgs_round_step	property	OneMsgStep
+msgflow	msgs_round_wait	invariant	HonestWaitBound
+msgflow	mutual_pause_quick	invariant	MutualQuick
+msgflow	mutual_pause_states	pass	
+msgflow	mutual_quick_all	pass	
+msgflow	mutual_quick_mutual	pass	
+msgflow	mutual_quick_quiet	invariant	MutualQuick
+msgflow	mutual_quick_stall	pass	
+msgflow	mutual_short_threshold	property	NoNeedless
+msgflow	mutual_states_all	pass	
+msgflow	mutual_states_mutual	pass	
+msgflow	mutual_states_quiet	pass	
+msgflow	mutual_states_stall	pass	
+msgflow	never_disconnects_core	pass	
+msgflow	no_pause_timer_reset	pass	
+msgflow	notfound_bound_queued	pass	
+msgflow	notfound_send_bound	invariant	SendBoundN
+msgflow	notfound_states	pass	
+msgflow	notfound_states_queued	pass	
+msgflow	orphan_while_paused	invariant	WOrphanWhilePaused
+msgflow	orphan_work_queued	invariant	WOrphan
+msgflow	orphans_and_getdata	pass	
+msgflow	orphans_live	pass	
+msgflow	partial_reset_core	pass	
+msgflow	partial_reset_no_timer	property	NoPauseTimerReset
+msgflow	partial_send_reset	invariant	PausedCaught
+msgflow	pause_hold_bound	invariant	BoundedHold
+msgflow	pause_hold_ends	temporal	
+msgflow	pause_never_disconnects	invariant	PausedCaught
+msgflow	pause_timeout_reconnect	pass	
+msgflow	pause_timeout_threshold	pass	
+msgflow	pause_timer_reset	pass	
+msgflow	paused_caught_tt2	pass	
+msgflow	paused_caught_tt3	pass	
+msgflow	paused_no_timeout	temporal	
+msgflow	poll_getdata_core	pass	
+msgflow	poll_pending_getdata	invariant	GdBound
+msgflow	push_dropped_paused	pass	
+msgflow	push_exceeds_bound	invariant	SendBound
+msgflow	push_within_slack	pass	
+msgflow	queued_notfound	pass	
+msgflow	queued_notfound_coreerr	pass	
+msgflow	queued_notfound_push1	pass	
+msgflow	queued_notfound_push2	pass	
+msgflow	queued_notfound_readerr	pass	
+msgflow	reconnect_cycle	invariant	WReconnectCycle
+msgflow	reconnect_refines_ref	pass	
+msgflow	recv_flood_coreerr	pass	
+msgflow	recv_flood_n2rb1ab3	pass	
+msgflow	recv_flood_n2rb1ab4	pass	
+msgflow	recv_flood_n2rb2ab3	pass	
+msgflow	recv_flood_n2rb2ab4	pass	
+msgflow	recv_flood_n3rb1ab3	pass	
+msgflow	recv_flood_n3rb1ab4	pass	
+msgflow	recv_flood_n3rb2ab3	pass	
+msgflow	recv_flood_n3rb2ab4	pass	
+msgflow	recv_flood_push1	pass	
+msgflow	recv_flood_push2	pass	
+msgflow	recv_flood_readerr	pass	
+msgflow	recv_off_core	pass	
+msgflow	recv_pause_off	invariant	RecvBound
+msgflow	recv_pause_threshold	invariant	RecvPauseExact
+msgflow	recv_queue_full	invariant	WRecvMax
+msgflow	recv_send_full	invariant	WBoth
+msgflow	recv_threshold_core	pass	
+msgflow	send_buffer_full	invariant	WSendMax
+msgflow	send_buffer_two	pass	
+msgflow	send_flood_coreerr	pass	
+msgflow	send_flood_n2sb1ab2	pass	
+msgflow	send_flood_n2sb1ab3	pass	
+msgflow	send_flood_n2sb2ab2	pass	
+msgflow	send_flood_n2sb2ab3	pass	
+msgflow	send_flood_n3sb1ab2	pass	
+msgflow	send_flood_n3sb1ab3	pass	
+msgflow	send_flood_n3sb2ab2	pass	
+msgflow	send_flood_n3sb2ab3	pass	
+msgflow	send_flood_push1	pass	
+msgflow	send_flood_push2	pass	
+msgflow	send_flood_readerr	pass	
+msgflow	send_msgs_pushes	pass	
+msgflow	send_pause_threshold	invariant	SendPauseExact
+msgflow	send_pause_timeout	pass	
+msgflow	send_threshold_core	pass	
+msgflow	slow_beyond_timeout	invariant	WSlowLong
+msgflow	socket_error_path	pass	
+msgflow	three_adv_wait_bound	pass	
+msgflow	timed_core_error	pass	
+msgflow	timed_coreerr_patched	pass	
+msgflow	timed_getdata_nopong	pass	
+msgflow	timed_getdata_tt2	pass	
+msgflow	timed_getdata_tt3	pass	
+msgflow	timed_push1	pass	
+msgflow	timed_push1_patched	pass	
+msgflow	timed_push2	pass	
+msgflow	timed_push2_patched	pass	
+msgflow	timed_push_patched	pass	
+msgflow	timed_read_error	pass	
+msgflow	timed_readerr_patched	pass	
+msgflow	timed_send_buffer	pass	
+msgflow	timeout_refines_ref	pass	
+msgflow	trickling_peer_caught	invariant	WTrickleCaught
+msgflow	two_adversaries	pass	
+msgflow	two_adversaries_core	pass	
+msgflow	two_adversaries_live	pass	
+msgflow	two_getdata_all	pass	
+msgflow	two_getdata_mutual	pass	
+msgflow	two_getdata_quiet	pass	
+msgflow	two_getdata_stall	pass	
+netevict	blockrelay_no_refresh	invariant	WReachedBlockRelayNoRefresh
+netevict	blockrelay_refresh	invariant	NoAddrManRefreshOnBlockRelay
+netevict	blockrelay_refresh_core	pass	
+netevict	discouraged_cleared	invariant	ClearPreservesDiscouraged
+netevict	discouraged_cleared_core	pass	
+netevict	discouraged_evicted	invariant	WReachedDiscouragedEvict
+netevict	discouraged_first	pass	
+netevict	discouraged_first_core	pass	
+netevict	discouraged_refresh	invariant	NoAddrManRefreshOnDiscouraged
+netevict	discouraged_skipped	pass	
+netevict	discouraged_skipped_core	pass	
+netevict	download_noban	invariant	DownloadNotNoBan
+netevict	download_noban_core	pass	
+netevict	fallback_attempt	invariant	NoV2FallbackDoubleAttempt
+netevict	fallback_attempt_core	pass	
+netevict	inbound_eviction	pass	
+netevict	inbound_eviction_core	pass	
+netevict	inbound_eviction_live	pass	
+netevict	inbound_outbound	pass	
+netevict	inbound_outbound_core	pass	
+netevict	inbound_outbound_live	pass	
+netevict	manual_to_banned	invariant	WReachedManualBannedOpen
+netevict	no_reconnect	pass	
+netevict	no_reconnect_core	pass	
+netevict	noban_exempt	pass	
+netevict	noban_exempt_core	pass	
+netevict	noban_slot	pass	
+netevict	noban_slot_core	pass	
+netevict	noban_txcap_disconnect	invariant	NoBanNeverDisconnected
+netevict	onion_inbound_misbehaves	invariant	WReachedOnionMisbehave
+netevict	onion_slot	pass	
+netevict	onion_slot_core	pass	
+netevict	onion_whitelisted	invariant	OnionNoAddressWhitelist
+netevict	onion_whitelisted_core	pass	
+netevict	outbound_all	pass	
+netevict	outbound_all_core	pass	
+netevict	outbound_all_live	pass	
+netevict	outbound_blockrelay	pass	
+netevict	phantom_full_drop	invariant	NoPhantomFullDrop
+netevict	phantom_skipped	pass	
+netevict	phantom_skipped_core	pass	
+netevict	reap_stalls_live	temporal	
+netevict	reconn_stalls_live	temporal	
+netevict	reconnect_queued_banned	invariant	NoReconnQueuedForBanned
+netevict	stale_sibling_kept	invariant	EvictDiscouragedSiblingFirst
+netevict	stale_sibling_spared	invariant	WReachedStaleSiblingSpared
+netevict	v2_fallback_handshake	invariant	WReachedV2FallbackHandshake
+netevict	zombie_double_evict	invariant	NoDoubleEvictOnZombie
+netevict	zombie_skipped	pass	
+netproxy	all_option_combinations	pass	
+netproxy	bracket_either_core	pass	
+netproxy	cjdns_direct_dial	invariant	WNoCjdnsFlip
+netproxy	cjdns_per_net_proxy	invariant	WNoCjdnsPerNetProxy
+netproxy	cjdns_via_proxy	invariant	WNoCjdnsOnlyProxy
+netproxy	dns_leak_dns0	invariant	ProxyNoDirectDNSLeak
+netproxy	dns_leak_proxy	invariant	ProxyNoDirectDNSLeak
+netproxy	dnsseed_ignores_proxy	invariant	ProxyNoDirectDNSLeak
+netproxy	dnsseed_on_matrix	pass	
+netproxy	dnsseed_proxy_core	pass	
+netproxy	feeler_ignores_onlynet	invariant	OnlynetNoEscape
+netproxy	feeler_onlynet_core	pass	
+netproxy	i2p_via_proxy	invariant	WNoI2POnly
+netproxy	ignore_listenonion_core	pass	
+netproxy	ipv4_global_proxy	invariant	WNoGlobalProxyHost
+netproxy	leak_dns0_core	pass	
+netproxy	leak_proxy_core	pass	
+netproxy	manual_bypass_core	pass	
+netproxy	manual_bypass_proxy	invariant	ProxyNoDirectSocketLeak
+netproxy	onion_listenonion_valid	invariant	WNoListenOnionOnlynet
+netproxy	onion_via_proxy	invariant	WNoOnionOnlyProxy
+netproxy	onlynet_bypass_core	pass	
+netproxy	onlynet_bypass_outbound	invariant	OnlynetNoEscape
+netproxy	option_matrix	pass	
+netproxy	per_net_proxy_all_core	pass	
+netproxy	per_net_proxy_matrix	pass	
+netproxy	per_net_proxy_sets_all	invariant	PerNetProxyConsistent
+netproxy	proxy_bypass_core	pass	
+netproxy	proxy_bypass_direct	invariant	ProxyNoDirectSocketLeak
+netproxy	subnet_allows_dns	invariant	ProxyNoDirectDNSLeak
+netproxy	subnet_dns_core	pass	
+pinning	hard_rej_lowfee_core	pass	
+pinning	hard_reject_lowfee	invariant	NoHonestPermanentReject
+pinning	no_1p1c	temporal	
+pinning	no_1p1c_core	pass	
+pinning	no_chunk_ord_core	pass	
+pinning	no_chunk_order	invariant	TemplateFeerateOrder
+pinning	no_eph_check_core	pass	
+pinning	no_ephemeral_check	invariant	EphemeralDustSpent
+pinning	no_orph_add_ann_core	pass	
+pinning	no_orph_iso_core	pass	
+pinning	no_orph_peer_isolation	temporal	
+pinning	no_rbf_diag_core	pass	
+pinning	no_rbf_diagram	invariant	NoDiagramRegression
+pinning	no_req_pref_core	pass	
+pinning	no_sib_evict_core	pass	
+pinning	no_truc_sibling_evict	invariant	NoHonestPermanentReject
+pinning	v2_bip125	invariant	NoHonestPermanentReject
+pinning	v2_bip125_core	pass	
+pinning	v2_bip125_live	temporal	
+pinning	v2_bip125_safe	pass	
+pinning	v3_truc_1p1c	pass	
+pinning	v3_truc_1p1c_core	pass	
+pinning	v3_truc_1p1c_dust_core	pass	
+pinning	v3_truc_1p1c_main_core	pass	
+pinning	v3_truc_reorg	invariant	WNoPostReorgTrucCluster
+pinning	v3_truc_reorg_core	pass	
+pinning	v3_truc_reorg_live	pass	
+pinning	v3_truc_reorg_safe	pass	
+pinning	v3_truc_reorg_scale	temporal	
+pinning	v3_truc_scale	temporal	
+pinning	v3_truc_trim	temporal	
+pinning	v3_truc_trim_core	pass	
+pinning	v3_truc_trim_safe	pass	
+pkgrelay	announcer_dropped	invariant	NoAnnouncerDrop
+pkgrelay	announcer_retained	pass	
+pkgrelay	announcer_retained_core	pass	
+pkgrelay	big_truc_child	pass	
+pkgrelay	block_erase_skipped_core	pass	
+pkgrelay	block_forget_skip_core	pass	
+pkgrelay	child_not_rescued	invariant	SamePeerChildAlwaysRescued
+pkgrelay	child_unrescued_core	pass	
+pkgrelay	conf_filter_core	pass	
+pkgrelay	conf_filter_kept	invariant	ConfFilterMatchesBlkA
+pkgrelay	connect_signal_loopback	invariant	WNoVsConnectLoopback
+pkgrelay	cpfp_package_accepted	invariant	WNo1p1cAccept
+pkgrelay	direct_1p1c_accepted	invariant	WNoDirect1P1C
+pkgrelay	disconnect_signal_lost	invariant	DrainedConfFilterMatchesBlkA
+pkgrelay	lag_suppresses_filter	invariant	WNoVsAsyncLag
+pkgrelay	more_work_dropped_core	pass	
+pkgrelay	multi_announcer_handover	invariant	WNoMultiAnnHandover
+pkgrelay	no_orphan_handover	invariant	DisconnectHandsOverOrphan
+pkgrelay	non_cwp_accepted	pass	
+pkgrelay	nontree_accepted	invariant	TopoTreeOnly
+pkgrelay	nontree_accepted_core	pass	
+pkgrelay	nontree_rejected	invariant	WNoTopoNonTreeRej
+pkgrelay	orphan_async_signals	pass	
+pkgrelay	orphan_dropped_recons	invariant	NoOrphan1P1CDrop
+pkgrelay	orphan_handover_core	pass	
+pkgrelay	orphan_kept_core	pass	
+pkgrelay	orphan_kept_recons	pass	
+pkgrelay	orphan_leaked	invariant	DisconnectFreesOrphans
+pkgrelay	orphan_leaked_core	pass	
+pkgrelay	orphan_package_core	pass	
+pkgrelay	orphan_package_relay	pass	
+pkgrelay	orphan_reorg_lag	pass	
+pkgrelay	package_26_accepted	pass	
+pkgrelay	package_limits	pass	
+pkgrelay	package_limits_core	pass	
+pkgrelay	package_reject_cache	pass	
+pkgrelay	package_reject_core	pass	
+pkgrelay	package_retried	invariant	FailPkgEvalCached
+pkgrelay	package_retried_core	pass	
+pkgrelay	package_topology	pass	
+pkgrelay	package_topology_core	pass	
+pkgrelay	parent_unrequested	invariant	GetDataFetchesReconsParent
+pkgrelay	parent_unrequested_core	pass	
+pkgrelay	pkg_vs_live_recovery	pass	
+pkgrelay	pkg_workset_drains	pass	
+pkgrelay	recons_filter_core	pass	
+pkgrelay	recons_filter_unset	invariant	ReconsCachedSetsFilter
+pkgrelay	recons_parent_requested	invariant	WNoReconsFilter1P1C
+pkgrelay	reject_cleared_core	pass	
+pkgrelay	rejects_kept_core	pass	
+pkgrelay	rejects_kept_tip	invariant	TipChangeClearsRejects
+pkgrelay	reorg_filter_stuck	temporal	
+pkgrelay	reorg_gp_suppressed	temporal	
+pkgrelay	reorg_resets_filter	invariant	WNoReorgConfReset
+pkgrelay	response_ignored_core	pass	
+pkgrelay	sibling_evict_accepts	invariant	WNoSibEvict
+pkgrelay	stale_reject_cleared	pass	
+pkgrelay	stale_reject_poisons	invariant	NoStaleRejectParentPoison
+pkgrelay	sync_before_async	invariant	WNoVsSyncBeforeAsync
+pkgrelay	sync_ignores_tip	invariant	ActiveTipSyncResetsFilters
+pkgrelay	tip_clears_poison	invariant	WNoTipClearsPoison
+pkgrelay	tree_package_accepted	invariant	WNoTopoTreeAccept
+pkgrelay	truc_chain3_restored	invariant	WNoTrucReorg3Chain
+pkgrelay	truc_grandchild_accepted	pass	
+pkgrelay	truc_reorg	pass	
+pkgrelay	truc_reorg_core	pass	
+pkgrelay	truc_sibling_core	pass	
+pkgrelay	truc_sibling_evicted	invariant	WNoTrucSiblingEvict
+pkgrelay	truc_sibling_kept	invariant	TrucSiblingEvictionClean
+pkgrelay	type_forget_skipped_core	pass	
+pkgrelay	v2_child_v3	pass	
+pkgrelay	workset_unsteered_core	pass	
+pow	deploy_active_at_self	invariant	DeployActiveAtMatchesPrev
+pow	deploy_active_self_core	pass	
+pow	deploy_status	pass	
+pow	deploy_status_core	pass	
+pow	deployment_activates	invariant	WNoActive
+pow	deployment_fails	invariant	WNoFailed
+pow	difficulty_drops	invariant	WNoRetargetDown
+pow	difficulty_rises	invariant	WNoRetargetUp
+pow	early_activation	invariant	VBMinActRespected
+pow	early_activation_core	pass	
+pow	min_difficulty	pass	
+pow	min_difficulty_core	pass	
+pow	mindiff_compact	pass	
+pow	mindiff_compact_core	pass	
+pow	no_retargeting	pass	
+pow	no_retargeting_core	pass	
+pow	no_timewarp	invariant	RetargetBound
+pow	no_timewarp_core	pass	
+pow	no_walkback	invariant	MinDiffRule
+pow	no_walkback_core	pass	
+pow	perm_no_round_core	pass	
+pow	permitted_any_bits	pass	
+pow	permitted_no_lower	pass	
+pow	permitted_no_upper	pass	
+pow	retarget_compact	pass	
+pow	retarget_compact_core	pass	
+pow	retarget_periods	pass	
+pow	retarget_periods_core	pass	
+pow	starts_after_start	pass	
+pow	timeout_before_lockin	pass	
+pow	timewarp_testnet4	pass	
+pow	timewarp_testnet4_core	pass	
+pow	uncapped_timespan	invariant	PermittedTransitionInv
+pow	uncapped_timespan_core	pass	
+pow	unfloored_timespan	invariant	PermittedTransitionInv
+pow	unfloored_timespan_core	pass	
+pow	vb_always	pass	
+pow	vb_always_core	pass	
+pow	vb_never	pass	
+pow	vb_never_core	pass	
+pow	vb_period1	pass	
+pow	vb_period1_core	pass	
+pow	vb_signalling	pass	
+pow	vb_signalling_core	pass	
+pow	vb_wrong_since	invariant	VBSinceAligned
+pow	vb_wrong_since_core	pass	
+privatebroadcast	add_beyond_cap	invariant	QueueCapRespected
+privatebroadcast	beyond_cap_core	pass	
+privatebroadcast	broadcast_retry_live	pass	
+privatebroadcast	confirmed_becomes_stale	invariant	WNoStaleConfirmed
+privatebroadcast	confirmed_stale_core	pass	
+privatebroadcast	confirmed_still_stale	invariant	StaleCriteriaExact
+privatebroadcast	conn_leak_blocks_cleanup	temporal	
+privatebroadcast	connection_cleanup	invariant	WNoCleanup
+privatebroadcast	duplicate_peer_send	invariant	NoDuplicateSendToSamePeer
+privatebroadcast	exhausted_attempts_reset	invariant	WNoExhaustedReset
+privatebroadcast	order_ignores_priority	invariant	PriorityOrderRespected
+privatebroadcast	queue_cap	pass	
+privatebroadcast	queue_cap_core	pass	
+privatebroadcast	remove_all_core	pass	
+privatebroadcast	remove_returns_all	invariant	RemoveReturnExact
+privatebroadcast	resolved_drops_core	pass	
+privatebroadcast	resolved_drops_pending	invariant	InitialSendsPreserved
+privatebroadcast	resolved_sends_stalls	temporal	
+privatebroadcast	resolved_with_pending	invariant	WNoResolvedWithPending
+privatebroadcast	retry_after_resolved	invariant	ConfirmedStopsBroadcast
+privatebroadcast	retry_grant_stalls	temporal	
+privatebroadcast	retry_pending_core	pass	
+privatebroadcast	retry_resolved_core	pass	
+privatebroadcast	retry_while_pending	invariant	RetryOnlyWhenNotPending
+privatebroadcast	send_retry	pass	
+privatebroadcast	send_retry_core	pass	
+privatebroadcast	shortlived_conn_kept	invariant	ShortLivedConnectionCleanup
+privatebroadcast	stale_inclusive_bound	invariant	StaleCriteriaExact
+privatebroadcast	stale_inclusive_core	pass	
+privatebroadcast	stale_rebroadcast_core	pass	
+privatebroadcast	stale_tx_rebroadcast	pass	
+privatebroadcast	two_txs_inflight	pass	
+privatebroadcast	tx_origin_leak	invariant	NoOriginLeak
+privatebroadcast	txs_inflight_core	pass	
+privrelay	abort_wrong_sub	invariant	OpenBudgetCoversPending
+privrelay	clearnet_before_tor	invariant	ClearnetRequiresTorProxy
+privrelay	clearnet_fall_core	pass	
+privrelay	clearnet_fallback	invariant	NoClearnetFallback
+privrelay	clearnet_tor_core	pass	
+privrelay	conflict_never_resolves	temporal	
+privrelay	finalize_retry_stalls	temporal	
+privrelay	i2p_lifecycle	pass	
+privrelay	i2p_lifecycle_core	pass	
+privrelay	no_fin_retry_core	pass	
+privrelay	no_finalize_retry	invariant	OpenBudgetCoversPending
+privrelay	no_i2p_cache_core	pass	
+privrelay	omit_tor_ok_core	pass	
+privrelay	proxy_routing	pass	
+privrelay	proxy_routing_core	pass	
+privrelay	push_before_verack	invariant	PrivateTxSentOnlyAfterHandshake
+privrelay	push_pre_verack_core	pass	
+privrelay	reach_clearnet_tor	invariant	WNoClearnetViaTor
+privrelay	reach_conflict_res	invariant	WNoConflictResolved
+privrelay	reach_i2p_confirm	invariant	WNoTransientI2pConfirm
+privrelay	reach_unused_i2p	invariant	WNoUnusedI2pReuse
+privrelay	reattempt_conf_core	pass	
+privrelay	reattempt_grant_stalls	temporal	
+privrelay	relay_progress_live	pass	
+privrelay	reuse_persist_core	pass	
+privrelay	reuse_persist_i2p	invariant	TransientSessionOnly
+privrelay	trans_key_disk_core	pass	
+privrelay	transient_writes_key	invariant	ComponentInvs
+privrelay	two_peers_concurrent	pass	
+privrelay	two_tx_priority	pass	
+reindex	bad_block	pass	
+reindex	bad_block_crash	pass	
+reindex	bad_block_descendant	pass	
+reindex	bad_block_restart	pass	
+reindex	bad_descendant_restart	pass	
+reindex	child_requeued	pass	
+reindex	child_requeued_core	pass	
+reindex	close_failure	pass	
+reindex	close_failure_37028	pass	
+reindex	close_failure_v23	invariant	IndexOnDisk
+reindex	close_unstored	invariant	NoNewUnstored
+reindex	corrupt_genesis_asserts	invariant	NoCBIAssert
+reindex	corrupt_genesis_data	pass	
+reindex	corrupt_genesis_hangs	invariant	InitNotStuck
+reindex	corrupt_genesis_live	temporal	
+reindex	corrupt_info	invariant	IndexOnDisk
+reindex	corrupt_info_34132	pass	
+reindex	crash_after_clear	invariant	ReindexComplete
+reindex	done_in_order	invariant	WReindexDone
+reindex	done_ooo	invariant	WReindexDone
+reindex	duplicate_crash	pass	
+reindex	duplicate_junk_records	pass	
+reindex	duplicate_restart	pass	
+reindex	every_restart_kind	pass	
+reindex	failed_parent_unusable	invariant	UsableIndexed
+reindex	flag_cleared_early	invariant	DurableReindex
+reindex	flush_before_clear	pass	
+reindex	flush_failure	pass	
+reindex	flush_failure_v19	invariant	AcceptedPostProcessed
+reindex	genesis_corrupt_valid	pass	
+reindex	genesis_data_live	pass	
+reindex	genesis_fallocate	pass	
+reindex	genesis_no_fallocate	invariant	ReindexComplete
+reindex	genesis_write_restart	pass	
+reindex	in_order	pass	
+reindex	in_order_crash	pass	
+reindex	in_order_restart	pass	
+reindex	last_size_ooo	invariant	InfoCoversIndex
+reindex	last_size_submit	invariant	IndexOnDisk
+reindex	load_external_restart	pass	
+reindex	load_from_genesis	pass	
+reindex	load_height1_asserts	invariant	NoCBIAssert
+reindex	load_with_submit	pass	
+reindex	no_fallocate_35524	pass	
+reindex	ooo_child_queued	invariant	WQueueChild
+reindex	ooo_crash	pass	
+reindex	ooo_live_complete	pass	
+reindex	ooo_peer_blocks	pass	
+reindex	ooo_restart	pass	
+reindex	ooo_unqueued	invariant	ReindexComplete
+reindex	ooo_unqueued_core	pass	
+reindex	ooo_unqueued_incomplete	temporal	
+reindex	out_of_order	pass	
+reindex	oversize_restart	pass	
+reindex	partial_read_failure	invariant	WPartial
+reindex	patched_crash2	pass	
+reindex	patched_duplicates	pass	
+reindex	patched_genesis	pass	
+reindex	patched_ooo	pass	
+reindex	patched_three_files	pass	
+reindex	queued_child_restart	pass	
+reindex	resume_after_restart	invariant	WResume
+reindex	scan_with_submit	pass	
+reindex	short_write	invariant	NoTerminate
+reindex	short_write_36049	pass	
+reindex	stop_forgets_size	invariant	DbIndexOnDisk
+reindex	stop_full_abc_core	pass	
+reindex	stop_live_shutdown	pass	
+reindex	stop_no_notify_hangs	temporal	
+reindex	stop_without_notify	invariant	InitNotStuck
+reindex	submit_during_scan	invariant	WSubmitScan
+reindex	submit_gated_ooo	pass	
+reindex	submit_gated_writes	pass	
+reindex	submit_index_missing	invariant	IndexOnDisk
+reindex	submit_old_ooo	invariant	ReindexComplete
+reindex	submit_read_fails	invariant	NoReadFail
+reindex	submit_write_lost	invariant	ReindexComplete
+reindex	synced_reindex_flag	pass	
+reindex	three_files	pass	
+reindex	three_files_crash	pass	
+reindex	three_files_crash2	pass	
+reindex	three_files_peer	pass	
+reindex	three_files_restart	pass	
+reindex	unsynced_reindex_flag	invariant	IndexedCoversRecov
+reorgmempool	async_signal_lag	invariant	WNoVsAsyncLag
+reorgmempool	block_orphan_unpurged	temporal	
+reorgmempool	block_txs_core	pass	
+reorgmempool	block_txs_kept	invariant	ConflictOrphanEvictedByBlock
+reorgmempool	cluster_not_trimmed	invariant	ClusterSizeBound
+reorgmempool	cluster_trim_core	pass	
+reorgmempool	conflict_evict_core	pass	
+reorgmempool	conflict_not_evicted	invariant	NoConflictingConfirmAndMempool
+reorgmempool	immature_coinbase_core	pass	
+reorgmempool	immature_coinbase_kept	invariant	MempoolMaturityAndFinality
+reorgmempool	invalidate_stale_tip	invariant	WNoInvalWithoutUpdatedTip
+reorgmempool	locktime_not_rechecked	invariant	MempoolMaturityAndFinality
+reorgmempool	locktime_reorg_core	pass	
+reorgmempool	maturity_locktime_core	pass	
+reorgmempool	maturity_survives_fork	invariant	WNoMaturitySurvivesFork
+reorgmempool	orphan_recons_missed	invariant	WNoOrphanReconsMiss
+reorgmempool	parent_child_package	invariant	WNo1p1cPkg
+reorgmempool	recons_sibling_evicted	invariant	WNoOrphanReconsSibEvict
+reorgmempool	recons_truc_erased	invariant	WNoOrphanReconsTrucErase
+reorgmempool	reorg_async_signals	pass	
+reorgmempool	reorg_maturity_locktime	pass	
+reorgmempool	reorg_reinsert	pass	
+reorgmempool	reorg_reinsert_core	pass	
+reorgmempool	reorg_signals_live	pass	
+reorgmempool	reorg_tip_unannounced	temporal	
+reorgmempool	reorg_trim_nonfinal	pass	
+reorgmempool	reorg_truc_violation	invariant	WNoReorgTrucViolation
+reorgmempool	reorg_txs_core	pass	
+reorgmempool	reorg_txs_dropped	invariant	ReorgReinsertsZeroFeeP
+reorgmempool	sibling_after_reorg	invariant	NoSibEvictAfterTrucViolation
+reorgmempool	sibling_rejected_reorg	invariant	WNoPostReorgSibReject
+reorgmempool	sibling_reorg_core	pass	
+reorgmempool	signals_misordered	invariant	SignalFifoOrder
+reorgmempool	trim_before_reorg_mut	invariant	ReorgPreservesValidBelowLimit
+reorgmempool	trim_nonfinal_core	pass	
+reorgtxrelay	async_orphan_strand_bug	property	OrphanAddRequestsParent
+reorgtxrelay	async_race_base	pass	
+reorgtxrelay	async_race_core	pass	
+reorgtxrelay	async_race_fixed	pass	
+reorgtxrelay	async_race_live	pass	
+reorgtxrelay	async_stale_conf_bug	invariant	NoStaleConfirmedFilter
+reorgtxrelay	blk_forget_live_mut	temporal	
+reorgtxrelay	blk_forget_skip_core	pass	
+reorgtxrelay	block_forget_skipped	invariant	DrainedConfirmedCleaned
+reorgtxrelay	deep_inval_keep_core	pass	
+reorgtxrelay	disc_conf_kept_core	pass	
+reorgtxrelay	disc_conf_live_mut	temporal	
+reorgtxrelay	getreq_forget_core	pass	
+reorgtxrelay	getreq_forget_skipped	property	NoGetDataAlreadyHave
+reorgtxrelay	naive_conf_fix_bug	invariant	NoStaleConfirmedFilter
+reorgtxrelay	orphan_proc_skipped_live	temporal	
+reorgtxrelay	pkg_reorg_base	pass	
+reorgtxrelay	pkg_reorg_core	pass	
+reorgtxrelay	pkg_reorg_live	pass	
+reorgtxrelay	reach_1p1c_accepted	invariant	WNo1P1CAccepted
+reorgtxrelay	reach_deep_inval	invariant	WNoDeepInvalClearsAll
+reorgtxrelay	reach_orphan_stranded	invariant	WNoStrandedOrphanAfterDrain
+reorgtxrelay	reach_tip_clears_reject	invariant	WNoTipUnblocksTxA
+reorgtxrelay	reorg_workset_base	pass	
+reorgtxrelay	reorg_workset_bug	invariant	NoStrandedResurrectedOrphan
+reorgtxrelay	reorg_workset_bug_live	temporal	
+reorgtxrelay	reorg_workset_core	pass	
+reorgtxrelay	reorg_workset_fix_core	pass	
+reorgtxrelay	reorg_workset_fixed	pass	
+reorgtxrelay	reorg_workset_fixed_live	pass	
+reorgtxrelay	sync_conf_fix_core	pass	
+reorgtxrelay	tip_rej_kept_core	pass	
+reorgtxrelay	tip_reject_not_cleared	property	TipChangeClearsRejects
+rpcmempool	abort_pkg_bcast_core	pass	
+rpcmempool	abort_pkg_bcast_fix	pass	
+rpcmempool	abort_pkg_bcast_gap	invariant	AbortedPkgNoBroadcast
+rpcmempool	ack_stalls_live	temporal	
+rpcmempool	bcast_includes_rej	invariant	BroadcastMatchesAccepted
+rpcmempool	bcast_rej_core	pass	
+rpcmempool	core_rpc_core	pass	
+rpcmempool	core_rpc_safe	pass	
+rpcmempool	cpfp_fees_core	pass	
+rpcmempool	cpfp_fees_safe	pass	
+rpcmempool	expire_leaks_unb	invariant	MempoolInfoConsistent
+rpcmempool	expire_unb_core	pass	
+rpcmempool	expiry_stalls_live	temporal	
+rpcmempool	maxburn_ign_core	pass	
+rpcmempool	maxburn_ignored	invariant	MaxBurnEnforced
+rpcmempool	maxfee_ign_core	pass	
+rpcmempool	maxfeerate_ignored	invariant	MaxFeeRateEnforced
+rpcmempool	mempool_drain_live	pass	
+rpcmempool	partial_bcast_core	pass	
+rpcmempool	partial_skips_bcast	invariant	BroadcastMatchesAccepted
+rpcmempool	reach_burn_reject	invariant	WNoBurnReject
+rpcmempool	reach_consistent_rej	invariant	WNoConsistentReject
+rpcmempool	reach_cpfp_rescue	invariant	WNoCpfpAccept
+rpcmempool	reach_partial_accept	invariant	WNoPartialAccept
+rpcmempool	reach_zero_fee_bypass	invariant	WNoZeroFeeBypass
+rpcmempool	submitpkg_unb_core	pass	
+rpcmempool	submitpkg_unb_fixed	pass	
+rpcmempool	submitpkg_unb_gap	invariant	SubmitPkgTracksUnbroadcast
+rpcmempool	testaccept_mut_core	pass	
+rpcmempool	testaccept_mutates	invariant	TestAcceptReadOnly
+rpcmempool	topo_bypass_core	pass	
+rpcmempool	topo_gate_bypassed	invariant	PackageTopologicallyValid
+rpcmempool	topo_gates_core	pass	
+rpcmempool	topo_gates_safe	pass	
+rpcmempool	unbroadcast_ack_live	pass	
+rpcmining	bad_blk_adv_core	pass	
+rpcmining	bad_blk_advances_tip	invariant	SubmitInvalidPreservesChain
+rpcmining	cache_age_stalls_live	temporal	
+rpcmining	cb_adds_delta	invariant	CoinbaseValueExcludesVirtualDelta
+rpcmining	cb_adds_delta_core	pass	
+rpcmining	gbt_rebuild_stalls_live	temporal	
+rpcmining	gbt_stale_fix_core	pass	
+rpcmining	gbt_stale_fixed	pass	
+rpcmining	gbt_stale_gap	invariant	PrioImmediateVisibility
+rpcmining	ignore_prio_sel_core	pass	
+rpcmining	ignore_prio_selection	invariant	PriorityAffectsSelectionNotPayout
+rpcmining	ignore_segwit_core	pass	
+rpcmining	ignore_segwit_rule	invariant	SegwitRuleEnforced
+rpcmining	keep_delta_mine_core	pass	
+rpcmining	keep_delta_on_mine	invariant	ConfirmedDeltaCleared
+rpcmining	mempool_refresh_live	pass	
+rpcmining	prio_rpc_core	pass	
+rpcmining	prio_rpc_safe	pass	
+rpcmining	proposal_mut_core	pass	
+rpcmining	proposal_mutates_tip	invariant	SubmitInvalidPreservesChain
+rpcmining	reach_header_then_block	invariant	WNoHeaderThenBlock
+rpcmining	reach_neg_prio_suppress	invariant	WNoNegPrioSuppress
+rpcmining	reach_pre_mp_rescue	invariant	WNoPreMpPrioRescue
+rpcmining	reach_prio_order_flip	invariant	WNoPrioOrderFlip
+rpcmining	reach_prop_dup_inconc	invariant	WNoProposalDupInconc
+rpcmining	reach_stale_inconc	invariant	WNoStaleSubmitInconc
+rpcmining	stale_tip_cache	invariant	TemplateMatchesActiveTip
+rpcmining	stale_tip_cache_core	pass	
+rpcmining	submit_rpc_core	pass	
+rpcmining	submit_rpc_safe	pass	
+rpcmining	template_rpc_core	pass	
+rpcmining	template_rpc_safe	pass	
+rpcmining	template_tip_live	pass	
+scheduler	callbacks_lifo_core	pass	
+scheduler	deadline_order_core	pass	
+scheduler	deadline_order_wrong	invariant	DeadlineOrderInv
+scheduler	flush_leaves_stale	invariant	NoStaleAfterFlushInv
+scheduler	flush_no_reschedule	pass	
+scheduler	flush_skips_last	invariant	FlushEmptiesRunnerInv
+scheduler	keeps_lock_core	pass	
+scheduler	mock_forward_adds	pass	
+scheduler	no_reschedule_core	pass	
+scheduler	reentrant_callback_runs	invariant	WNoReentExec
+scheduler	repeat_not_rescheduled	pass	
+scheduler	repeat_runs_twice	invariant	WNoRepeatTwice
+scheduler	repeating_task	pass	
+scheduler	repeating_task_core	pass	
+scheduler	runner_callback_throws	pass	
+scheduler	runner_callbacks_lifo	invariant	RunnerFIFOInv
+scheduler	runner_callbacks_run	invariant	WNoRunnerExec
+scheduler	runner_drains	invariant	WNoRunnerDrained
+scheduler	runner_drains_core	pass	
+scheduler	runner_flushes	invariant	WNoFlush
+scheduler	runner_flushes_core	pass	
+scheduler	runner_mt_live	pass	
+scheduler	runner_no_guard	invariant	RunnerMutualExclusionInv
+scheduler	runner_no_reschedule	invariant	RunnerNoLostWakeupInv
+scheduler	runner_one_worker	pass	
+scheduler	runner_reent_live	pass	
+scheduler	runner_reentrant	pass	
+scheduler	runner_resched_stalls	temporal	
+scheduler	runner_single_live	pass	
+scheduler	runner_throw_stalls	temporal	
+scheduler	runner_two_workers	pass	
+scheduler	scheduled_task_runs	invariant	WNoExec
+scheduler	single_service_thread	pass	
+scheduler	single_thread_core	pass	
+scheduler	skips_last_core	pass	
+scheduler	stop_and_drained	invariant	DestructorSafeInv
+scheduler	stop_discards_core	pass	
+scheduler	stop_discards_tasks	invariant	NoDroppedOnStopInv
+scheduler	task_before_deadline	invariant	NoPrematureExecInv
+scheduler	task_queue_drains	invariant	WNoDrained
+scheduler	throw_keeps_lock	invariant	RunnerProgressAfterThrowInv
+scheduler	workers_recheck_deadline	pass	
+serve	all_messages_full	pass	
+serve	blocktxn_counts_target	pass	
+serve	blocktxn_depths	pass	
+serve	blocktxn_from_cache	pass	
+serve	bloom_fblk	pass	
+serve	bloom_mempool	pass	
+serve	bloom_mempool_getdata	pass	
+serve	bloom_serving	pass	
+serve	cfilter_burst	pass	
+serve	cfilter_past_target	invariant	WNoCfUnderTarget
+serve	cfilter_pause_bypassed	invariant	WNoCfPauseBypass
+serve	cfilter_requests	pass	
+serve	cfilter_send_pause	pass	
+serve	cfilter_uncapped	invariant	Caps
+serve	cfilters_count_target	pass	
+serve	deep_blocktxn	invariant	TxnRecent
+serve	deep_blocktxn_core	pass	
+serve	deep_cmpctblock	invariant	CmpctRecent
+serve	deep_cmpctblock_core	pass	
+serve	download_peer_historic	invariant	WNoDlHist
+serve	download_perm_ignored	invariant	DlServed
+serve	filtered_block_read	pass	
+serve	filtered_reads_disk	invariant	WNoFreeRead
+serve	flush_stalls_live	temporal	
+serve	getaddr_twice	invariant	GetAddrOnce
+serve	getdata_one_peer	pass	
+serve	getdata_under_target	pass	
+serve	headers_uncapped	invariant	Caps
+serve	historic_overshoots	invariant	WNoQueuedHist
+serve	lazy_queue_live	pass	
+serve	limited_disconnects	invariant	WNoLimDisc
+serve	limited_offbyone	invariant	LimDepth
+serve	limited_offbyone_core	pass	
+serve	limited_serving	pass	
+serve	limited_serving_core	pass	
+serve	mempool_unpermitted	invariant	MempoolOK
+serve	mempool_without_bloom	pass	
+serve	mixed_messages	pass	
+serve	notfound_disconnects	pass	
+serve	notfound_silent_drop	invariant	WNoNfSilentDrop
+serve	notfound_sizes	pass	
+serve	notfound_sizes_core	pass	
+serve	notfound_uncapped	invariant	NfCapOK
+serve	notfound_uncapped_core	pass	
+serve	other_messages	pass	
+serve	overshoot_dl_p2	pass	
+serve	overshoot_p2	pass	
+serve	overshoot_p3	pass	
+serve	proc_stalls_live	temporal	
+serve	recent_past_target	invariant	WNoRecentUnderTarget
+serve	repeat_exhausts_target	invariant	NoRepeatTargetExhaust
+serve	repeated_block_served	invariant	NoUnboundedRepeatServe
+serve	repeated_cmpct_served	invariant	NoUnboundedRepeatServe
+serve	repeated_requests	pass	
+serve	repeated_tx_served	invariant	NoUnboundedRepeatServe
+serve	requests_deduped	pass	
+serve	send_buffer_pause	pass	
+serve	send_pause_ignored	pass	
+serve	send_stalls_live	temporal	
+serve	stale_block_served	pass	
+serve	stale_fork_blocks	pass	
+serve	target_disconnects	invariant	WNoTargetDisc
+serve	target_ignored	invariant	HistTarget
+serve	target_ignored_core	pass	
+serve	target_lazy_live	pass	
+serve	target_lazy_reads	pass	
+serve	target_peers	pass	
+serve	target_peers_blocktxn	pass	
+serve	target_peers_core	pass	
+serve	target_peers_getdata	pass	
+serve	target_peers_mix	pass	
+serve	target_reset	pass	
+serve	tx_request_deduped	pass	
+serve	uncached_blocktxn	invariant	WNoTxnUncached
+sigcacheseam	accept_clean_core	pass	
+sigcacheseam	bad_coinbase_pollutes	invariant	WNoBadCbPollute
+sigcacheseam	boundary_stale_flags	invariant	WNoBoundaryStaleFlags
+sigcacheseam	cache_keyed_txid	invariant	WitnessMalleationNoCacheBypass
+sigcacheseam	connect_keeps_cache	invariant	ConnectBlockMarksCacheDiscardable
+sigcacheseam	connect_keeps_core	pass	
+sigcacheseam	diff_witness_accepted	invariant	SameTxidDiffWitnessMempoolReject
+sigcacheseam	diff_witness_core	pass	
+sigcacheseam	dry_run_pollutes	invariant	WNoDryRunPollute
+sigcacheseam	flag_activation_core	pass	
+sigcacheseam	flagless_cache_key	invariant	SoftforkFlagKeyPreventsPreActivationBypass
+sigcacheseam	flagless_key_core	pass	
+sigcacheseam	highs_cached_rejected	invariant	WNoHiSCachedRej
+sigcacheseam	hit_discards_entry	invariant	MempoolTxCacheNotDiscardable
+sigcacheseam	hit_keeps_core	pass	
+sigcacheseam	hit_keeps_entry	pass	
+sigcacheseam	invalid_tbv_clean	pass	
+sigcacheseam	invalid_tbv_pollutes	invariant	InvalidBlockNoCachePollution
+sigcacheseam	keyed_txid_core	pass	
+sigcacheseam	next_flags_core	pass	
+sigcacheseam	nonder_cached_rejected	invariant	WNoNonDerCachedRej
+sigcacheseam	package_submitted	invariant	WNoPkgSubmitted
+sigcacheseam	parallel_tbv_cached	pass	
+sigcacheseam	parallel_tbv_miss	invariant	WNoParallelTbvMiss
+sigcacheseam	parallel_tbv_uncached	invariant	TbvPopulatesScriptCache
+sigcacheseam	policy_erases_cache	invariant	PolicyCheckNeverMarksDiscardable
+sigcacheseam	policy_keeps_cache	pass	
+sigcacheseam	policy_keeps_core	pass	
+sigcacheseam	policy_marks_discardable	invariant	WNoPolicyMarksDisc
+sigcacheseam	reorg_entry_discardable	invariant	WNoReorgDiscardable
+sigcacheseam	reorg_policy_core	pass	
+sigcacheseam	reorg_without_policy	invariant	HighSBlockedByPolicyEvenIfSigCached
+sigcacheseam	sigcache_before_lows	invariant	HighSBlockedByPolicyEvenIfSigCached
+sigcacheseam	sigcache_lows_core	pass	
+sigcacheseam	softfork_flag_activation	pass	
+sigcacheseam	softfork_next_flags	pass	
+sigcacheseam	softfork_stale_flags	invariant	MempoolCachesNextBlockFlags
+sigcacheseam	standard_parallel	pass	
+sigcacheseam	standard_parallel_core	pass	
+sigcacheseam	standard_sequential	pass	
+sigcacheseam	standard_sequential_core	pass	
+sigcacheseam	tbv_cached_core	pass	
+sigcacheseam	tbv_clean_core	pass	
+sigcacheseam	test_accept_clean	pass	
+sigcacheseam	test_accept_pollutes	property	DryRunNoCachePollution
+syncstall	badfork_fetch_core	pass	
+syncstall	best_known_poisoned	invariant	WNoBug1PoisonedAvail
+syncstall	block_checked_skipped	invariant	BadI1SenderPunished
+syncstall	cached_invalid_punished	invariant	WNoCachedInvalidPunish
+syncstall	descendants_core	pass	
+syncstall	descendants_not_failed	invariant	DescendantInvalidated
+syncstall	eviction_bypassed	invariant	WNoBug2aInvalidEvictBypass
+syncstall	fetch_after_badfork	pass	
+syncstall	fork_poisons_best	invariant	ValidAnnouncedBlockDownloadable
+syncstall	header_sender_unpunished	invariant	BadI1SenderPunished
+syncstall	headers_sync_completes	invariant	WNoHsyncComplete
+syncstall	hsync_block_core	pass	
+syncstall	hsync_block_relay	pass	
+syncstall	hsync_full_core	pass	
+syncstall	hsync_full_relay	pass	
+syncstall	hsync_live_progress	pass	
+syncstall	hsync_no_timeout_core	pass	
+syncstall	hsync_noban_core	pass	
+syncstall	hsync_noban_peer	pass	
+syncstall	hsync_stall_no_evict	pass	
+syncstall	hsync_stall_no_timeout	temporal	
+syncstall	hsync_timeout_core	pass	
+syncstall	hsync_timeout_noban_core	pass	
+syncstall	invalid_block_purged	pass	
+syncstall	invalid_evicted_core	pass	
+syncstall	invalid_peer_escapes	invariant	InvalidChainPeerEvicted
+syncstall	invalid_peer_evicted	pass	
+syncstall	invalid_purged_core	pass	
+syncstall	invalid_stays_inflight	invariant	NoInvalidBlockInFlight
+syncstall	invfork_async_signals	pass	
+syncstall	invfork_block_core	pass	
+syncstall	invfork_block_relay	pass	
+syncstall	invfork_direct_core	pass	
+syncstall	invfork_direct_fetch	pass	
+syncstall	invfork_full_core	pass	
+syncstall	invfork_full_relay	pass	
+syncstall	invfork_keeps_protection	invariant	WNoInvalidProtectKept
+syncstall	invfork_live_recovery	pass	
+syncstall	invfork_no_dl_timeout	temporal	
+syncstall	invfork_noban_core	pass	
+syncstall	invfork_noban_peer	pass	
+syncstall	lagging_not_evicted	invariant	LaggingUnprotectedPeerEvicted
+syncstall	lagging_peer_core	pass	
+syncstall	lowwork_dropped_core	pass	
+syncstall	lowwork_holds_slot	invariant	LowWorkPeerDisconnectedInIBD
+syncstall	lowwork_peer_dropped	pass	
+syncstall	lowwork_starves_peer	invariant	WNoLowWorkStarvesP2
+syncstall	no_direct_fetch_core	pass	
+syncstall	noban_discouraged_core	pass	
+syncstall	noban_lowwork_dropped	invariant	WNoNoBanLowWorkDisc
+syncstall	noban_peer_discouraged	invariant	NoBanNeverDiscouraged
+syncstall	presync_accepts_early	invariant	LowWorkPresyncNoBlockIndex
+syncstall	presync_early_core	pass	
+syncstall	presync_not_evicted	pass	
+syncstall	presync_peer_evicted	invariant	ActiveHeadersSyncNotEvicted
+syncstall	presync_peer_eviction	invariant	WNoBug3PresyncEvict
+syncstall	presync_spared_core	pass	
+syncstall	protection_dropped	pass	
+syncstall	protection_dropped_core	pass	
+syncstall	protection_kept	invariant	ProtectedPeerHasValidChain
+syncstall	redownload_peer_probed	invariant	WNoBug3RedownProbe
+syncstall	sender_unpunished_core	pass	
+syncstall	stale_tip_unsuppressed	pass	
+syncstall	timeout_decay_async	invariant	WNoVsTimeoutDecay
+torcontrol	async_pops	invariant	AsyncNeverPopsHandlerInv
+torcontrol	async_pops_core	pass	
+torcontrol	async_reply_skipped	invariant	WNoAsyncSkipped
+torcontrol	auth_negotiation	pass	
+torcontrol	backoff_capped	invariant	WNoBackoffCapped
+torcontrol	backoff_grows	pass	
+torcontrol	backoff_reset	invariant	BackoffGrowsOnAuthFailInv
+torcontrol	backoff_uncapped	invariant	BackoffBoundedInv
+torcontrol	backoff_uncapped_core	pass	
+torcontrol	cookie_preferred	invariant	AuthPriorityInv
+torcontrol	cookie_preferred_core	pass	
+torcontrol	cookie_size_limited	pass	
+torcontrol	drains_before_reset	pass	
+torcontrol	dropped_data_on_reset	invariant	NoDroppedDataOnResetInv
+torcontrol	dropped_data_reset_core	pass	
+torcontrol	error_disconnects	pass	
+torcontrol	hash_unchecked	invariant	SafeCookieAuthInv
+torcontrol	hash_unchecked_core	pass	
+torcontrol	lifo_handlers	invariant	HandlerFIFOInv
+torcontrol	lifo_handlers_core	pass	
+torcontrol	line_limit_hit	invariant	WNoLimitHit
+torcontrol	line_parsing	pass	
+torcontrol	line_parsing_core	pass	
+torcontrol	malformed_key	invariant	NoMalformedKeyInv
+torcontrol	malformed_key_core	pass	
+torcontrol	message_kept	invariant	MessageClearedAfterDispatchInv
+torcontrol	message_kept_core	pass	
+torcontrol	multiline_dispatched	invariant	WNoMultilineDispatch
+torcontrol	no_fallback	invariant	SocksProxyValidInv
+torcontrol	no_fallback_core	pass	
+torcontrol	nonce_unchecked	invariant	SafeCookieAuthInv
+torcontrol	nonce_unchecked_core	pass	
+torcontrol	null_auth	pass	
+torcontrol	octal_misparsed	invariant	ParseValidInv
+torcontrol	octal_misparsed_core	pass	
+torcontrol	onion_kept	invariant	LocalServiceConsistentInv
+torcontrol	onion_kept_core	pass	
+torcontrol	onion_lifecycle	pass	
+torcontrol	onlynet_ignored	invariant	OnlynetRespectedInv
+torcontrol	onlynet_ignored_core	pass	
+torcontrol	optargs_ignored	invariant	ParseValidInv
+torcontrol	optargs_ignored_core	pass	
+torcontrol	oversized_cookie	invariant	NoOversizedCookieInv
+torcontrol	password_auth	pass	
+torcontrol	reconnect_cycle	pass	
+torcontrol	reconnect_cycle_core	pass	
+torcontrol	reply_block_parsed	pass	
+torcontrol	reply_desync	invariant	NoDataReplyDesyncInv
+torcontrol	reply_desync_core	pass	
+torcontrol	reply_framing	pass	
+torcontrol	reply_framing_core	pass	
+torcontrol	reset_reply_stalls	temporal	
+torcontrol	retried_with_pow	invariant	WNoPowRetried
+torcontrol	retry_missing	invariant	PowRetryInv
+torcontrol	retry_missing_core	pass	
+torcontrol	returned_key_persisted	pass	
+torcontrol	safecookie_auth	pass	
+torcontrol	safecookie_auth_live	pass	
+torcontrol	safecookie_authed	invariant	WNoSafeCookieAuthed
+torcontrol	sentinel_key_persisted	invariant	NoPersistNewKeyInv
+torcontrol	service_persisted	invariant	WNoServicePersisted
+torcontrol	socks_configured	invariant	WNoSocksConfigured
+torcontrol	socks_no_fallback_stalls	temporal	
+torcontrol	socks_setup	pass	
+torcontrol	socks_setup_core	pass	
+torcontrol	socks_setup_live	pass	
+torcontrol	state_kept	invariant	DisconnectClearsStateInv
+torcontrol	state_kept_core	pass	
+torcontrol	unbounded_lines	invariant	ReplyBoundedInv
+torcontrol	unbounded_lines_core	pass	
+torcontrol	wait_reset_live	pass	
+torcontrol	zombie_conn_stalls	temporal	
+torcontrol	zombie_connection	invariant	NoZombieOnErrorInv
+transportconn	downgrade_after_v2	invariant	NoDowngradeAfterV2Handshake
+transportconn	downgrade_v2_core	pass	
+transportconn	drop_proxy_core	pass	
+transportconn	drop_proxy_override	invariant	ReconnectPreservesConnTypeAndProxy
+transportconn	drop_v1_reconn_live	temporal	
+transportconn	ignore_recv_core	pass	
+transportconn	ignore_recv_empty	invariant	NoDowngradeAfterAnyRecv
+transportconn	lose_conn_type	invariant	ReconnectPreservesConnTypeAndProxy
+transportconn	lose_type_core	pass	
+transportconn	net_inactive_core	pass	
+transportconn	net_off_reconn_core	pass	
+transportconn	open_when_inactive	invariant	NoReconnectWhenNetworkInactive
+transportconn	reaches_v1_handshake	invariant	WNoV1BlockProxyHandshake
+transportconn	reaches_v2_handshake	invariant	WNoV2FullProxyHandshake
+transportconn	reconn_stays_v2_live	temporal	
+transportconn	reconn_when_inactive	invariant	NoReconnectWhenNetworkInactive
+transportconn	v1_reconn_core	pass	
+transportconn	v1_reconn_full	pass	
+transportconn	v1_reconn_live	pass	
+transportconn	v1_reconn_loop	invariant	NoV1ReconnectLoop
+transportconn	v2_direct_core	pass	
+transportconn	v2_direct_full	pass	
+transportconn	v2_direct_live	pass	
+txdownload	adversary_and_honest	pass	
+txdownload	ann_ret_cal	invariant	WTargetIn
+txdownload	announce_uncapped	invariant	PerPeerAnnCap
+txdownload	announce_uncapped_core	pass	
+txdownload	announcement_cap_drop	invariant	WNoCapDrop
+txdownload	bloom_evict_redownload	invariant	WBloomEvictRedownload
+txdownload	bloom_fp_stall	invariant	WBloomFPOrphanStall
+txdownload	bloom_fp_suppress	invariant	WBloomFPSuppress
+txdownload	cpfp	pass	
+txdownload	cpfp_block_kept	pass	
+txdownload	cpfp_block_redownload	invariant	WRedownload
+txdownload	cpfp_bloom_evict	pass	
+txdownload	cpfp_intent	pass	
+txdownload	cpfp_late_announcer	invariant	NotStuck
+txdownload	cpfp_marked	invariant	WMarked
+txdownload	cpfp_marked_core	invariant	WMarked
+txdownload	cpfp_parent	invariant	WParentIn
+txdownload	cpfp_parent_core	invariant	WParentIn
+txdownload	cpfp_parents_adv	pass	
+txdownload	cpfp_parents_core	pass	
+txdownload	cpfp_parents_h	pass	
+txdownload	cpfp_parents_stall	invariant	WPkgStall
+txdownload	cpfp_prefboth	pass	
+txdownload	cpfp_prefhonest	pass	
+txdownload	cpfp_prefnone	pass	
+txdownload	cpfp_quiet	invariant	WQuiet
+txdownload	cpfp_reconsidered	invariant	WRecon
+txdownload	cpfp_reconsidered_core	invariant	WRecon
+txdownload	cpfp_target	invariant	WTargetIn
+txdownload	cpfp_txid_intent	pass	
+txdownload	cpfp_txid_parent	invariant	WParentIn
+txdownload	cpfp_txid_stuck	invariant	NotStuck
+txdownload	disconnect_leaks	invariant	DisconnectFreesAll
+txdownload	disconnect_leaks_core	pass	
+txdownload	extra_compact_cal	invariant	WTargetIn
+txdownload	malleate	pass	
+txdownload	malleate_block	pass	
+txdownload	malleate_bloom_block	pass	
+txdownload	malleate_bloom_evict	pass	
+txdownload	malleate_bloom_fp	pass	
+txdownload	malleate_disconnect	invariant	WDisconnected
+txdownload	malleate_disconnect_core	invariant	WDisconnected
+txdownload	malleate_forget_done	pass	
+txdownload	malleate_honest_expired	invariant	WExpiredH
+txdownload	malleate_intent	pass	
+txdownload	malleate_intent_core	pass	
+txdownload	malleate_live	pass	
+txdownload	malleate_live_forget	temporal	
+txdownload	malleate_live_prefboth	pass	
+txdownload	malleate_live_prefhonest	pass	
+txdownload	malleate_live_prefnone	pass	
+txdownload	malleate_live_unbounded	pass	
+txdownload	malleate_no_validity	invariant	NoInvalid
+txdownload	malleate_nonexclusive	invariant	OneRequest
+txdownload	malleate_prefboth	pass	
+txdownload	malleate_prefhonest	pass	
+txdownload	malleate_prefnone	pass	
+txdownload	malleate_quiet	invariant	WQuiet
+txdownload	malleate_redownload	invariant	WRedownload
+txdownload	malleate_redownload_core	invariant	WRedownload
+txdownload	malleate_reject_announce	invariant	WRejectThenAnn
+txdownload	malleate_rejected	invariant	WRejected
+txdownload	malleate_rejected_core	invariant	WRejected
+txdownload	malleate_safety	pass	
+txdownload	malleate_target	invariant	WTargetIn
+txdownload	malleate_target_core	invariant	WTargetIn
+txdownload	malleate_txid	pass	
+txdownload	malleate_txid_intent	pass	
+txdownload	malleate_txid_target	invariant	WTargetIn
+txdownload	malleate_unbounded	pass	
+txdownload	marked_shared	invariant	WMarkedShared
+txdownload	marked_shared_core	invariant	WMarkedShared
+txdownload	no_nonpref_delay	pass	
+txdownload	no_overload_delay	pass	
+txdownload	no_txid_delay	pass	
+txdownload	nonpref_adversary	pass	
+txdownload	nonpref_adversary_core	pass	
+txdownload	orphan_announcer_kept	pass	
+txdownload	orphan_blk_core	pass	
+txdownload	orphan_block_kept	pass	
+txdownload	orphan_block_unmarked	invariant	NotStuck
+txdownload	orphan_bloom_evict	pass	
+txdownload	orphan_erased	invariant	WBlockErased
+txdownload	orphan_erased_core	invariant	WBlockErased
+txdownload	orphan_forget_completed	invariant	WNotFoundShared
+txdownload	orphan_hdisc_core	invariant	WHDisconnected
+txdownload	orphan_intent	pass	
+txdownload	orphan_intent_core	pass	
+txdownload	orphan_kept_query	invariant	NotStuck
+txdownload	orphan_live_block	pass	
+txdownload	orphan_live_kept	pass	
+txdownload	orphan_live_prefboth	pass	
+txdownload	orphan_live_prefhonest	pass	
+txdownload	orphan_live_prefnone	pass	
+txdownload	orphan_live_stuck	temporal	
+txdownload	orphan_mark_lost	invariant	WLostMark
+txdownload	orphan_marked	invariant	WMarked
+txdownload	orphan_mid_kept	pass	
+txdownload	orphan_mid_moves	pass	
+txdownload	orphan_mid_stuck	invariant	NotStuck
+txdownload	orphan_notfound_shared	invariant	WNotFoundShared
+txdownload	orphan_quiet	pass	
+txdownload	orphan_recon_accepted	invariant	WReconAccepted
+txdownload	orphan_shared	invariant	WSharedOrphan
+txdownload	orphan_shared_core	invariant	WSharedOrphan
+txdownload	orphan_small_kept	pass	
+txdownload	orphan_small_moves	pass	
+txdownload	orphan_small_prefboth	pass	
+txdownload	orphan_small_prefhonest	pass	
+txdownload	orphan_small_prefnone	pass	
+txdownload	orphan_small_query	invariant	NotStuck
+txdownload	orphan_small_stuck	invariant	NotStuck
+txdownload	orphan_small_unkept	invariant	NotStuck
+txdownload	orphan_small_unmoved	invariant	NotStuck
+txdownload	orphan_stored	invariant	WOrphan
+txdownload	orphan_stuck	invariant	NotStuck
+txdownload	orphan_stuck_any	invariant	NotStuckAny
+txdownload	orphan_target	invariant	WTargetIn
+txdownload	orphan_target_core	invariant	WTargetIn
+txdownload	orphan_target_prefboth	invariant	WTargetIn
+txdownload	orphan_target_prefhonest	invariant	WTargetIn
+txdownload	orphan_target_prefnone	invariant	WTargetIn
+txdownload	orphan_txid_intent	pass	
+txdownload	orphan_txid_kept	invariant	NotStuck
+txdownload	orphan_txid_nowtxid_core	invariant	WOrphNoWtxidDelay
+txdownload	orphan_txid_query	invariant	NotStuck
+txdownload	orphan_txid_small	invariant	NotStuck
+txdownload	orphan_txid_stuck	invariant	NotStuck
+txdownload	orphan_txid_target	invariant	WTargetIn
+txdownload	orphan_txid_unkept	invariant	NotStuck
+txdownload	orphan_unsol_nf_core	invariant	WUnsolicitedNF
+txdownload	overload_bypass	invariant	WNoOverloadBypass
+txdownload	parents_adv_core	pass	
+txdownload	parents_blk_core	pass	
+txdownload	parents_cap_core	pass	
+txdownload	parents_cap_h	pass	
+txdownload	parents_core	pass	
+txdownload	parents_cost_cal	pass	
+txdownload	parents_cost_one	pass	
+txdownload	parents_filter_core	invariant	WTwoReconParents
+txdownload	parents_filter_h	invariant	WTwoReconParents
+txdownload	parents_first_cal	pass	
+txdownload	parents_first_only	pass	
+txdownload	parents_fp1_core	pass	
+txdownload	parents_kept	pass	
+txdownload	relay_perm_core	pass	
+txdownload	siblings_adv_core	pass	
+txdownload	siblings_blk_core	pass	
+txdownload	siblings_core	pass	
+txdownload	siblings_kept	pass	
+txdownload	stripped	pass	
+txdownload	stripped_core	invariant	WTargetIn
+txdownload	stripped_cpfp	pass	
+txdownload	stripped_cpfp_core	invariant	WTargetIn
+txdownload	stripped_cpfp_fall	invariant	NotStuck
+txdownload	stripped_cpfp_fall_core	invariant	WTargetIn
+txdownload	stripped_txid	pass	
+txdownload	stripped_txid_core	invariant	WTargetIn
+txdownload	sybil_delay	invariant	WNoSybilDelay
+txdownload	twins_adv_core	pass	
+txdownload	twins_core	pass	
+txdownload	twins_local_core	pass	
+txdownload	two_adv_totshort_core	pass	
+txdownload	two_adversaries	pass	
+txdownload	two_adversaries_core	pass	
+txdownload	txid_mark_lost	invariant	WLostMark
+txdownload	txid_only_adversary	pass	
+txdownload	txid_reject	invariant	NotStuck
+txdownload	txid_reject_core	invariant	WRejectThenAnn
+txgraph	abort_dirties_core	pass	
+txgraph	abort_dirties_main	invariant	MainDiagIdempotentInv
+txgraph	abort_keeps_core	pass	
+txgraph	abort_keeps_staging	invariant	AbortRestoresMainInv
+txgraph	block_builder	pass	
+txgraph	block_builder_core	pass	
+txgraph	builder_completes	invariant	WNoBBComplete
+txgraph	builder_inits_skipped	pass	
+txgraph	builder_keeps_cluster	invariant	BBSkipExcludesClusterInv
+txgraph	builder_keeps_core	pass	
+txgraph	builder_skips_cluster	invariant	WNoBBSkipCluster
+txgraph	builder_skips_uninit	invariant	BBSkipExcludesClusterInv
+txgraph	chunks_reversed	invariant	ChunksMonotoneFeerateInv
+txgraph	chunks_reversed_core	pass	
+txgraph	commit_discards_core	pass	
+txgraph	commit_discards_staging	invariant	CommitAppliesStagingInv
+txgraph	count_distinct_nodedup	invariant	CountDistinctExactInv
+txgraph	count_nodedup_core	pass	
+txgraph	cpfp_merges_chunk	invariant	WNoCpfpMergedChunk
+txgraph	dag_operations	pass	
+txgraph	dag_operations_core	pass	
+txgraph	dag_refines_ref	pass	
+txgraph	deps_before_removal	pass	
+txgraph	diag_cmp_core	pass	
+txgraph	diag_keeps_dirty	invariant	MainDirtyClearedByDiagInv
+txgraph	diag_skips_main	invariant	MainDirtyClearedByDiagInv
+txgraph	diag_skips_staging	invariant	StgDirtyClearedByDiagInv
+txgraph	dowork_always_done	invariant	DoWorkConvergesInv
+txgraph	dowork_done_core	pass	
+txgraph	dowork_main_staging	invariant	WNoDoWorkBoth
+txgraph	fallback_tiebreak_core	pass	
+txgraph	feerate_edge_cases	pass	
+txgraph	feerate_edge_core	pass	
+txgraph	keeps_dirty_core	pass	
+txgraph	lazy_reorder	pass	
+txgraph	lazy_reorder_core	pass	
+txgraph	lazy_reorder_drops	invariant	WNoLazyReorderDrop
+txgraph	multi_chunk_cluster	invariant	WNoMultiChunkCluster
+txgraph	negative_fee_tx	invariant	WNoNegativeFeeTx
+txgraph	not_isolated_core	pass	
+txgraph	over_count_limit	invariant	WNoOverByCount
+txgraph	over_size_limit	invariant	WNoOverBySize
+txgraph	oversize_count_core	pass	
+txgraph	oversize_ignores_count	invariant	OversizedExactInv
+txgraph	oversize_ignores_size	invariant	OversizedExactInv
+txgraph	oversize_size_core	pass	
+txgraph	oversize_trim	pass	
+txgraph	oversize_trim_core	pass	
+txgraph	partial_dowork_core	pass	
+txgraph	partial_dowork_drains	invariant	PartialDrainProgressInv
+txgraph	partial_drain_diag	invariant	WNoPartialDrainThenDiag
+txgraph	rbf_zero_mainwork	invariant	WNoSecondRbfZeroMainWork
+txgraph	ref_destroyed_staging	invariant	WNoRefDestroyInStg
+txgraph	relinearize	pass	
+txgraph	relinearize_core	pass	
+txgraph	reorder	pass	
+txgraph	reorder_core	pass	
+txgraph	setfee_main_core	pass	
+txgraph	setfee_main_only	invariant	SetFeeSyncInv
+txgraph	size_tiebreak_core	pass	
+txgraph	skips_main_core	pass	
+txgraph	skips_staging_core	pass	
+txgraph	staging	pass	
+txgraph	staging_aborted	invariant	WNoStagingAbort
+txgraph	staging_committed	invariant	WNoStagingCommit
+txgraph	staging_core	pass	
+txgraph	staging_diagrams	invariant	WNoStagingDiag
+txgraph	staging_not_isolated	invariant	StagingIsolationInv
+txgraph	staging_refines_ref	pass	
+txgraph	staging_with_work	pass	
+txgraph	trim_cycle	pass	
+txgraph	trim_cycle_core	pass	
+txgraph	trim_does_nothing	invariant	TrimClearsOversizedInv
+txgraph	trim_in_staging	invariant	WNoTrimInStaging
+txgraph	trim_noop_core	pass	
+txgraph	trim_refines_ref	pass	
+txgraph	trim_removes_tx	invariant	WNoTrimRemoved
+txgraph	trim_skips_core	pass	
+txgraph	trim_skips_descendants	invariant	OversizedExactInv
+txgraph	unlink_clears_oversize	pass	
+txgraph	worst_not_reversed	invariant	WorstChunkMatchesLastInv
+txgraph	worst_unreversed_core	pass	
+txgraph	wrong_fallback_tiebreak	invariant	CompareMainTotalOrderInv
+txgraph	wrong_size_tiebreak	invariant	CompareMainTotalOrderInv
+txindex	collision_resolved	invariant	WNoPrefixCollisionResolved
+txindex	duplicate_tx_reorg	invariant	WNoDuplicateTxReorg
+txindex	fork_n5	pass	
+txindex	fork_n5_core	pass	
+txindex	fork_n7	pass	
+txindex	indexes_genesis	invariant	GenesisNeverIndexed
+txindex	indexes_genesis_core	pass	
+txindex	legacy_fallback_hit	invariant	WNoLegacyFallback
+txindex	legacy_locator_core	pass	
+txindex	legacy_locator_first	invariant	UnsyncedMatchesDbBest
+txindex	legacy_prec_fixed_core	pass	
+txindex	legacy_precedence_fixed	pass	
+txindex	legacy_upgrade	invariant	ActiveTxsFoundInActive
+txindex	legacy_upgrade_core	pass	
+txindex	live_legacy_upgrade	pass	
+txindex	live_sync_n5	pass	
+txindex	no_legacy_fallback	invariant	LegacyUpgradePreservesLookup
+txindex	no_legacy_fb_core	pass	
+txindex	non_idempotent_core	pass	
+txindex	non_idempotent_write	invariant	SeqHashBijection
+txindex	prefix_collision	pass	
+txindex	refines_reference	pass	
+txindex	stale_v2_over_legacy	invariant	WNoStaleV2BeatsActiveLegacy
+txindex	stall_legacy_live	temporal	
+txindex	stall_sync_live	temporal	
+txindex	unflushed_commit	invariant	CommittedWithinFlushedHeight
+txindex	unflushed_commit_core	pass	
+txindex	unsorted_candidates	invariant	ActiveTxsFoundInActive
+txindex	unsorted_candidates_core	pass	
+txindex	unverified_txid	invariant	PrefixCollisionSound
+txorphanage	alike_orphans	pass	
+txorphanage	batch_eviction	invariant	WNoBatchEviction
+txorphanage	beyond_latency_cap	invariant	LatShareOK
+txorphanage	eviction	invariant	WNoEviction
+txorphanage	eviction_batch	pass	
+txorphanage	eviction_four_peers	pass	
+txorphanage	eviction_g3r1	pass	
+txorphanage	eviction_g4r2	pass	
+txorphanage	eviction_shared_parent	pass	
+txorphanage	first_peer_eviction	invariant	ProtectedKept
+txorphanage	full_share_all	invariant	TrimHasCandidate
+txorphanage	grouped_handover	invariant	OneReadyHolder
+txorphanage	max_weight_core	pass	
+txorphanage	max_weight_orphan	pass	
+txorphanage	multi_peer_eviction	invariant	WNoMultiPeerEviction
+txorphanage	oversized_accepted	invariant	StandardWeightOnly
+txorphanage	own_outputs	pass	
+txorphanage	own_outputs_core	pass	
+txorphanage	own_parents	pass	
+txorphanage	own_parents_wide	pass	
+txorphanage	real_latency	skip	
+txorphanage	real_limits	skip	
+txorphanage	reconsider_eviction	invariant	WNoReconEviction
+txorphanage	refines_reference	pass	
+txorphanage	refines_reference_marks	pass	
+txorphanage	shared_eviction	invariant	WNoSharedEviction
+txorphanage	shared_parents	pass	
+txorphanage	two_outputs	pass	
+txorphanage	untrimmed	invariant	WithinLimits
+txorphanage	whole_group_eviction	invariant	GroupingExact
+txospenderindex	collision_skipped	invariant	WNoHashCollisionSkip
+txospenderindex	fork_n5_core	pass	
+txospenderindex	fork_n5_fixed	pass	
+txospenderindex	fork_n5_norestart	pass	
+txospenderindex	fork_n7_norestart	pass	
+txospenderindex	fork_no_restart	pass	
+txospenderindex	hash_collision	pass	
+txospenderindex	indexes_coinbase	invariant	CoinbaseNeverIndexed
+txospenderindex	indexes_coinbase_core	pass	
+txospenderindex	intra_block_spend	invariant	WNoIntraBlockSpend
+txospenderindex	live_sync_fixed	pass	
+txospenderindex	live_sync_n5	pass	
+txospenderindex	refines_reference	pass	
+txospenderindex	reorg_erases_spend	invariant	WNoReorgErase
+txospenderindex	restart_fixed_core	pass	
+txospenderindex	restart_resync	invariant	WNoRestartResync
+txospenderindex	restart_stale_spender	invariant	UnspentNeverHasSpender
+txospenderindex	stale_spender_witness	invariant	WNoStaleSpenderLeak
+txospenderindex	stall_init_live	temporal	
+txospenderindex	stall_sync_live	temporal	
+txospenderindex	unflushed_commit	invariant	CommittedWithinFlushedHeight
+txospenderindex	unflushed_commit_core	pass	
+txospenderindex	unremoved_on_reorg	invariant	ActiveSpenderMatchesChain
+txospenderindex	unremoved_on_reorg_core	pass	
+txospenderindex	unverified_prevout	invariant	UnspentNeverHasSpender
+txrelay	adversary_block_tx	invariant	WNoAdvBlockTx
+txrelay	adversary_gets_tx	invariant	WNoAdvTx
+txrelay	adversary_notfound	invariant	WNoAdvNotfound
+txrelay	ann_ret_cal	pass	
+txrelay	delay_adversary_g3	pass	
+txrelay	delay_adversary_g5	pass	
+txrelay	delay_hub_inbound	pass	
+txrelay	delay_hub_outbound	pass	
+txrelay	delay_inbound_adversary	pass	
+txrelay	delay_line	pass	
+txrelay	delay_line_noban	pass	
+txrelay	delay_two_adversaries	pass	
+txrelay	delivery_fresh_peer	pass	
+txrelay	delivery_line	pass	
+txrelay	delivery_line_noban	pass	
+txrelay	delivery_line_orphan	pass	
+txrelay	delivery_never_expires	temporal	
+txrelay	delivery_no_rebroadcast	temporal	
+txrelay	delivery_no_reconsider	temporal	
+txrelay	delivery_one_adversary	pass	
+txrelay	dos_paths	pass	
+txrelay	dos_paths_core	pass	
+txrelay	feefilter_ignored	invariant	NoFee
+txrelay	feefilter_unpaced	pass	
+txrelay	fresh_peer_misses	invariant	WNoMiss
+txrelay	hub_inbound_adversary	pass	
+txrelay	inbound_adversary_noban	pass	
+txrelay	inv_flush_unbounded	pass	
+txrelay	inv_unfiltered	invariant	InvOnce
+txrelay	inv_unfiltered_core	pass	
+txrelay	invalid_rejected	invariant	WNoReject
+txrelay	invalid_relayed	invariant	NoInvalidRelay
+txrelay	invalid_relayed_core	pass	
+txrelay	known_filter_off	pass	
+txrelay	line	pass	
+txrelay	line_adversary	pass	
+txrelay	line_adversary_core	pass	
+txrelay	line_adversary_noban	pass	
+txrelay	line_adversary_orphan	pass	
+txrelay	line_core	pass	
+txrelay	line_feefilter	pass	
+txrelay	line_inbound_adversary	pass	
+txrelay	line_invalid	pass	
+txrelay	line_invalid_core	pass	
+txrelay	line_noban	pass	
+txrelay	line_orphan	pass	
+txrelay	line_orphan_core	pass	
+txrelay	line_two_adversaries	pass	
+txrelay	line_txid_core	pass	
+txrelay	line_txid_relay	pass	
+txrelay	never_expires	invariant	DelayBound
+txrelay	never_expires_core	pass	
+txrelay	no_trickle	pass	
+txrelay	noban_ignored	pass	
+txrelay	notfound_received	invariant	WNoNotfound
+txrelay	orph_ann_cal	pass	
+txrelay	orphan_held	invariant	WNoOrphan
+txrelay	orphan_noban	pass	
+txrelay	orphan_noban_core	pass	
+txrelay	orphan_relayed	invariant	OrphanNotRelayed
+txrelay	orphan_relayed_core	pass	
+txrelay	orphan_resolved	invariant	WNoOrphanResolve
+txrelay	pair	pass	
+txrelay	pair_adv_orphan_core	pass	
+txrelay	pair_adversary_core	pass	
+txrelay	pair_adversary_getdata	pass	
+txrelay	pair_bad_orphan	pass	
+txrelay	pair_bad_orphan_core	pass	
+txrelay	pair_bad_orphan_relayed	invariant	NoInvalidRelay
+txrelay	pair_inbound	pass	
+txrelay	pair_inbound_adversary	pass	
+txrelay	pair_invalid_core	pass	
+txrelay	pair_invalid_relayed	pass	
+txrelay	pair_noban	pass	
+txrelay	pair_orphan_chain	pass	
+txrelay	pair_rej_parent_core	pass	
+txrelay	pair_txid_core	pass	
+txrelay	parallel_requests	invariant	OneInFlight
+txrelay	rebroadcast_noban	pass	
+txrelay	rejected_relayed	pass	
+txrelay	request_expires	invariant	WNoExpire
+txrelay	sender_unknown	invariant	NoEcho
+txrelay	sender_unknown_core	pass	
+txrelay	solo_adversary_getdata	pass	
+txrelay	spy_hears_origin	invariant	WOriginFirst
+txrelay	spy_hears_other	invariant	WOriginNotFirst
+txrelay	triangle	pass	
+txrelay	triangle_core	pass	
+txrelay	triangle_noban	pass	
+txrelay	triangle_orphan	pass	
+txrelay	triangle_rebroadcast	pass	
+txrelay	triangle_spy	pass	
+txrelay	trickle_delayed	invariant	WNoTrickleDelay
+txrelay	tx_delivered	invariant	WNoDeliver
+txrelay	tx_delivered_noban	invariant	WNoDeliver
+txrelay	txid_delay_ignored	pass	
+txrelay	unannounced_served	invariant	NoUnannouncedServe
+txrelay	unannounced_served_core	pass	
+txrequest	any_requested	invariant	RequestOnce
+txrequest	any_requested_core	pass	
+txrequest	back_undemoted	invariant	TimeOK
+txrequest	back_undemoted_core	pass	
+txrequest	beside_completed	invariant	WReqAndCompleted
+txrequest	best_picked	invariant	WPickBest
+txrequest	best_ready	invariant	WBestAndReady
+txrequest	best_undemoted	invariant	OneSelected
+txrequest	best_undemoted_core	pass	
+txrequest	clock_back	pass	
+txrequest	clock_back_core	pass	
+txrequest	completed_kept	invariant	NoOnlyCompleted
+txrequest	completed_kept_core	pass	
+txrequest	forget_type	pass	
+txrequest	forget_type_all_core	pass	
+txrequest	forget_type_core	pass	
+txrequest	forget_type_live	pass	
+txrequest	hash_requested	invariant	WRequested
+txrequest	no_reselect	invariant	SelectedIfSelectable
+txrequest	no_reselect_core	pass	
+txrequest	no_reselect_live	temporal	
+txrequest	no_swap	invariant	BestIsMax
+txrequest	no_swap_core	pass	
+txrequest	old_uncompleted	invariant	OneSelected
+txrequest	old_uncompleted_core	pass	
+txrequest	refines_clock_back	pass	
+txrequest	refines_forget_type	pass	
+txrequest	refines_three_peers	pass	
+txrequest	request_completed	invariant	WCompleted
+txrequest	served_eventually	pass	
+txrequest	three_peers	pass	
+txrequest	three_peers_core	pass	
+txrequest	two_hashes	pass	
+txrequest	two_hashes_core	pass	
+v1transport	bad_more_core	pass	
+v1transport	bad_send_more	invariant	SendMoreExact
+v1transport	no_cksum_check	invariant	RejectConsistent
+v1transport	no_cksum_core	pass	
+v1transport	no_cmd_check	invariant	RejectConsistent
+v1transport	no_cmd_core	pass	
+v1transport	no_magic_check	invariant	ValidHeaderOnlyInData
+v1transport	no_magic_core	pass	
+v1transport	no_reset_core	pass	
+v1transport	no_reset_on_err	invariant	ResetAfterError
+v1transport	no_size_check	invariant	ValidHeaderOnlyInData
+v1transport	no_size_core	pass	
+v1transport	over_consume_chunk	invariant	ConsumptionBound
+v1transport	over_consume_core	pass	
+v1transport	reach_bad_cksum	invariant	W_BadChecksum
+v1transport	reach_bad_cmd	invariant	W_BadCommand
+v1transport	reach_bad_magic	invariant	W_BadMagic
+v1transport	reach_max_len_probe	invariant	W_MaxLenProbe
+v1transport	reach_multi_boundary	invariant	W_MultiMsgBoundary
+v1transport	reach_oversize	invariant	W_Oversize
+v1transport	reach_partial_data	invariant	W_PartialData
+v1transport	reach_partial_hdr	invariant	W_PartialHeader
+v1transport	reach_send_roundtrip	invariant	W_SendRoundtrip
+v1transport	reach_valid_roundtrip	invariant	W_ValidRoundtrip
+v1transport	reach_zero_len	invariant	W_ZeroLenComplete
+v1transport	recv_framing	pass	
+v1transport	send_busy_overwrite	invariant	SendStateConsistent
+v1transport	send_framing	pass	
+v1transport	send_overwrite_core	pass	
+v2transport	reset_fails_late	invariant	NotFailedAfterBytes
+v2transport	v1_fallback_completes	invariant	NotOk1
+v2transport	v1_no_reconnect	temporal	
+v2transport	v1_peer_connects	pass	
+v2transport	v1_responder_rejected	pass	
+v2transport	v1_responder_reset	pass	
+v2transport	v1fallback_after_reset	invariant	NotOk1
+v2transport	v1first_connects	temporal	
+v2transport	v1first_fails	invariant	NotFailed
+v2transport	v1first_fails_late	invariant	NotFailedAfterBytes
+v2transport	v1first_past_key	invariant	NotPastKey
+v2transport	v1first_responder_reset	pass	
+v2transport	v2_early_done	pass	
+v2transport	v2_framing_bad_deliver	pass	
+v2transport	v2_framing_decoy_rekey	pass	
+v2transport	v2_framing_faults	pass	
+v2transport	v2_framing_tamper_ok	pass	
+v2transport	v2_handshake_completes	invariant	NotOk2
+v2transport	v2_message_framing	pass	
+v2transport	v2_peer_connects	pass	
+v2transport	v2_peer_reset	pass	
+v2transport	v2_reset_downgrades	invariant	NoDowngrade
+v2transport	v2_reset_unguarded	invariant	DowngradeOnlyBeforeFirstByte
+v2transport	v2_responder_rejects	pass	
+v2transport	v2_responder_reset	pass	
+v2transport	v2_responder_unguarded	pass	
+v2transport	v2peer_rejects_v2	invariant	NoDowngradeWithoutReset
+validationcache	flag_change	pass	
+validationcache	flag_change_core	pass	
+validationcache	flags_ignored	invariant	FlagsEpochSeparatesScriptCacheInv
+validationcache	flags_ignored_core	pass	
+validationcache	hit_after_wipe	invariant	WNoScriptCacheHitAfterSigWipe
+validationcache	lowfee_scripts	invariant	LowFeeBeforeScriptInv
+validationcache	lowfee_scripts_core	pass	
+validationcache	malleated_reverify	invariant	WNoMalleatedFullReverify
+validationcache	mempool_block	pass	
+validationcache	mempool_block_core	pass	
+validationcache	no_shortcut	invariant	ShortCircuitInv
+validationcache	no_shortcut_core	pass	
+validationcache	pipeline_order_gate	invariant	WNoPipelineOrderGate
+validationcache	refines_flag_change	pass	
+validationcache	refines_reference	pass	
+validationcache	reject_caches	invariant	OnlyAcceptedInScriptCacheInv
+validationcache	reject_caches_core	pass	
+validationcache	scripts_first	invariant	RbfBeforeScriptInv
+validationcache	scripts_first_core	pass	
+validationcache	shortcut_against_eager	invariant	WNoShortCircuitVsEagerSigCache
+validationcache	unerased_cache	invariant	ConnectHitMarksDiscardableInv
+validationcache	unerased_cache_core	pass	
+validationcache	unerased_core_mode_core	pass	
+validationcache	wipe_reexec	invariant	ScriptCacheBeatsSigWipeInv
+validationcache	wipe_reexec_core	pass	
+validationinterface	async_concurrent	pass	
+validationinterface	async_delivered	invariant	WNoAsyncDelivered
+validationinterface	async_live_drain	pass	
+validationinterface	async_quiescent	pass	
+validationinterface	async_rereg_iteration	invariant	AsyncFIFOInv
+validationinterface	async_signals	pass	
+validationinterface	barrier_refines_ref	pass	
+validationinterface	clear_all_noop	invariant	ClearEffectiveInv
+validationinterface	clear_noop_core	pass	
+validationinterface	delivery_after_unreg	invariant	NoDeliveryAfterUnregInv
+validationinterface	dup_delivery_rereg	invariant	NoDuplicateDeliveryInv
+validationinterface	duplicate_register	invariant	MapListConsistentInv
+validationinterface	duplicate_register_core	pass	
+validationinterface	fifo_refines_ref	pass	
+validationinterface	immediate_runner	pass	
+validationinterface	immediate_runner_signals	pass	
+validationinterface	lifo_callback_queue	invariant	AsyncFIFOInv
+validationinterface	lifo_queue_core	pass	
+validationinterface	limit_queue_backpressure	pass	
+validationinterface	limit_queue_barrier	invariant	WNoSyncBarrier
+validationinterface	limitqueue_refines_ref	pass	
+validationinterface	no_refcount_core	pass	
+validationinterface	no_refcount_hold	invariant	SharedLifetimeInv
+validationinterface	queued_function_runs	invariant	WNoCustomFunc
+validationinterface	quiescent_refines_ref	pass	
+validationinterface	reentrant_reg_unreg	pass	
+validationinterface	reentrant_reregister	pass	
+validationinterface	reentrant_unregister	pass	
+validationinterface	rereg_dup_partial	invariant	NoDuplicateDeliveryInv
+validationinterface	shared_sub_destroyed	invariant	WNoSharedDestroyed
+validationinterface	shutdown_flush	pass	
+validationinterface	shutdown_flush_done	invariant	WNoFlushDone
+validationinterface	shutdown_live_flush	pass	
+validationinterface	shutdown_no_flush_stalls	temporal	
+validationinterface	shutdown_refines_ref	pass	
+validationinterface	sync_barrier	pass	
+validationinterface	sync_barrier_reached	invariant	WNoSyncBarrier
+validationinterface	sync_barrier_stalls	temporal	
+validationinterface	sync_signals	pass	
+validationinterface	sync_via_queue	pass	
+validationinterface	sync_without_wait	invariant	SyncBarrierInv
+validationinterface	unreg_refines_ref	pass	
+validationinterface	unreg_still_delivered	pass	
+validationinterface	unregister_all_held	pass	
+validationinterface	unregister_noop	invariant	UnregEffectiveInv
+validationinterface	unregister_noop_core	pass	
+versionbits	active_at_self	invariant	ActiveAtMatchesParent
+versionbits	active_at_self_core	pass	
+versionbits	always_active	pass	
+versionbits	always_active_core	pass	
+versionbits	fork_bip9	pass	
+versionbits	fork_bip9_core	pass	
+versionbits	genesis_split	pass	
+versionbits	genesis_split_core	pass	
+versionbits	ignore_min_act	invariant	MinActRespected
+versionbits	ignore_min_act_core	pass	
+versionbits	never_active	pass	
+versionbits	never_active_core	pass	
+versionbits	period1_buried0	pass	
+versionbits	period1_buried0_core	pass	
+versionbits	reaches_active	invariant	WNoActive
+versionbits	reaches_failed	invariant	WNoFailed
+versionbits	reaches_fork_diverge	invariant	WNoForkDiverge
+versionbits	reaches_min_act_delay	invariant	WNoDelayedMinAct
+versionbits	refines_reference	pass	
+versionbits	speedy_trial	pass	
+versionbits	speedy_trial_core	pass	
+versionbits	stale_cache	invariant	CacheCoherent
+versionbits	stale_cache_core	pass	
+versionbits	timeout_before_lockin	invariant	LockInBeatsTimeout
+versionbits	timeout_first_core	pass	
+walletchain	async_live	pass	
+walletchain	blk_sync_all_core	pass	
+walletchain	crash_stale_best	invariant	WalletMatchesChainWhenSynced
+walletchain	dropped_blk_sig	invariant	WalletMatchesChainWhenSynced
+walletchain	dropped_sig_live	temporal	
+walletchain	full_sync	pass	
+walletchain	mempool_async	pass	
+walletchain	mempool_async_core	pass	
+walletchain	mempool_live	pass	
+walletchain	mempool_sync_core	pass	
+walletchain	no_conflict_core	pass	
+walletchain	no_refresh_mp_core	pass	
+walletchain	no_reload_drn_core	pass	
+walletchain	no_rescan_core	pass	
+walletchain	no_unconf_core	pass	
+walletchain	reload_no_rescan	invariant	WalletMatchesChainWhenSynced
+walletchain	reorg_async	pass	
+walletchain	reorg_async_core	pass	
+walletchain	stale_conflict	invariant	ConflictedConsistentWhenSynced
+walletchain	stalled_drain_live	temporal	
+walletchain	unmarked_conflict	invariant	ConflictedConsistentWhenSynced
+walletchain	witness_async_lag	invariant	WNoAsyncLag
+walletchain	witness_dbl_count	invariant	WNoTransientDoubleCount
+walletchain	witness_disk_lag	invariant	WNoEmptyBlockDiskLag
+walletchain	witness_fork_reorg	invariant	WNoReorgForkSwitch
+walletchain	witness_reload_sync	invariant	WNoReloadMidLag
+walletreorg	abandon_frees_coin	invariant	WNoAbandonRestoresSpendable
+walletreorg	abort_writes	invariant	TxnAtomicity
+walletreorg	abort_writes_core	pass	
+walletreorg	commit_drops	invariant	TxnAtomicity
+walletreorg	commit_drops_core	pass	
+walletreorg	conflict_cleared	invariant	WNoReorgConflictCleared
+walletreorg	conflict_unmarked	invariant	ConflictedConsistent
+walletreorg	conflict_unmarked_core	pass	
+walletreorg	crash_rolls_back	invariant	WNoCrashRollback
+walletreorg	refines_reference	pass	
+walletreorg	reload_leaks	invariant	TxnAtomicity
+walletreorg	reload_leaks_core	pass	
+walletreorg	reorgs_deep_core	pass	
+walletreorg	reorgs_deep_intent	pass	
+walletreorg	reorgs_mixed_intent	pass	
+walletreorg	reorgs_reload	pass	
+walletreorg	reorgs_reload_core	pass	
+walletreorg	reorgs_two_reloads	pass	
+walletreorg	shallow_abandon	invariant	AbandonConsistent
+walletreorg	shallow_abandon_core	pass	
+walletreorg	shallow_conflict	invariant	ConflictedConsistent
+walletreorg	shallow_conflict_core	pass	
+walletreorg	stale_conflict	invariant	ConflictedConsistent
+walletreorg	stale_conflict_core	pass	

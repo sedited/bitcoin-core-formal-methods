@@ -1,0 +1,2 @@
+proved blockencodings.cpp CBlockHeaderAndShortTxIDs::CBlockHeaderAndShortTxIDs CBlockHeaderAndShortTxIDs::FillShortTxIDSelector CBlockHeaderAndShortTxIDs::GetShortID PartiallyDownloadedBlock::InitData PartiallyDownloadedBlock::IsTxAvailable PartiallyDownloadedBlock::FillBlock
+proved blockencodings.h CBlockHeaderAndShortTxIDs::BlockTxCount DifferenceFormatter::Ser DifferenceFormatter::Unser

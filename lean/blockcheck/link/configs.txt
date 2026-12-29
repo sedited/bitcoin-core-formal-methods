@@ -1,0 +1,12 @@
+subsidy link match FUZZ_MODE=subsidy
+mtp link match FUZZ_MODE=mtp
+merkle link match FUZZ_MODE=merkle
+witness_commit link match FUZZ_MODE=witness_commit
+header_check link match FUZZ_MODE=header_check
+contextual_block link match FUZZ_MODE=contextual_block
+subsidy_halving_off cal mismatch FUZZ_MODE=subsidy FUZZ_CAL=halving_offbyone
+mtp_use_tip_time cal mismatch FUZZ_MODE=mtp FUZZ_CAL=mtp_use_tip_time
+merkle_skip_witness cal mismatch FUZZ_MODE=merkle FUZZ_CAL=merkle_skip_witness
+wit_commit_first cal mismatch FUZZ_MODE=witness_commit FUZZ_CAL=wit_commit_first
+hdr_skip_pow_check cal mismatch FUZZ_MODE=header_check FUZZ_CAL=hdr_skip_pow_check
+ctx_ignore_segwit cal mismatch FUZZ_MODE=contextual_block FUZZ_CAL=ctx_ignore_segwit

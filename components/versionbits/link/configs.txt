@@ -1,0 +1,10 @@
+fork_bip9_core link match
+speedy_trial_core link match
+genesis_split_core link match
+period1_buried0_core link match
+always_active_core link match
+never_active_core link match
+active_at_self_core cal mismatch
+stale_cache_core cal mismatch
+ignore_min_act_core cal mismatch
+timeout_first_core cal mismatch

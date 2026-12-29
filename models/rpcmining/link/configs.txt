@@ -1,0 +1,11 @@
+template_rpc_core link match
+prio_rpc_core link match
+submit_rpc_core link match
+cb_adds_delta_core cal mismatch
+ignore_segwit_core cal mismatch
+stale_tip_cache_core cal mismatch
+ignore_prio_sel_core cal mismatch
+keep_delta_mine_core cal mismatch
+proposal_mut_core cal mismatch
+bad_blk_adv_core cal mismatch
+gbt_stale_fix_core cal mismatch

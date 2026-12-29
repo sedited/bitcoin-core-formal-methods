@@ -1,0 +1,56 @@
+name = "blockcheck"
+defaultTargets = ["BlockTypes", "Subsidy", "Mtp", "Merkle", "WitnessCommit", "HeaderCheck", "BlockCheck", "Compose", "BlockCostBounds", "BlockCheckFfi", "blockchecklink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "consensus_ser"
+path = "../../consensus_ser/lean"
+
+[[require]]
+name = "pow_arith"
+path = "../../pow_arith/lean"
+
+[[require]]
+name = "versionbits"
+path = "../../versionbits/lean"
+
+[[require]]
+name = "txcheck"
+path = "../../txcheck/lean"
+
+[[lean_lib]]
+name = "BlockTypes"
+
+[[lean_lib]]
+name = "Subsidy"
+
+[[lean_lib]]
+name = "Mtp"
+
+[[lean_lib]]
+name = "Merkle"
+
+[[lean_lib]]
+name = "WitnessCommit"
+
+[[lean_lib]]
+name = "HeaderCheck"
+
+[[lean_lib]]
+name = "BlockCheck"
+
+[[lean_lib]]
+name = "Compose"
+
+[[lean_lib]]
+name = "BlockCostBounds"
+
+[[lean_lib]]
+name = "BlockCheckFfi"
+
+[[lean_exe]]
+name = "blockchecklink"
+root = "Main"

@@ -1,0 +1,3 @@
+proved crypto/muhash.cpp Num3072::IsOverflow Num3072::FullReduce Num3072::Multiply Num3072::SetToOne Num3072::Divide Num3072::ToBytes MuHash3072::ToNum3072 MuHash3072::Finalize MuHash3072::operator*= MuHash3072::operator/= MuHash3072::Insert MuHash3072::Remove
+linked crypto/muhash.cpp extract3 mul mulnadd3 muln2 muladd3 addnextract2 Num3072Signed::Num3072Signed Num3072Signed::FromNum3072 Num3072Signed::ToNum3072 Num3072Signed::Normalize ComputeDivstepMatrix UpdateDE UpdateFG Num3072::Num3072 Num3072::GetInverse MuHash3072::MuHash3072
+linked crypto/muhash.h Num3072::Num3072 Num3072::SerializationOp MuHash3072::MuHash3072 MuHash3072::SerializationOp

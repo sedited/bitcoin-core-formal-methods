@@ -1,0 +1,15 @@
+wait_tip_calls link match
+wait_fee_calls link match
+wait_fee_mix link match
+wait_submit_calls link match
+wait_chain_t4 link match
+get_checkblock_calls link match
+shutdown_calls link match
+stale_template_core cal mismatch
+interrupt_ignored_core cal mismatch
+old_submit_core cal mismatch
+shutdown_unnotified_core cal mismatch
+wait_tip_calls cal mismatch MINING_LINK_MUT=drop_intrw
+get_checkblock_calls cal mismatch MINING_LINK_MUT=drop_drop
+get_checkblock_calls cal mismatch MINING_LINK_MUT=bad_check
+shutdown_calls cal mismatch MINING_LINK_MUT=drop_shutdown

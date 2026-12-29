@@ -1,0 +1,10 @@
+compact_size link match FUZZ_MODE=compact_size
+varint link match FUZZ_MODE=varint
+tx_ser link match FUZZ_MODE=tx_ser
+block_ser link match FUZZ_MODE=block_ser
+weight link match FUZZ_MODE=weight
+cs_no_range_check cal mismatch FUZZ_MODE=compact_size FUZZ_CAL=no_range_check
+varint_wrong_mode cal mismatch FUZZ_MODE=varint FUZZ_CAL=varint_wrong_mode
+tx_no_reject_empty cal mismatch FUZZ_MODE=tx_ser FUZZ_CAL=tx_no_reject_empty
+block_force_nowit cal mismatch FUZZ_MODE=block_ser FUZZ_CAL=block_force_nowit
+weight_no_scale cal mismatch FUZZ_MODE=weight FUZZ_CAL=weight_no_scale

@@ -1,0 +1,6 @@
+pmt_build_extract link match FUZZ_MODE=pmt_build_extract
+pmt_wire link match FUZZ_MODE=pmt_wire
+block_wire link match FUZZ_MODE=merkleblock_wire
+pmt_msb_bitpack cal mismatch FUZZ_MODE=pmt_wire FUZZ_CAL=msb_bitpack
+pmt_invert_match cal mismatch FUZZ_MODE=pmt_build_extract FUZZ_CAL=pmt_invert_match
+mb_drop_nonce cal mismatch FUZZ_MODE=merkleblock_wire FUZZ_CAL=mb_drop_nonce

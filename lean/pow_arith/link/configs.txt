@@ -1,0 +1,10 @@
+compact link match FUZZ_MODE=compact
+next_work link match FUZZ_MODE=next_work
+verify_pow link match FUZZ_MODE=check_pow
+permitted_diff link match FUZZ_MODE=permitted_diff
+block_proof link match FUZZ_MODE=block_proof
+ignore_bip94 cal mismatch FUZZ_MODE=next_work CAL_MUTANT=ignore_bip94
+compact_ignore_neg cal mismatch FUZZ_MODE=compact CAL_MUTANT=compact_ignore_neg
+pow_skip_limit cal mismatch FUZZ_MODE=check_pow CAL_MUTANT=check_pow_skip_limit
+diff_ignore_mindiff cal mismatch FUZZ_MODE=permitted_diff CAL_MUTANT=permitted_diff_ignore_mindiff
+block_proof_no_plus_one cal mismatch FUZZ_MODE=block_proof CAL_MUTANT=block_proof_no_plus_one

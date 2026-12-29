@@ -1,0 +1,12 @@
+hkdf link match FUZZ_MODE=hkdf
+aead link match FUZZ_MODE=aead
+fs_aead link match FUZZ_MODE=fs_aead
+bip324 link match FUZZ_MODE=bip324 FUZZ_LINK_SECS=30
+bip324_hdr link match FUZZ_MODE=bip324_hdr FUZZ_LINK_SECS=30
+bip324_len link match FUZZ_MODE=bip324_len FUZZ_LINK_SECS=45
+rekey_off_by_one cal mismatch FUZZ_MODE=fs_aead CAL_MUTANT=rekey_off_by_one
+hkdf_empty_salt cal mismatch FUZZ_MODE=hkdf CAL_MUTANT=hkdf_empty_salt
+aead_empty_aad cal mismatch FUZZ_MODE=aead CAL_MUTANT=aead_empty_aad
+bip324_flip_initiator cal mismatch FUZZ_MODE=bip324 CAL_MUTANT=bip324_flip_initiator
+bip324_hdr_drop_ignore cal mismatch FUZZ_MODE=bip324_hdr CAL_MUTANT=bip324_hdr_drop_ignore_bit
+bip324_len_trunc_16bit cal mismatch FUZZ_MODE=bip324_len CAL_MUTANT=bip324_len_trunc_16bit

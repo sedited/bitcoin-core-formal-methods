@@ -1,0 +1,62 @@
+name = "script"
+defaultTargets = ["Ripemd160Sha1", "ScriptNum", "Timelock", "SigHash", "Secp256k1", "Verify", "Cost", "ScriptCost", "BlockBounds", "Ffi", "SigOps", "SigCache", "Solver", "Sign", "Descriptor", "SerCompose", "scriptlink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "consensus_ser"
+path = "../../consensus_ser/lean"
+
+[[lean_lib]]
+name = "Ripemd160Sha1"
+
+[[lean_lib]]
+name = "ScriptNum"
+
+[[lean_lib]]
+name = "Timelock"
+
+[[lean_lib]]
+name = "SigHash"
+
+[[lean_lib]]
+name = "Secp256k1"
+
+[[lean_lib]]
+name = "Verify"
+
+[[lean_lib]]
+name = "Cost"
+
+[[lean_lib]]
+name = "ScriptCost"
+
+[[lean_lib]]
+name = "BlockBounds"
+
+[[lean_lib]]
+name = "Ffi"
+
+[[lean_lib]]
+name = "SigOps"
+
+[[lean_lib]]
+name = "SigCache"
+
+[[lean_lib]]
+name = "Solver"
+
+[[lean_lib]]
+name = "Sign"
+
+[[lean_lib]]
+name = "Descriptor"
+
+[[lean_lib]]
+name = "SerCompose"
+
+[[lean_exe]]
+name = "scriptlink"
+root = "Main"

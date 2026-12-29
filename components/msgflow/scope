@@ -1,0 +1,2 @@
+linked net.cpp CConnman::SocketHandlerConnected CConnman::GenerateWaitSockets CConnman::SocketSendData CConnman::PushMessage CConnman::InactivityCheck CNode::ReceiveMsgBytes CNode::MarkReceivedMsgsForProcessing CNode::PollMessage
+linked net_processing.cpp PeerManagerImpl::ProcessMessage PeerManagerImpl::ProcessMessages PeerManagerImpl::SendMessages PeerManagerImpl::ProcessGetData

@@ -1,0 +1,6 @@
+linked node/blockstorage.cpp ImportBlocks BlockManager::BlockManager BlockManager::UpdateBlockInfo BlockTreeDB::WriteReindexing BlockTreeDB::ReadReindexing BlockTreeDB::ReadBlockFileInfo BlockManager::LoadBlockIndex BlockManager::LoadBlockIndexDB BlockManager::WriteBlockIndexDB BlockManager::FindNextBlockPos BlockManager::FlushBlockFile BlockManager::WriteBlock BlockManager::ReadBlock
+linked validation.cpp ChainstateManager::LoadExternalBlockFile ChainstateManager::LoadGenesisBlock ChainstateManager::AcceptBlockHeader ChainstateManager::AcceptBlock ChainstateManager::ReceivedBlockTransactions ChainstateManager::ProcessNewBlock Chainstate::ActivateBestChain Chainstate::ActivateBestChainStep Chainstate::FindMostWorkChain Chainstate::FlushStateToDisk Chainstate::LoadChainTip ChainstateManager::LoadBlockIndex
+linked flatfile.cpp FlatFileSeq::Allocate
+linked util/fs_helpers.cpp AllocateFileRange
+linked streams.h BufferedWriter::~BufferedWriter
+linked node/chainstate.cpp CompleteChainstateInitialization LoadChainstate

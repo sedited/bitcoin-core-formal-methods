@@ -1,0 +1,6 @@
+encode link match FUZZ_MODE=encode
+decode link match FUZZ_MODE=decode
+locate_errors link match FUZZ_MODE=locate_errors
+encode_swap_const cal mismatch FUZZ_MODE=encode FUZZ_CAL=swap_const
+decode_ignore_case cal mismatch FUZZ_MODE=decode FUZZ_CAL=ignore_case
+locate_wrong_limit cal mismatch FUZZ_MODE=locate_errors FUZZ_CAL=wrong_limit

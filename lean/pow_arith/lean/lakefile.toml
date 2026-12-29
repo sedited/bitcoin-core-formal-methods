@@ -1,0 +1,14 @@
+name = "pow_arith"
+defaultTargets = ["PowArith", "powlink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "PowArith"
+globs = ["PowArith", "PowArith.+"]
+
+[[lean_exe]]
+name = "powlink"
+root = "Main"

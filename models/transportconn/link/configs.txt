@@ -1,0 +1,8 @@
+v1_reconn_core link match
+v2_direct_core link match
+net_inactive_core link match
+lose_type_core cal mismatch
+drop_proxy_core cal mismatch
+net_off_reconn_core cal mismatch
+downgrade_v2_core cal mismatch
+ignore_recv_core cal mismatch

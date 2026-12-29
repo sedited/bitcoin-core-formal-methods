@@ -1,0 +1,36 @@
+name = "minisketch"
+defaultTargets = ["GF2", "FalsePositives", "Codec", "Decode", "GF2Proofs", "FalsePositivesProofs", "CodecProofs", "DecodeProofs", "Proofs", "Ffi"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "GF2"
+
+[[lean_lib]]
+name = "FalsePositives"
+
+[[lean_lib]]
+name = "Codec"
+
+[[lean_lib]]
+name = "Decode"
+
+[[lean_lib]]
+name = "GF2Proofs"
+
+[[lean_lib]]
+name = "FalsePositivesProofs"
+
+[[lean_lib]]
+name = "CodecProofs"
+
+[[lean_lib]]
+name = "DecodeProofs"
+
+[[lean_lib]]
+name = "Proofs"
+
+[[lean_lib]]
+name = "Ffi"

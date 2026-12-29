@@ -1,0 +1,4 @@
+proved serialize.h WriteCompactSize ReadCompactSize WriteVarInt ReadVarInt
+proved primitives/transaction.h UnserializeTransaction SerializeTransaction
+proved primitives/block.h CBlockHeader CBlock
+proved consensus/validation.h GetTransactionWeight GetBlockWeight

@@ -1,0 +1,28 @@
+name = "coinselection"
+defaultTargets = ["Types", "BnB", "CoinGrinder", "Knapsack", "Proofs", "Ffi", "coinselectionlink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[lean_lib]]
+name = "Types"
+
+[[lean_lib]]
+name = "BnB"
+
+[[lean_lib]]
+name = "CoinGrinder"
+
+[[lean_lib]]
+name = "Knapsack"
+
+[[lean_lib]]
+name = "Proofs"
+
+[[lean_lib]]
+name = "Ffi"
+
+[[lean_exe]]
+name = "coinselectionlink"
+root = "Main"

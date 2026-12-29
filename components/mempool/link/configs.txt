@@ -1,0 +1,47 @@
+six_reorg_core link match
+six_reorgs_core link match
+six_cluster_core link match
+six_pool_core link match
+six_nonfinal_core link match
+six_prioritise_core link match
+six_reorgs_expiry link match
+six_pool_expiry link match
+nine_reorg_core link match
+nine_reorgs_core link match
+nine_cluster_core link match
+delta_dropped_core cal mismatch
+stale_deps_core cal mismatch
+replaced_kept_core cal mismatch
+six_prioritise_core cal mismatch MEMPOOL_LINK_MUT=noprio
+fee_basic link match
+fee_pool_limit link match
+fee_decay link match
+fee_byte_limit link match
+fee_reorg link match
+fee_prioritise link match
+truc_policy_basic link match
+truc_policy_reorg link match
+no_diagram_core cal mismatch
+trim_best_core cal mismatch
+old_floor_core cal mismatch
+decay_without_block cal mismatch
+byte_trim_best cal mismatch
+bytes_keep_minfee cal mismatch
+bytes_minfee_unchecked cal mismatch
+truc_off_core cal mismatch
+fee_basic cal mismatch MEMPOOL_LINK_MUT=noincr
+fee_decay cal mismatch MEMPOOL_LINK_MUT=nodecay
+fee_byte_limit cal mismatch MEMPOOL_LINK_MUT=notrimbytes
+fee_expiry link match
+expiry_keeps_desc cal mismatch
+truc_policy_cap link match
+truc_cap_off cal mismatch
+fee_removal_reasons link match
+wrong_removal_reason cal mismatch
+truc_pkg_checks link match
+truc_sib_reorg link match
+reorg_cb_bip68 link match
+reorg_bip68_drop link match
+reorg_bip68_valid_lp link match
+reorg_deep_inv_chk link match
+intent_truc_dust_link link match

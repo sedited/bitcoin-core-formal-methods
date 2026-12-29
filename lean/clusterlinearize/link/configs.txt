@@ -1,0 +1,14 @@
+feefrac link match FUZZ_MODE=feefrac
+depgraph link match FUZZ_MODE=depgraph
+chunks link match FUZZ_MODE=chunks
+chunklin link match FUZZ_MODE=chunklin
+postlin link match FUZZ_MODE=postlin
+mergelin link match FUZZ_MODE=mergelin
+linearize link match FUZZ_MODE=linearize
+feefrac_tiebreak cal mismatch FUZZ_MODE=feefrac FUZZ_CAL=feefrac_tiebreak
+depgraph_drop_anc cal mismatch FUZZ_MODE=depgraph FUZZ_CAL=depgraph_drop_anc
+chunks_swap_order cal mismatch FUZZ_MODE=chunks FUZZ_CAL=chunks_swap_order
+chunklin_no_merge cal mismatch FUZZ_MODE=chunklin FUZZ_CAL=chunklin_no_merge
+postlin_noop cal mismatch FUZZ_MODE=postlin FUZZ_CAL=postlin_noop
+mergelin_ignore_l2 cal mismatch FUZZ_MODE=mergelin FUZZ_CAL=mergelin_ignore_l2
+linearize_zero_budget cal mismatch FUZZ_MODE=linearize FUZZ_CAL=linearize_zero_budget

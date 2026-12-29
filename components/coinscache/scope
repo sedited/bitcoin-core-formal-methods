@@ -1,0 +1,3 @@
+linked coins.cpp CCoinsViewCache::PeekCoin CCoinsViewCache::FetchCoinFromBase CCoinsViewCache::FetchCoin CCoinsViewCache::GetCoin CCoinsViewCache::AddCoin CCoinsViewCache::EmplaceCoinInternalDANGER CCoinsViewCache::SpendCoin CCoinsViewCache::AccessCoin CCoinsViewCache::HaveCoin CCoinsViewCache::HaveCoinInCache CCoinsViewCache::BatchWrite CCoinsViewCache::Flush CCoinsViewCache::Sync CCoinsViewCache::Reset CCoinsViewCache::Uncache
+linked coins.h CCoinsCacheEntry::AddFlags CCoinsCacheEntry::SetDirty CCoinsCacheEntry::SetFresh CCoinsCacheEntry::SetClean CoinsViewCacheCursor::NextAndMaybeErase CoinsViewCacheCursor::WillErase CCoinsViewCache::CreateResetGuard
+linked txdb.cpp CCoinsViewDB::GetCoin CCoinsViewDB::PeekCoin

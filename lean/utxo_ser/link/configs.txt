@@ -1,0 +1,8 @@
+amount_comp link match FUZZ_MODE=amount_comp
+script_comp link match FUZZ_MODE=script_comp
+coin_undo link match FUZZ_MODE=coin_undo
+disk_index link match FUZZ_MODE=disk_index
+drop_coinbase_flag cal mismatch FUZZ_MODE=coin_undo CAL_MUTANT=drop_coinbase_flag
+amount_off_by_one cal mismatch FUZZ_MODE=amount_comp CAL_MUTANT=amount_off_by_one
+script_no_special cal mismatch FUZZ_MODE=script_comp CAL_MUTANT=script_no_special
+disk_drop_undo_flag cal mismatch FUZZ_MODE=disk_index CAL_MUTANT=disk_drop_undo_flag

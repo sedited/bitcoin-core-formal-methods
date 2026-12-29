@@ -1,0 +1,14 @@
+option_matrix link match
+per_net_proxy_matrix link match
+dnsseed_on_matrix link match
+onlynet_bypass_core cal mismatch
+feeler_onlynet_core cal mismatch
+proxy_bypass_core cal mismatch
+manual_bypass_core cal mismatch
+leak_proxy_core cal mismatch
+leak_dns0_core cal mismatch
+dnsseed_proxy_core cal mismatch
+subnet_dns_core cal mismatch
+bracket_either_core cal mismatch
+per_net_proxy_all_core cal mismatch
+ignore_listenonion_core cal mismatch

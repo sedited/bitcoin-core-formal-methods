@@ -1,0 +1,14 @@
+name = "psbt"
+defaultTargets = ["Psbt"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "consensus_ser"
+path = "../../consensus_ser/lean"
+
+[[lean_lib]]
+name = "Psbt"
+globs = ["Psbt", "Psbt.+"]

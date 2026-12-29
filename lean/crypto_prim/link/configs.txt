@@ -1,0 +1,9 @@
+sha512 link match FUZZ_MODE=sha512
+hmac_sha256 link match FUZZ_MODE=hmac_sha256
+hmac_sha512 link match FUZZ_MODE=hmac_sha512
+sha3 link match FUZZ_MODE=sha3
+aes256 link match FUZZ_MODE=aes256
+aes256_cbc link match FUZZ_MODE=aes256_cbc
+hmac_truncate_key cal mismatch FUZZ_MODE=hmac_sha256 CAL_MUTANT=hmac_truncate_key
+cbc_skip_pad cal mismatch FUZZ_MODE=aes256_cbc CAL_MUTANT=cbc_skip_pad
+sha3_no_reset cal mismatch FUZZ_MODE=sha3 CAL_MUTANT=sha3_no_reset

@@ -1,0 +1,34 @@
+name = "strencodings"
+defaultTargets = ["ConvertBits", "Base64", "Base32", "Hex", "Parsers", "Address", "SignMessage", "StrEncodingsFfi"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "script"
+path = "../../script/lean"
+
+[[lean_lib]]
+name = "ConvertBits"
+
+[[lean_lib]]
+name = "Base64"
+
+[[lean_lib]]
+name = "Base32"
+
+[[lean_lib]]
+name = "Hex"
+
+[[lean_lib]]
+name = "Parsers"
+
+[[lean_lib]]
+name = "Address"
+
+[[lean_lib]]
+name = "SignMessage"
+
+[[lean_lib]]
+name = "StrEncodingsFfi"

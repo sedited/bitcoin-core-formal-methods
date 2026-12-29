@@ -1,0 +1,26 @@
+name = "merkleblock"
+defaultTargets = ["MerkleBlock", "merkleblocklink"]
+
+[[require]]
+name = "common"
+path = "../../common"
+
+[[require]]
+name = "consensus_ser"
+path = "../../consensus_ser/lean"
+
+[[require]]
+name = "blockcheck"
+path = "../../blockcheck/lean"
+
+[[require]]
+name = "filters"
+path = "../../filters/lean"
+
+[[lean_lib]]
+name = "MerkleBlock"
+globs = ["MerkleBlock", "MerkleBlock.+"]
+
+[[lean_exe]]
+name = "merkleblocklink"
+root = "Main"

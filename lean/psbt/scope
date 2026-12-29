@@ -1,0 +1,4 @@
+proved psbt.h PSBTInput::Serialize PSBTInput::Unserialize PSBTOutput::Serialize PSBTOutput::Unserialize PartiallySignedTransaction::Serialize PartiallySignedTransaction::Unserialize
+proved psbt.cpp PartiallySignedTransaction::Merge PartiallySignedTransaction::ComputeTimeLock PartiallySignedTransaction::GetUniqueID PartiallySignedTransaction::GetVersion PSBTInput::GetUTXO PSBTInput::Merge PSBTInput::HasSignatures PSBTOutput::Merge PSBTInputSigned CountPSBTUnsignedInputs FinalizePSBT FinalizeAndExtractPSBT CombinePSBTs DecodeRawPSBT
+linked psbt.cpp PartiallySignedTransaction::GetUnsignedTx PSBTInputSignedAndVerified
+proved node/psbt.cpp node::AnalyzePSBT

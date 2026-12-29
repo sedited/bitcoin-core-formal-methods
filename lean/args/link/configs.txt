@@ -1,0 +1,8 @@
+config_parse link match FUZZ_MODE=config_parse
+settings_merge link match FUZZ_MODE=settings_merge
+cli_parse link match FUZZ_MODE=cli_parse
+precedence link match FUZZ_MODE=precedence
+config_ignore_network cal mismatch FUZZ_MODE=config_parse CAL_MUTANT=config_ignore_network
+settings_flip_chain cal mismatch FUZZ_MODE=settings_merge CAL_MUTANT=settings_flip_chain
+cli_soft_as_force cal mismatch FUZZ_MODE=cli_parse CAL_MUTANT=cli_soft_as_force
+prec_ignore_rw cal mismatch FUZZ_MODE=precedence CAL_MUTANT=prec_ignore_rw

@@ -1,0 +1,16 @@
+own_parents link match
+own_parents_wide link match
+shared_parents link match
+two_outputs link match
+own_outputs_core link match
+max_weight_core link match
+real_limits link match TXDL_ORPH_TRACES=16 TXDL_ORPH_CALLS=3000 TXDL_ORPH_RUN_BITS=3
+real_limits link match TXDL_ORPH_TRACES=16 TXDL_ORPH_CALLS=3600 TXDL_ORPH_FILL=3200 TXDL_ORPH_RUN_BITS=10
+real_latency link match TXDL_ORPH_TRACES=16 TXDL_ORPH_CALLS=3400 TXDL_ORPH_FILL=3100 TXDL_ORPH_RUN_BITS=10
+own_parents cal mismatch TXDL_ORPH_MUT=glimit
+own_parents_wide cal mismatch TXDL_ORPH_MUT=evictready
+shared_parents cal mismatch TXDL_ORPH_MUT=blockinput
+shared_parents cal mismatch TXDL_ORPH_MUT=childorder
+own_parents cal mismatch TXDL_ORPH_MUT=peerorder
+real_limits cal mismatch TXDL_ORPH_MUT=markpeer TXDL_ORPH_TRACES=1 TXDL_ORPH_CALLS=300 TXDL_ORPH_RUN_BITS=3
+max_weight_core cal mismatch TXDL_ORPH_MUT=maxweight

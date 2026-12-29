@@ -1,0 +1,46 @@
+field link match FUZZ_MODE=field
+scalar link match FUZZ_MODE=scalar
+modinv link match FUZZ_MODE=modinv
+der link match FUZZ_MODE=der
+gtab link match FUZZ_MODE=gtab
+bip340 link match FUZZ_MODE=bip340
+sha256_secp link match FUZZ_MODE=sha256_secp
+sha256_core link match FUZZ_MODE=sha256_core
+group link match FUZZ_MODE=group
+top link match FUZZ_MODE=top
+ecmult link match FUZZ_MODE=ecmult
+coreverify link match FUZZ_MODE=coreverify
+maggen_gen link match FUZZ_MODE=maggen_gen
+maggen_group link match FUZZ_MODE=maggen_group
+maggen_multi link match FUZZ_MODE=maggen_multi
+maggen_musig link match FUZZ_MODE=maggen_musig
+magconst link match FUZZ_MODE=magconst
+sha256d64 link match FUZZ_MODE=sha256d64
+sign_ecdsa link match FUZZ_MODE=sign_ecdsa
+sign_keys link match FUZZ_MODE=sign_keys
+sign_schnorr link match FUZZ_MODE=sign_schnorr
+ser link match FUZZ_MODE=ser
+coresign link match FUZZ_MODE=coresign
+ecdh link match FUZZ_MODE=ecdh
+ell_inv link match FUZZ_MODE=ell_inv
+ell_create link match FUZZ_MODE=ell_create
+ell_xdh link match FUZZ_MODE=ell_xdh
+ell_core link match FUZZ_MODE=ell_core
+taproot link match FUZZ_MODE=taproot
+ignore_verify_mode cal mismatch FUZZ_MODE=scalar CAL_MUTANT=ignore_verify_mode
+field_ignore_verify cal mismatch FUZZ_MODE=field CAL_MUTANT=ignore_verify_mode
+modinv_ignore_verify cal mismatch FUZZ_MODE=modinv CAL_MUTANT=ignore_verify_mode
+group_ignore_verify cal mismatch FUZZ_MODE=group CAL_MUTANT=ignore_verify_mode
+ecmult_ignore_verify cal mismatch FUZZ_MODE=ecmult CAL_MUTANT=ignore_verify_mode
+magconst_ignore_verify cal mismatch FUZZ_MODE=magconst CAL_MUTANT=ignore_verify_mode
+musig_drop_seckey cal mismatch FUZZ_MODE=maggen_musig CAL_MUTANT=musig_drop_seckey
+der_skip_low_s cal mismatch FUZZ_MODE=der CAL_MUTANT=der_skip_low_s
+bip340_drop_msg cal mismatch FUZZ_MODE=bip340 CAL_MUTANT=bip340_drop_msg
+sha256_drop_tweak_root cal mismatch FUZZ_MODE=sha256_core CAL_MUTANT=sha256_drop_tweak_root
+ecdh_force_default_hash cal mismatch FUZZ_MODE=ecdh CAL_MUTANT=ecdh_force_default_hash
+ell_core_flip_initiating cal mismatch FUZZ_MODE=ell_core CAL_MUTANT=ell_core_flip_initiating
+taproot_drop_merkle_root cal mismatch FUZZ_MODE=taproot CAL_MUTANT=taproot_drop_merkle_root
+ecdsa_drop_extra_entropy cal mismatch FUZZ_MODE=sign_ecdsa CAL_MUTANT=ecdsa_drop_extra_entropy
+schnorr_drop_aux cal mismatch FUZZ_MODE=sign_schnorr CAL_MUTANT=schnorr_drop_aux
+top_flip_tweak_parity cal mismatch FUZZ_MODE=top CAL_MUTANT=top_flip_tweak_parity
+coresign_flip_recid cal mismatch FUZZ_MODE=coresign CAL_MUTANT=coresign_flip_recid

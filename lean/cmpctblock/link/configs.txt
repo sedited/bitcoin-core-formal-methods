@@ -1,0 +1,10 @@
+shortid link match FUZZ_MODE=shortid
+make link match FUZZ_MODE=make
+diff link match FUZZ_MODE=diff
+init_fill link match FUZZ_MODE=init_fill
+wire link match FUZZ_MODE=wire
+make_txid_shortid cal mismatch FUZZ_MODE=make FUZZ_CAL=txid_shortid
+shortid_zero_nonce cal mismatch FUZZ_MODE=shortid FUZZ_CAL=shortid_zero_nonce
+diff_no_plus_one cal mismatch FUZZ_MODE=diff FUZZ_CAL=diff_no_plus_one
+init_fill_no_extra cal mismatch FUZZ_MODE=init_fill FUZZ_CAL=init_fill_no_extra
+wire_drop_prefilled cal mismatch FUZZ_MODE=wire FUZZ_CAL=wire_drop_prefilled

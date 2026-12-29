@@ -1,0 +1,16 @@
+proved script/interpreter.cpp CastToBool CheckSignatureEncoding CheckPubKeyEncoding ConditionStack::empty ConditionStack::all_true ConditionStack::push_back ConditionStack::pop_back ConditionStack::toggle_top EvalChecksigPreTapscript EvalChecksigTapscript EvalChecksig EvalScript GenericTransactionSignatureChecker::CheckLockTime GenericTransactionSignatureChecker::CheckSequence SigHashCache::CacheIndex SigHashCache::Load SigHashCache::Store SignatureHashSchnorr ComputeTapleafHash ComputeTaprootMerkleRoot VerifyTaprootCommitment ExecuteWitnessScript VerifyWitnessProgram VerifyScript CountWitnessSigOps IsValidSignatureEncoding
+proved script/script.cpp GetScriptOp CScript::IsPayToScriptHash CScript::IsWitnessProgram CScript::IsPushOnly
+proved script/sigcache.cpp SignatureCache::ComputeEntrySchnorr SignatureCache::ComputeEntryECDSA SignatureCache::Get SignatureCache::Set
+linked script/sigcache.cpp CachingTransactionSignatureChecker::VerifySchnorrSignature CachingTransactionSignatureChecker::VerifyECDSASignature
+proved script/solver.cpp Solver GetScriptForRawPubKey GetScriptForMultisig
+proved addresstype.cpp GetScriptForDestination
+proved script/sign.cpp ProduceSignature SignatureData::MergeSignatureData DataFromTransaction
+proved script/descriptor.cpp DescriptorChecksum
+proved script/script.h CScriptNum::CScriptNum CScriptNum::serialize CScriptNum::set_vch
+linked consensus/tx_verify.cpp GetLegacySigOpCount GetP2SHSigOpCount GetTransactionSigOpCost
+linked script/interpreter.cpp FindAndDelete IsCompressedOrUncompressedPubKey IsCompressedPubKey IsDefinedHashtypeSignature ComputeTapbranchHash IsLowDERSignature GenericTransactionSignatureChecker::VerifyECDSASignature GenericTransactionSignatureChecker::VerifySchnorrSignature GenericTransactionSignatureChecker::CheckECDSASignature GenericTransactionSignatureChecker::CheckSchnorrSignature SignatureHash
+linked script/script.cpp IsOpSuccess CheckMinimalPush CScript::IsPayToAnchor CScript::GetSigOpCount
+linked script/solver.cpp MatchMultiA
+linked script/sign.cpp UpdateInput
+linked script/descriptor.cpp GetDescriptorChecksum Parse
+linked script/script.h CScriptNum::getint CScriptNum::getvch

@@ -1,0 +1,6 @@
+linked txmempool.cpp CTxMemPool::GetTransactionAncestry CTxMemPool::UpdateTransactionsFromBlock CTxMemPool::removeForReorg CTxMemPool::removeForBlock CTxMemPool::removeConflicts CTxMemPool::removeRecursive
+linked node/txorphanage.cpp TxOrphanageImpl::AddTx TxOrphanageImpl::EraseForBlock TxOrphanageImpl::AddChildrenToWorkSet TxOrphanageImpl::GetTxToReconsider TxOrphanageImpl::HaveTxToReconsider TxOrphanageImpl::GetChildrenFromSamePeer TxOrphanageImpl::EraseTx
+linked node/txdownloadman_impl.cpp TxDownloadManagerImpl::BlockConnected TxDownloadManagerImpl::MempoolAcceptedTx TxDownloadManagerImpl::MempoolRejectedTx TxDownloadManagerImpl::Find1P1CPackage TxDownloadManagerImpl::GetTxToReconsider TxDownloadManagerImpl::HaveMoreWork
+linked validation.cpp Chainstate::ActivateBestChain Chainstate::DisconnectTip Chainstate::ConnectTip Chainstate::ActivateBestChainStep Chainstate::MaybeUpdateMempoolForReorg Chainstate::InvalidateBlock MemPoolAccept::PreChecks MemPoolAccept::AcceptSingleTransactionInternal MemPoolAccept::AcceptMultipleTransactionsInternal ProcessNewPackage
+linked validationinterface.cpp ValidationSignals::BlockConnected ValidationSignals::SyncWithValidationInterfaceQueue
+linked policy/truc_policy.cpp SingleTRUCChecks PackageTRUCChecks

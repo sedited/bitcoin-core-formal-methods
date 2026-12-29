@@ -1,0 +1,2 @@
+proved bip324.cpp BIP324Cipher::Encrypt BIP324Cipher::DecryptLength BIP324Cipher::Decrypt
+linked bip324.cpp BIP324Cipher::BIP324Cipher BIP324Cipher::Initialize

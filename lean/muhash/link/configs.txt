@@ -1,0 +1,12 @@
+num_mul link match FUZZ_MODE=num_mul
+num_div link match FUZZ_MODE=num_div
+num_bytes link match FUZZ_MODE=num_bytes
+to_num3072 link match FUZZ_MODE=to_num3072
+ops link match FUZZ_MODE=muhash_ops
+serialize link match FUZZ_MODE=muhash_ser
+ops_remove_as_insert cal mismatch FUZZ_MODE=muhash_ops FUZZ_CAL=remove_as_insert
+num_mul_swap_sq cal mismatch FUZZ_MODE=num_mul FUZZ_CAL=num_mul_swap_sq
+num_div_swap_args cal mismatch FUZZ_MODE=num_div FUZZ_CAL=num_div_swap_args
+num_bytes_no_overflow cal mismatch FUZZ_MODE=num_bytes FUZZ_CAL=num_bytes_no_overflow
+to_num3072_drop_byte cal mismatch FUZZ_MODE=to_num3072 FUZZ_CAL=to_num3072_drop_byte
+ser_swap_num_den cal mismatch FUZZ_MODE=muhash_ser FUZZ_CAL=ser_swap_num_den

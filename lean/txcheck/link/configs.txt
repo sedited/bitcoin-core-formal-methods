@@ -1,0 +1,8 @@
+tx_check link match FUZZ_MODE=check_tx
+is_final link match FUZZ_MODE=is_final
+seq_locks link match FUZZ_MODE=seq_locks
+tx_inputs link match FUZZ_MODE=check_inputs
+maturity_off_by_one cal mismatch FUZZ_MODE=check_inputs CAL_MUTANT=maturity_off_by_one
+allow_dup_inputs cal mismatch FUZZ_MODE=check_tx CAL_MUTANT=allow_dup_inputs
+locktime_off_by_one cal mismatch FUZZ_MODE=is_final CAL_MUTANT=locktime_off_by_one
+seqlock_ignore_flag cal mismatch FUZZ_MODE=seq_locks CAL_MUTANT=seqlock_ignore_flag

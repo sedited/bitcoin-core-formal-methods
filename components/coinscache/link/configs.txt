@@ -1,0 +1,17 @@
+all_c1_o2 link match
+core_c1_o3 link match
+write_ops link match
+uncache_ops link match
+accessor_ops link match
+core_no_contract link match
+failing_writes_c1 link match
+failing_writes_c2 link match
+read_errors_c1 link match
+read_errors_c2 link match
+always_fresh_core cal mismatch
+zeroed_usage_core cal mismatch
+read_missing_core cal mismatch
+sync_dirty_core cal mismatch
+core_no_contract cal mismatch COINSCACHE_LINK_MUT=dropfresh
+read_noentry_core cal mismatch
+unspendable_added_core cal mismatch

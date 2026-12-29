@@ -1,0 +1,4 @@
+linked index/txospenderindex.cpp TxoSpenderIndex::TxoSpenderIndex TxoSpenderIndex::CustomOptions TxoSpenderIndex::CustomAppend TxoSpenderIndex::CustomRemove TxoSpenderIndex::WriteSpenderInfos TxoSpenderIndex::EraseSpenderInfos TxoSpenderIndex::ReadTransaction TxoSpenderIndex::FindSpender BuildSpenderPositions CreateKeyPrefix CreateKey
+linked index/txospenderindex.h TxoSpenderIndex::AllowPrune
+linked index/disktxpos.h CDiskTxPos
+linked index/base.cpp BaseIndex::Init BaseIndex::Sync BaseIndex::Commit BaseIndex::Rewind BaseIndex::BlockConnected BaseIndex::ChainStateFlushed BaseIndex::SetBestBlockIndex
